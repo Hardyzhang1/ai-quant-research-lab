@@ -1,80 +1,15 @@
 {
   "ok": true,
-  "published_at": "2026-11-30 18:23 local",
+  "published_at": "2026-11-30 22:01 local",
   "scope": "accordion_report_digest_latest_only",
   "us_upcoming_earnings": {
     "market_date": "2026-11-30",
-    "checked_at": "2026-11-30T05:23:18.605894-05:00",
-    "calendar_updated_at": "2026-11-30T05:23:16.732282-05:00",
-    "status": "ready",
+    "checked_at": "2026-11-30T09:01:49.878326-05:00",
+    "calendar_updated_at": null,
+    "status": "unavailable",
     "stale": false,
     "limit": 10,
-    "companies": [
-      {
-        "symbol": "RBRK",
-        "name": "Rubrik, Inc.",
-        "market_cap_usd": "23235986690.112213",
-        "release_window_start": "2026-11-30T16:00:00-05:00"
-      },
-      {
-        "symbol": "DRVN",
-        "name": "Driven Brands Holdings Inc.",
-        "market_cap_usd": "1840349803.4256363",
-        "release_window_start": "2026-11-30T16:00:00-05:00"
-      },
-      {
-        "symbol": "GSHD",
-        "name": "Goosehead Insurance, Inc.",
-        "market_cap_usd": "1115161377.929802",
-        "release_window_start": "2026-11-30T16:00:00-05:00"
-      },
-      {
-        "symbol": "NNE",
-        "name": "NANO Nuclear Energy Inc.",
-        "market_cap_usd": "512280310.7915783",
-        "release_window_start": "2026-11-30T16:00:00-05:00"
-      },
-      {
-        "symbol": "TRX",
-        "name": "TRX Gold Corporation",
-        "market_cap_usd": "259817875.3364913",
-        "release_window_start": "2026-11-30T16:00:00-05:00"
-      },
-      {
-        "symbol": "RGCO",
-        "name": "RGC Resources, Inc.",
-        "market_cap_usd": "226104373.14949036",
-        "release_window_start": "2026-11-30T16:00:00-05:00"
-      },
-      {
-        "symbol": "MENS",
-        "name": "Jyong Biotech Ltd.",
-        "market_cap_usd": "148253956.22528172",
-        "release_window_start": "2026-11-30T16:00:00-05:00"
-      },
-      {
-        "symbol": "SIDU",
-        "name": "Sidus Space, Inc.",
-        "market_cap_usd": "108311104.12947965",
-        "release_window_start": "2026-11-30T16:00:00-05:00"
-      },
-      {
-        "symbol": "ZENA",
-        "name": "ZenaTech, Inc.",
-        "market_cap_usd": "99593266.1755239",
-        "release_window_start": "2026-11-30T16:00:00-05:00"
-      },
-      {
-        "symbol": "CBAT",
-        "name": "CBAK Energy Technology Limited",
-        "market_cap_usd": "78850473.06640291",
-        "release_window_start": "2026-11-30T16:00:00-05:00"
-      }
-    ],
-    "source_name": "Yahoo Finance",
-    "source_url": "https://finance.yahoo.com/calendar/earnings?day=2026-11-30",
-    "fallback": true,
-    "partial": false
+    "companies": []
   },
   "ashare_maturity_validation": {
     "ok": true,
@@ -1060,14 +995,14 @@
     {
       "id": "us-pre-market",
       "title": "US pre market",
-      "updated_at": "2026-11-27 22:00 local",
+      "updated_at": "2026-11-30 22:01 local",
       "summary": "Latest web-formatted report digest. Click to expand; click again to collapse.",
       "reports": [
         {
           "source": "Market News Agent",
           "title": "美股盘前重要金融新闻",
-          "generated_at": "2026-11-27 22:00 中国标准时间；覆盖窗口：过去24小时",
-          "updated_at": "2026-11-27 22:00 local",
+          "generated_at": "2026-11-30 22:01 中国标准时间；覆盖窗口：过去24小时",
+          "updated_at": "2026-11-30 22:01 local",
           "highlights": [],
           "tables": [
             {
@@ -1080,35 +1015,14 @@
               ],
               "rows": [
                 [
-                  "Treasury yields are higher as oil prices rise, investors look ahead to payroll data - CNBC",
+                  "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
                   "past/upcoming 24h",
                   "CNBC",
                   "May affect index risk appetite, rates, FX or sector valuation.",
                   "medium"
                 ],
                 [
-                  "Trump demands probe into ‘record setting error’ after third-quarter GDP data gets massive revision...",
-                  "past/upcoming 24h",
-                  "CNBC",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
-                ],
-                [
-                  "Trump demands probe of GDP data released before midterms - Reuters",
-                  "past/upcoming 24h",
-                  "Reuters",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
-                ],
-                [
-                  "U.S. Treasury Yields Rise in Shortened Post-Thanksgiving Trade - WSJ",
-                  "past/upcoming 24h",
-                  "WSJ",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
-                ],
-                [
-                  "Two Italians killed in Kuwait drone attack; Trump says Iran war ends ‘whenever I want it’",
+                  "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
                   "past/upcoming 24h",
                   "CNBC",
                   "May affect index risk appetite, rates, FX or sector valuation.",
@@ -1116,11 +1030,8 @@
                 ]
               ],
               "row_titles": [
-                "Treasury yields are higher as oil prices rise, investors look ahead to payroll data - CNBC",
-                "Trump demands probe into ‘record setting error’ after third-quarter GDP data gets massive revision higher",
-                "Trump demands probe of GDP data released before midterms - Reuters",
-                "U.S. Treasury Yields Rise in Shortened Post-Thanksgiving Trade - WSJ",
-                "Two Italians killed in Kuwait drone attack; Trump says Iran war ends ‘whenever I want it’"
+                "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+                "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations"
               ]
             },
             {
@@ -1132,35 +1043,35 @@
               ],
               "rows": [
                 [
-                  "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding CNBC ·...",
+                  "We're making a second buy in our other chip stock CNBC · 2026-11-30T13:52:45+00:00",
                   "-",
                   "待判断",
                   "—"
                 ],
                 [
-                  "Airline Norse Atlantic's Norwegian operating unit declares bankruptcy Reuters · 2026-11-27T13:28:56...",
+                  "After nearly going bust in the summer, this AI hedge fund is backing Anthropic and betting on these...",
                   "-",
                   "待判断",
                   "—"
                 ],
                 [
-                  "Treasury yields are higher as oil prices rise, investors look ahead to payroll data CNBC · 2026-11-...",
+                  "India’s economy expands 7.9%, making room for a central bank rate hike CNBC · 2026-11-30T11:06:32+0...",
                   "-",
                   "待判断",
                   "—"
                 ],
                 [
-                  "Trump, NATO chief caution Russia as attacks on Ukraine’s energy infrastructure intensify CNBC · 202...",
-                  "-",
+                  "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft CNBC · 2026-11-30...",
+                  "MSFT, AMZN",
                   "待判断",
                   "—"
                 ]
               ],
               "row_titles": [
-                "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
-                "Airline Norse Atlantic's Norwegian operating unit declares bankruptcy",
-                "Treasury yields are higher as oil prices rise, investors look ahead to payroll data",
-                "Trump, NATO chief caution Russia as attacks on Ukraine’s energy infrastructure intensify"
+                "We're making a second buy in our other chip stock",
+                "After nearly going bust in the summer, this AI hedge fund is backing Anthropic and betting on these stocks for a 2027 boom",
+                "India’s economy expands 7.9%, making room for a central bank rate hike",
+                "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft"
               ]
             }
           ]
@@ -1168,34 +1079,15 @@
         {
           "source": "Trading Recommendation Agent",
           "title": "美股开盘信息",
-          "generated_at": "2026-11-27 22:00 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
-          "updated_at": "2026-11-27 22:00 local",
+          "generated_at": "2026-11-30 22:01 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
+          "updated_at": "2026-11-30 22:01 local",
           "highlights": [
-            "宏观事件覆盖层：macro_rates=7；policy_trade=2；oil_shock=1；rates_hawkish=1",
+            "宏观事件覆盖层：未识别到明显宏观事件冲击。",
             "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
-            "避险/波动升温：未达到调分门槛；方向证据 1 vs 反向 0；不同标题 2，不同来源 2，一线来源 0；市场代理确认 否",
-            "Treasury Yields Extend Fall After U.S. Data Flurry - WSJ"
+            "今日待发布财报 · 市值前五",
+            "财报日历暂不可用，未列出公司；不影响邮件其余内容。"
           ],
-          "tables": [
-            {
-              "headers": [
-                "序号",
-                "公司",
-                "代码",
-                "市值（美元）",
-                "预计发布时段（美东）"
-              ],
-              "rows": [
-                [
-                  "1",
-                  "Leslies Inc",
-                  "LESL",
-                  "955,278",
-                  "11-27 13:00 EST 后（盘后）"
-                ]
-              ]
-            }
-          ]
+          "tables": []
         }
       ]
     },
@@ -1480,6 +1372,10 @@
       "zh": "美股盘前重要金融新闻",
       "en": "US pre-market financial news"
     },
+    "宏观事件覆盖层：未识别到明显宏观事件冲击。": {
+      "zh": "宏观事件覆盖层：未识别到明显宏观事件冲击。",
+      "en": "Macro-event overlay: no clear macro-event shock detected."
+    },
     "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。": {
       "zh": "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
       "en": "Used for small weighting adjustments across energy / defense, high-beta technology, financials, consumer cyclicals and semiconductors. Historical policy score adjustments require headline / source diversity. Does not invoke [redacted-model] and is not a conclusion about news facts."
@@ -1491,8 +1387,8 @@
   },
   "translation_status": {
     "mode": "local_only",
-    "total": 98,
-    "translated": 32,
+    "total": 89,
+    "translated": 33,
     "complete": false
   }
 }
