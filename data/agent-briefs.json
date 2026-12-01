@@ -1,22 +1,87 @@
 {
   "ok": true,
-  "published_at": "2026-12-01 22:09 local",
+  "published_at": "2026-12-01 22:49 local",
   "scope": "accordion_report_digest_latest_only",
   "us_upcoming_earnings": {
     "market_date": "2026-12-01",
-    "checked_at": "2026-12-01T09:09:00.681001-05:00",
-    "calendar_updated_at": null,
-    "status": "unavailable",
+    "checked_at": "2026-12-01T09:49:17.576578-05:00",
+    "calendar_updated_at": "2026-12-01T09:49:09.671981-05:00",
+    "status": "ready",
     "stale": false,
     "limit": 10,
-    "companies": []
+    "companies": [
+      {
+        "symbol": "MRVL",
+        "name": "Marvell Technology, Inc.",
+        "market_cap_usd": "133579248882.62863",
+        "release_window_start": "2026-12-01T16:00:00-05:00"
+      },
+      {
+        "symbol": "OKTA",
+        "name": "Okta, Inc.",
+        "market_cap_usd": "37474614232.78223",
+        "release_window_start": "2026-12-01T16:00:00-05:00"
+      },
+      {
+        "symbol": "NTAP",
+        "name": "NetApp, Inc.",
+        "market_cap_usd": "33145707093.75",
+        "release_window_start": "2026-12-01T16:00:00-05:00"
+      },
+      {
+        "symbol": "MDB",
+        "name": "MongoDB, Inc.",
+        "market_cap_usd": "26478063919.960754",
+        "release_window_start": "2026-12-01T16:00:00-05:00"
+      },
+      {
+        "symbol": "TCOM",
+        "name": "Trip.com Group Limited",
+        "market_cap_usd": "25458982317.630783",
+        "release_window_start": "2026-12-01T16:00:00-05:00"
+      },
+      {
+        "symbol": "CRDO",
+        "name": "Credo Technology Group Holding Ltd",
+        "market_cap_usd": "22943290572.901627",
+        "release_window_start": "2026-12-01T16:00:00-05:00"
+      },
+      {
+        "symbol": "HQY",
+        "name": "HealthEquity, Inc.",
+        "market_cap_usd": "7728098334.401855",
+        "release_window_start": "2026-12-01T16:00:00-05:00"
+      },
+      {
+        "symbol": "GTLB",
+        "name": "GitLab Inc.",
+        "market_cap_usd": "7694280750.846863",
+        "release_window_start": "2026-12-01T16:00:00-05:00"
+      },
+      {
+        "symbol": "BOX",
+        "name": "Box, Inc.",
+        "market_cap_usd": "6079366440.046589",
+        "release_window_start": "2026-12-01T16:00:00-05:00"
+      },
+      {
+        "symbol": "NCNO",
+        "name": "nCino, Inc.",
+        "market_cap_usd": "2222574425.8821793",
+        "release_window_start": "2026-12-01T16:00:00-05:00"
+      }
+    ],
+    "source_name": "Yahoo Finance",
+    "source_url": "https://finance.yahoo.com/calendar/earnings?day=2026-12-01",
+    "fallback": true,
+    "partial": false
   },
   "ashare_maturity_validation": {
     "ok": true,
     "market": "A-share technical validation",
     "title": "Maturity validation digest",
-    "updated_at": "2026-11-30 close",
-    "as_of": "2026-11-30",
+    "updated_at": "2026-12-01 close",
+    "as_of": "2026-12-01",
     "matured_count": 28,
     "win_count": 17,
     "win_rate": "60.71%",
@@ -333,8 +398,8 @@
     "ok": true,
     "market": "A-share technical validation",
     "title": "Maturity validation digest",
-    "updated_at": "2026-11-30 close",
-    "as_of": "2026-11-30",
+    "updated_at": "2026-12-01 close",
+    "as_of": "2026-12-01",
     "matured_count": 28,
     "win_count": 17,
     "win_rate": "60.71%",
@@ -794,14 +859,14 @@
     {
       "id": "a-share-post-market",
       "title": "A share post market",
-      "updated_at": "2026-11-30 18:20 local",
+      "updated_at": "2026-12-01 22:46 local",
       "summary": "Latest web-formatted report digest. Click to expand; click again to collapse.",
       "reports": [
         {
           "source": "Market News Agent",
           "title": "A股收盘总结",
-          "generated_at": "2026-11-30 18:20 中国标准时间",
-          "updated_at": "2026-11-30 18:20 local",
+          "generated_at": "2026-12-01 22:46 中国标准时间",
+          "updated_at": "2026-12-01 22:46 local",
           "highlights": [
             "主要驱动 - 自动分析暂不可用，暂不推断市场驱动。",
             "下一交易日关注 - 自动分析暂不可用；请关注宏观数据、政策消息及公司重要公告。"
@@ -819,36 +884,36 @@
                 [
                   "中国",
                   "上证指数",
-                  "3674.49",
-                  "+1.89%",
+                  "3653.22",
+                  "-0.58%",
                   "最近收盘"
                 ],
                 [
                   "中国",
                   "沪深300",
-                  "4114.32",
-                  "+1.26%",
+                  "4082.27",
+                  "-0.78%",
                   "最近收盘"
                 ],
                 [
                   "香港",
                   "恒生指数",
-                  "22902.43",
-                  "+0.92%",
+                  "22800.89",
+                  "-0.44%",
                   "最近收盘"
                 ],
                 [
                   "日本",
                   "日经225",
-                  "60070.75",
-                  "+2.32%",
+                  "60355.85",
+                  "+0.47%",
                   "最近收盘"
                 ],
                 [
                   "英国",
                   "富时100",
-                  "10707.76",
-                  "+0.08%",
+                  "10769.92",
+                  "+0.70%",
                   "盘中"
                 ]
               ]
@@ -864,32 +929,32 @@
                 [
                   "上证指数",
                   "000001.SS",
-                  "3674.49",
-                  "+1.89%"
+                  "3653.22",
+                  "-0.58%"
                 ],
                 [
                   "沪深300",
                   "000300.SS",
-                  "4114.32",
-                  "+1.26%"
+                  "4082.27",
+                  "-0.78%"
                 ],
                 [
                   "深证成指",
                   "399001.SZ",
-                  "11153.74",
-                  "+3.14%"
+                  "11001.46",
+                  "-1.37%"
                 ],
                 [
                   "创业板指",
                   "399006.SZ",
-                  "2542.18",
-                  "+4.02%"
+                  "2469.09",
+                  "-2.88%"
                 ],
                 [
                   "贵州茅台",
                   "600519.SS",
-                  "1465.5",
-                  "-0.47%"
+                  "1481.06",
+                  "+1.06%"
                 ]
               ]
             }
@@ -897,9 +962,9 @@
         },
         {
           "source": "Trading Recommendation Agent",
-          "title": "2026-11-30 已确认 1,049 只股票有当日有效收盘行情（市场更新池 4,000 只，发信门槛 1,000 只）。",
-          "generated_at": "2026-11-30 18:20 CST；交易日：2026-11-30；数据日期：2026-11-30。",
-          "updated_at": "2026-11-30 18:20 local",
+          "title": "2026-12-01 已确认 1,010 只股票有当日有效收盘行情（市场更新池 4,000 只，发信门槛 1,000 只）。",
+          "generated_at": "2026-12-01 22:46 CST；交易日：2026-12-01；数据日期：2026-12-01。",
+          "updated_at": "2026-12-01 22:46 local",
           "highlights": [],
           "tables": [
             {
@@ -914,36 +979,36 @@
                 [
                   "中国",
                   "上证指数",
-                  "3674.49",
-                  "+1.89%",
+                  "3653.22",
+                  "-0.58%",
                   "最近收盘"
                 ],
                 [
                   "中国",
                   "沪深300",
-                  "4114.32",
-                  "+1.26%",
+                  "4082.27",
+                  "-0.78%",
                   "最近收盘"
                 ],
                 [
                   "香港",
                   "恒生指数",
-                  "22902.43",
-                  "+0.92%",
+                  "22800.89",
+                  "-0.44%",
                   "最近收盘"
                 ],
                 [
                   "日本",
                   "日经225",
-                  "60070.75",
-                  "+2.32%",
+                  "60355.85",
+                  "+0.47%",
                   "最近收盘"
                 ],
                 [
                   "英国",
                   "富时100",
-                  "10707.76",
-                  "+0.08%",
+                  "10769.92",
+                  "+0.70%",
                   "盘中"
                 ]
               ]
@@ -959,32 +1024,32 @@
                 [
                   "上证指数",
                   "000001.SS",
-                  "3674.49",
-                  "+1.89%"
+                  "3653.22",
+                  "-0.58%"
                 ],
                 [
                   "沪深300",
                   "000300.SS",
-                  "4114.32",
-                  "+1.26%"
+                  "4082.27",
+                  "-0.78%"
                 ],
                 [
                   "深证成指",
                   "399001.SZ",
-                  "11153.74",
-                  "+3.14%"
+                  "11001.46",
+                  "-1.37%"
                 ],
                 [
                   "创业板指",
                   "399006.SZ",
-                  "2542.18",
-                  "+4.02%"
+                  "2469.09",
+                  "-2.88%"
                 ],
                 [
                   "贵州茅台",
                   "600519.SS",
-                  "1465.5",
-                  "-0.47%"
+                  "1481.06",
+                  "+1.06%"
                 ]
               ]
             }
