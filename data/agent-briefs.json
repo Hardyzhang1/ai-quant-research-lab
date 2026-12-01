@@ -1,80 +1,15 @@
 {
   "ok": true,
-  "published_at": "2026-12-01 09:22 local",
+  "published_at": "2026-12-01 22:09 local",
   "scope": "accordion_report_digest_latest_only",
   "us_upcoming_earnings": {
     "market_date": "2026-12-01",
-    "checked_at": "2026-11-30T20:22:08.317567-05:00",
-    "calendar_updated_at": "2026-11-30T20:16:01.879906-05:00",
-    "status": "ready",
+    "checked_at": "2026-12-01T09:09:00.681001-05:00",
+    "calendar_updated_at": null,
+    "status": "unavailable",
     "stale": false,
     "limit": 10,
-    "companies": [
-      {
-        "symbol": "MRVL",
-        "name": "Marvell Technology, Inc.",
-        "market_cap_usd": "130403062688.17786",
-        "release_window_start": "2026-12-01T16:00:00-05:00"
-      },
-      {
-        "symbol": "OKTA",
-        "name": "Okta, Inc.",
-        "market_cap_usd": "37796284100.08887",
-        "release_window_start": "2026-12-01T16:00:00-05:00"
-      },
-      {
-        "symbol": "NTAP",
-        "name": "NetApp, Inc.",
-        "market_cap_usd": "33234095046.576767",
-        "release_window_start": "2026-12-01T16:00:00-05:00"
-      },
-      {
-        "symbol": "MDB",
-        "name": "MongoDB, Inc.",
-        "market_cap_usd": "26413619830.514526",
-        "release_window_start": "2026-12-01T16:00:00-05:00"
-      },
-      {
-        "symbol": "TCOM",
-        "name": "Trip.com Group Limited",
-        "market_cap_usd": "25969044412.219307",
-        "release_window_start": "2026-12-01T16:00:00-05:00"
-      },
-      {
-        "symbol": "CRDO",
-        "name": "Credo Technology Group Holding Ltd",
-        "market_cap_usd": "22635049542.098373",
-        "release_window_start": "2026-12-01T16:00:00-05:00"
-      },
-      {
-        "symbol": "HQY",
-        "name": "HealthEquity, Inc.",
-        "market_cap_usd": "7827348233.295654",
-        "release_window_start": "2026-12-01T16:00:00-05:00"
-      },
-      {
-        "symbol": "GTLB",
-        "name": "GitLab Inc.",
-        "market_cap_usd": "7700945503.387451",
-        "release_window_start": "2026-12-01T16:00:00-05:00"
-      },
-      {
-        "symbol": "BOX",
-        "name": "Box, Inc.",
-        "market_cap_usd": "6058786114.744823",
-        "release_window_start": "2026-12-01T16:00:00-05:00"
-      },
-      {
-        "symbol": "NCNO",
-        "name": "nCino, Inc.",
-        "market_cap_usd": "2246893697.5",
-        "release_window_start": "2026-12-01T16:00:00-05:00"
-      }
-    ],
-    "source_name": "Yahoo Finance",
-    "source_url": "https://finance.yahoo.com/calendar/earnings?day=2026-12-01",
-    "fallback": true,
-    "partial": false
+    "companies": []
   },
   "ashare_maturity_validation": {
     "ok": true,
@@ -1060,14 +995,14 @@
     {
       "id": "us-pre-market",
       "title": "US pre market",
-      "updated_at": "2026-11-30 22:01 local",
+      "updated_at": "2026-12-01 22:08 local",
       "summary": "Latest web-formatted report digest. Click to expand; click again to collapse.",
       "reports": [
         {
           "source": "Market News Agent",
           "title": "美股盘前重要金融新闻",
-          "generated_at": "2026-11-30 22:01 中国标准时间；覆盖窗口：过去24小时",
-          "updated_at": "2026-11-30 22:01 local",
+          "generated_at": "2026-12-01 22:08 中国标准时间；覆盖窗口：过去24小时",
+          "updated_at": "2026-12-01 22:08 local",
           "highlights": [],
           "tables": [
             {
@@ -1080,23 +1015,11 @@
               ],
               "rows": [
                 [
-                  "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
-                  "past/upcoming 24h",
-                  "CNBC",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
-                ],
-                [
-                  "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-                  "past/upcoming 24h",
-                  "CNBC",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
+                  "过去24小时未抓到明确的宏观数据/Fed日历事件。"
                 ]
               ],
               "row_titles": [
-                "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
-                "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations"
+                "过去24小时未抓到明确的宏观数据/Fed日历事件。"
               ]
             },
             {
@@ -1108,35 +1031,11 @@
               ],
               "rows": [
                 [
-                  "We're making a second buy in our other chip stock CNBC · 2026-11-30T13:52:45+00:00",
-                  "-",
-                  "待判断",
-                  "—"
-                ],
-                [
-                  "After nearly going bust in the summer, this AI hedge fund is backing Anthropic and betting on these...",
-                  "-",
-                  "待判断",
-                  "—"
-                ],
-                [
-                  "India’s economy expands 7.9%, making room for a central bank rate hike CNBC · 2026-11-30T11:06:32+0...",
-                  "-",
-                  "待判断",
-                  "—"
-                ],
-                [
-                  "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft CNBC · 2026-11-30...",
-                  "MSFT, AMZN",
-                  "待判断",
-                  "—"
+                  "本次未取得可用的重要事件；可能为来源暂不可用或无符合条件内容。"
                 ]
               ],
               "row_titles": [
-                "We're making a second buy in our other chip stock",
-                "After nearly going bust in the summer, this AI hedge fund is backing Anthropic and betting on these stocks for a 2027 boom",
-                "India’s economy expands 7.9%, making room for a central bank rate hike",
-                "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft"
+                "本次未取得可用的重要事件；可能为来源暂不可用或无符合条件内容。"
               ]
             }
           ]
@@ -1144,8 +1043,8 @@
         {
           "source": "Trading Recommendation Agent",
           "title": "美股开盘信息",
-          "generated_at": "2026-11-30 22:01 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
-          "updated_at": "2026-11-30 22:01 local",
+          "generated_at": "2026-12-01 22:08 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
+          "updated_at": "2026-12-01 22:08 local",
           "highlights": [
             "宏观事件覆盖层：未识别到明显宏观事件冲击。",
             "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
@@ -1448,7 +1347,7 @@
   },
   "translation_status": {
     "mode": "local_only",
-    "total": 88,
+    "total": 83,
     "translated": 32,
     "complete": false
   }
