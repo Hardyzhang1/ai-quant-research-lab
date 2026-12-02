@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "published_at": "2026-12-02 18:22 local",
+  "published_at": "2026-12-02 22:01 local",
   "scope": "accordion_report_digest_latest_only",
   "us_upcoming_earnings": {
     "market_date": "2026-12-02",
-    "checked_at": "2026-12-02T05:22:48.542383-05:00",
-    "calendar_updated_at": "2026-12-02T05:22:45.927264-05:00",
+    "checked_at": "2026-12-02T09:01:33.773035-05:00",
+    "calendar_updated_at": "2026-12-02T09:01:17.827021-05:00",
     "status": "ready",
     "stale": false,
     "limit": 10,
@@ -53,21 +53,21 @@
         "release_window_start": "2026-12-02T16:00:00-05:00"
       },
       {
+        "symbol": "DRVN",
+        "name": "Driven Brands Holdings Inc.",
+        "market_cap_usd": "1809828625.5743637",
+        "release_window_start": "2026-12-02T16:00:00-05:00"
+      },
+      {
         "symbol": "AI",
         "name": "C3.ai, Inc.",
         "market_cap_usd": "1734814640.1067352",
         "release_window_start": "2026-12-02T16:00:00-05:00"
       },
       {
-        "symbol": "PHR",
-        "name": "Phreesia, Inc.",
-        "market_cap_usd": "768438293.8234558",
-        "release_window_start": "2026-12-02T16:00:00-05:00"
-      },
-      {
-        "symbol": "MEI",
-        "name": "Methode Electronics, Inc.",
-        "market_cap_usd": "416334229.9180069",
+        "symbol": "GSHD",
+        "name": "Goosehead Insurance, Inc.",
+        "market_cap_usd": "988768541.4921188",
         "release_window_start": "2026-12-02T16:00:00-05:00"
       }
     ],
@@ -1060,14 +1060,14 @@
     {
       "id": "us-pre-market",
       "title": "US pre market",
-      "updated_at": "2026-12-01 22:08 local",
+      "updated_at": "2026-12-02 22:01 local",
       "summary": "Latest web-formatted report digest. Click to expand; click again to collapse.",
       "reports": [
         {
           "source": "Market News Agent",
           "title": "美股盘前重要金融新闻",
-          "generated_at": "2026-12-01 22:08 中国标准时间；覆盖窗口：过去24小时",
-          "updated_at": "2026-12-01 22:08 local",
+          "generated_at": "2026-12-02 22:01 中国标准时间；覆盖窗口：过去24小时",
+          "updated_at": "2026-12-02 22:01 local",
           "highlights": [],
           "tables": [
             {
@@ -1080,11 +1080,47 @@
               ],
               "rows": [
                 [
-                  "过去24小时未抓到明确的宏观数据/Fed日历事件。"
+                  "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+                  "past/upcoming 24h",
+                  "CNBC",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "medium"
+                ],
+                [
+                  "Treasury yields and oil prices are surging: Why this time it could actually signal good news for th...",
+                  "past/upcoming 24h",
+                  "MarketWatch",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "medium"
+                ],
+                [
+                  "Yen falls past 160 to dollar, lowest in over four months, as expectations of another Fed rate rise...",
+                  "past/upcoming 24h",
+                  "联合早报",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "medium"
+                ],
+                [
+                  "Gold Recovers from Early Losses as Markets Price In Further Federal Reserve Rate Increases - Yahoo...",
+                  "past/upcoming 24h",
+                  "Yahoo Finance UK",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "medium"
+                ],
+                [
+                  "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects - WSJ",
+                  "past/upcoming 24h",
+                  "WSJ",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "medium"
                 ]
               ],
               "row_titles": [
-                "过去24小时未抓到明确的宏观数据/Fed日历事件。"
+                "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+                "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy - MarketWatch",
+                "Yen falls past 160 to dollar, lowest in over four months, as expectations of another Fed rate rise grow - 联合早报",
+                "Gold Recovers from Early Losses as Markets Price In Further Federal Reserve Rate Increases - Yahoo Finance UK",
+                "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects - WSJ"
               ]
             },
             {
@@ -1096,11 +1132,35 @@
               ],
               "rows": [
                 [
-                  "本次未取得可用的重要事件；可能为来源暂不可用或无符合条件内容。"
+                  "Judge approves California Catholic order's $68.3 million bankruptcy deal Reuters · 2026-12-01T23:06...",
+                  "-",
+                  "待判断",
+                  "—"
+                ],
+                [
+                  "Treasury yields and oil prices are surging: Why this time it could actually signal good news for th...",
+                  "-",
+                  "待判断",
+                  "—"
+                ],
+                [
+                  "Shell completes acquisition of Tri Star Energy, more than doubling US company-owned convenience ret...",
+                  "-",
+                  "待判断",
+                  "—"
+                ],
+                [
+                  "Valero Energy Corporation to Announce Fourth Quarter and Full Year 2026 Earnings Results on January...",
+                  "-",
+                  "待判断",
+                  "—"
                 ]
               ],
               "row_titles": [
-                "本次未取得可用的重要事件；可能为来源暂不可用或无符合条件内容。"
+                "Judge approves California Catholic order's $68.3 million bankruptcy deal",
+                "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+                "Shell completes acquisition of Tri Star Energy, more than doubling US company-owned convenience retail sites",
+                "Valero Energy Corporation to Announce Fourth Quarter and Full Year 2026 Earnings Results on January 28, 2027"
               ]
             }
           ]
@@ -1108,15 +1168,63 @@
         {
           "source": "Trading Recommendation Agent",
           "title": "美股开盘信息",
-          "generated_at": "2026-12-01 22:08 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
-          "updated_at": "2026-12-01 22:08 local",
+          "generated_at": "2026-12-02 22:01 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
+          "updated_at": "2026-12-02 22:01 local",
           "highlights": [
-            "宏观事件覆盖层：未识别到明显宏观事件冲击。",
+            "宏观事件覆盖层：macro_rates=11；oil_shock=9；geopolitical_risk=5；rates_hawkish=3",
             "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
-            "今日待发布财报 · 市值前五",
-            "财报日历暂不可用，未列出公司；不影响邮件其余内容。"
+            "避险/波动升温：达到调分门槛；方向证据 2 vs 反向 1；不同标题 2，不同来源 2，一线来源 1；市场代理确认 否",
+            "油价/能源走强：未达到调分门槛；方向证据 1 vs 反向 0；不同标题 1，不同来源 1，一线来源 1；市场代理确认 否",
+            "Oil rises nearly 5% as demand rebounds, Middle East supply disrupted - CNBC"
           ],
-          "tables": []
+          "tables": [
+            {
+              "headers": [
+                "序号",
+                "公司",
+                "代码",
+                "市值（美元）",
+                "预计发布时段（美东）"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "Salesforce, Inc.",
+                  "CRM",
+                  "160,065,274,521",
+                  "12-02 16:00 EST 后（盘后）"
+                ],
+                [
+                  "2",
+                  "Snowflake Inc.",
+                  "SNOW",
+                  "105,741,216,431",
+                  "12-02 16:00 EST 后（盘后）"
+                ],
+                [
+                  "3",
+                  "Five Below, Inc.",
+                  "FIVE",
+                  "11,739,722,726",
+                  "12-02 16:00 EST 后（盘后）"
+                ],
+                [
+                  "4",
+                  "Netskope, Inc.",
+                  "NTSK",
+                  "11,313,794,960",
+                  "12-02 16:00 EST 后（盘后）"
+                ],
+                [
+                  "5",
+                  "The Descartes Systems Group Inc.",
+                  "DSGX",
+                  "7,934,628,291",
+                  "12-02 16:00 EST 后（盘后）"
+                ]
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1397,10 +1505,6 @@
       "zh": "美股盘前重要金融新闻",
       "en": "US pre-market financial news"
     },
-    "宏观事件覆盖层：未识别到明显宏观事件冲击。": {
-      "zh": "宏观事件覆盖层：未识别到明显宏观事件冲击。",
-      "en": "Macro-event overlay: no clear macro-event shock detected."
-    },
     "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。": {
       "zh": "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
       "en": "Used for small weighting adjustments across energy / defense, high-beta technology, financials, consumer cyclicals and semiconductors. Historical policy score adjustments require headline / source diversity. Does not invoke [redacted-model] and is not a conclusion about news facts."
@@ -1412,8 +1516,8 @@
   },
   "translation_status": {
     "mode": "local_only",
-    "total": 82,
-    "translated": 32,
+    "total": 101,
+    "translated": 31,
     "complete": false
   }
 }
