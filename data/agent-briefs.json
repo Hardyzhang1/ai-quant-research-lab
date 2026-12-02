@@ -1,78 +1,78 @@
 {
   "ok": true,
-  "published_at": "2026-12-01 22:49 local",
+  "published_at": "2026-12-02 09:15 local",
   "scope": "accordion_report_digest_latest_only",
   "us_upcoming_earnings": {
-    "market_date": "2026-12-01",
-    "checked_at": "2026-12-01T09:49:17.576578-05:00",
-    "calendar_updated_at": "2026-12-01T09:49:09.671981-05:00",
+    "market_date": "2026-12-02",
+    "checked_at": "2026-12-01T20:15:34.935833-05:00",
+    "calendar_updated_at": "2026-12-01T20:15:32.156377-05:00",
     "status": "ready",
     "stale": false,
     "limit": 10,
     "companies": [
       {
-        "symbol": "MRVL",
-        "name": "Marvell Technology, Inc.",
-        "market_cap_usd": "133579248882.62863",
-        "release_window_start": "2026-12-01T16:00:00-05:00"
+        "symbol": "CRM",
+        "name": "Salesforce, Inc.",
+        "market_cap_usd": "160065274520.87402",
+        "release_window_start": "2026-12-02T16:00:00-05:00"
       },
       {
-        "symbol": "OKTA",
-        "name": "Okta, Inc.",
-        "market_cap_usd": "37474614232.78223",
-        "release_window_start": "2026-12-01T16:00:00-05:00"
+        "symbol": "SNOW",
+        "name": "Snowflake Inc.",
+        "market_cap_usd": "105741216430.66406",
+        "release_window_start": "2026-12-02T16:00:00-05:00"
       },
       {
-        "symbol": "NTAP",
-        "name": "NetApp, Inc.",
-        "market_cap_usd": "33145707093.75",
-        "release_window_start": "2026-12-01T16:00:00-05:00"
+        "symbol": "FIVE",
+        "name": "Five Below, Inc.",
+        "market_cap_usd": "11739722725.820847",
+        "release_window_start": "2026-12-02T16:00:00-05:00"
       },
       {
-        "symbol": "MDB",
-        "name": "MongoDB, Inc.",
-        "market_cap_usd": "26478063919.960754",
-        "release_window_start": "2026-12-01T16:00:00-05:00"
+        "symbol": "NTSK",
+        "name": "Netskope, Inc.",
+        "market_cap_usd": "11313794960.3294",
+        "release_window_start": "2026-12-02T16:00:00-05:00"
       },
       {
-        "symbol": "TCOM",
-        "name": "Trip.com Group Limited",
-        "market_cap_usd": "25458982317.630783",
-        "release_window_start": "2026-12-01T16:00:00-05:00"
+        "symbol": "DSGX",
+        "name": "The Descartes Systems Group Inc.",
+        "market_cap_usd": "7934628290.75",
+        "release_window_start": "2026-12-02T16:00:00-05:00"
       },
       {
-        "symbol": "CRDO",
-        "name": "Credo Technology Group Holding Ltd",
-        "market_cap_usd": "22943290572.901627",
-        "release_window_start": "2026-12-01T16:00:00-05:00"
+        "symbol": "AEO",
+        "name": "American Eagle Outfitters, Inc.",
+        "market_cap_usd": "3696667636.486185",
+        "release_window_start": "2026-12-02T16:00:00-05:00"
       },
       {
-        "symbol": "HQY",
-        "name": "HealthEquity, Inc.",
-        "market_cap_usd": "7728098334.401855",
-        "release_window_start": "2026-12-01T16:00:00-05:00"
+        "symbol": "BLBD",
+        "name": "Blue Bird Corporation",
+        "market_cap_usd": "1982006403.856987",
+        "release_window_start": "2026-12-02T16:00:00-05:00"
       },
       {
-        "symbol": "GTLB",
-        "name": "GitLab Inc.",
-        "market_cap_usd": "7694280750.846863",
-        "release_window_start": "2026-12-01T16:00:00-05:00"
+        "symbol": "AI",
+        "name": "C3.ai, Inc.",
+        "market_cap_usd": "1734814640.1067352",
+        "release_window_start": "2026-12-02T16:00:00-05:00"
       },
       {
-        "symbol": "BOX",
-        "name": "Box, Inc.",
-        "market_cap_usd": "6079366440.046589",
-        "release_window_start": "2026-12-01T16:00:00-05:00"
+        "symbol": "PHR",
+        "name": "Phreesia, Inc.",
+        "market_cap_usd": "768438293.8234558",
+        "release_window_start": "2026-12-02T16:00:00-05:00"
       },
       {
-        "symbol": "NCNO",
-        "name": "nCino, Inc.",
-        "market_cap_usd": "2222574425.8821793",
-        "release_window_start": "2026-12-01T16:00:00-05:00"
+        "symbol": "MEI",
+        "name": "Methode Electronics, Inc.",
+        "market_cap_usd": "416334229.9180069",
+        "release_window_start": "2026-12-02T16:00:00-05:00"
       }
     ],
     "source_name": "Yahoo Finance",
-    "source_url": "https://finance.yahoo.com/calendar/earnings?day=2026-12-01",
+    "source_url": "https://finance.yahoo.com/calendar/earnings?day=2026-12-02",
     "fallback": true,
     "partial": false
   },
@@ -716,14 +716,14 @@
     {
       "id": "a-share-pre-market",
       "title": "A share pre market",
-      "updated_at": "2026-12-01 09:04 local",
+      "updated_at": "2026-12-02 09:04 local",
       "summary": "Latest web-formatted report digest. Click to expand; click again to collapse.",
       "reports": [
         {
           "source": "Market News Agent",
           "title": "A股盘前重要金融新闻",
-          "generated_at": "2026-12-01 09:04 中国标准时间；覆盖窗口：过去24小时",
-          "updated_at": "2026-12-01 09:04 local",
+          "generated_at": "2026-12-02 09:04 中国标准时间；覆盖窗口：过去24小时",
+          "updated_at": "2026-12-02 09:04 local",
           "highlights": [],
           "tables": [
             {
@@ -743,40 +743,40 @@
                   "medium"
                 ],
                 [
-                  "央行今日开展10835亿元隔夜逆回购操作 - 新浪财经",
+                  "星展：AI投资逐步回归正常 明年我国GDP增长或放缓至3.5% - 联合早报",
                   "past/upcoming 24h",
-                  "新浪财经",
+                  "联合早报",
                   "May affect index risk appetite, rates, FX or sector valuation.",
                   "medium"
                 ],
                 [
-                  "央行逆回购操作今日净投放2895亿元 - 新浪财经_金融信息服务商",
-                  "past/upcoming 24h",
-                  "新浪财经_金融信息服务商",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
-                ],
-                [
-                  "债市早参12月1日|同业活期降息落地，债市走强；11月仅33%的纯债基回报为正 - 财联社",
+                  "澳大利亚第三季度GDP同比增长1.9%",
                   "past/upcoming 24h",
                   "财联社",
                   "May affect index risk appetite, rates, FX or sector valuation.",
                   "medium"
                 ],
                 [
-                  "同业活期存款降息到1.25%，余额宝收益预计将续创新低 - 新浪财经",
+                  "韩国央行：核心通胀率将维持在约3%的高位",
                   "past/upcoming 24h",
-                  "新浪财经",
+                  "财联社",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "medium"
+                ],
+                [
+                  "欧洲央行接班战提速：两大热门一鸽一鹰 三个关键席位待定 - 财联社",
+                  "past/upcoming 24h",
+                  "财联社",
                   "May affect index risk appetite, rates, FX or sector valuation.",
                   "medium"
                 ]
               ],
               "row_titles": [
                 "财联社C50风向指数调查：8月新增信贷、社融或同比少增，M2增速持续回落 - 财联社",
-                "央行今日开展10835亿元隔夜逆回购操作 - 新浪财经",
-                "央行逆回购操作今日净投放2895亿元 - 新浪财经_金融信息服务商",
-                "债市早参12月1日|同业活期降息落地，债市走强；11月仅33%的纯债基回报为正 - 财联社",
-                "同业活期存款降息到1.25%，余额宝收益预计将续创新低 - 新浪财经"
+                "星展：AI投资逐步回归正常 明年我国GDP增长或放缓至3.5% - 联合早报",
+                "澳大利亚第三季度GDP同比增长1.9%",
+                "韩国央行：核心通胀率将维持在约3%的高位",
+                "欧洲央行接班战提速：两大热门一鸽一鹰 三个关键席位待定 - 财联社"
               ]
             },
             {
@@ -788,42 +788,42 @@
               ],
               "rows": [
                 [
-                  "穆迪：美国六大云服务商明年AI支出或超1万亿美元，融资风险向贷款机构转移 界面新闻 · 2026-12-01T00:22:10+00:00",
+                  "09:21:13【2024年10月8日以来新高！A股融资净买额572.65亿 半导体板块获超百亿加仓】 财联社 · 2026-12-01T01:22:21+00:00",
                   "-",
                   "待判断",
                   "—"
                 ],
                 [
-                  "两市融资余额增加569.83亿元 财联社 · 2026-12-01T00:47:55+00:00",
+                  "2026中国城市规划年会“美丽城市建设的投融资机制创新”学术研讨会召开 新华网浙江 · 2026-12-01T08:16:59+00:00",
                   "-",
                   "待判断",
                   "—"
                 ],
                 [
-                  "A股重要调整，融资保证金比例下限从100%降低至80%，今起实施 新浪财经 · 2026-11-30T02:01:00+00:00",
+                  "中国神华H股首次再融资敲定 AH两地累融1194亿分红5241亿 新浪财经_金融信息服务商 · 2026-12-01T01:51:27+00:00",
+                  "601088",
+                  "待判断",
+                  "—"
+                ],
+                [
+                  "财联社C50风向指数调查：8月新增信贷、社融或同比少增，M2增速持续回落 财联社 · 2026-12-01T15:21:19+00:00",
                   "-",
                   "待判断",
                   "—"
                 ],
                 [
-                  "12月1日投资避雷针：10天8板全筑股份、5连板*ST瑞茂双双停牌核查 财联社 · 2026-12-01T00:40:45+00:00",
-                  "-",
-                  "待判断",
-                  "—"
-                ],
-                [
-                  "财联社C50风向指数调查：8月新增信贷、社融或同比少增，M2增速持续回落 财联社 · 2026-11-30T13:46:18+00:00",
+                  "星展：AI投资逐步回归正常 明年我国GDP增长或放缓至3.5% 联合早报 · 2026-12-01T08:44:52+00:00",
                   "-",
                   "待判断",
                   "—"
                 ]
               ],
               "row_titles": [
-                "穆迪：美国六大云服务商明年AI支出或超1万亿美元，融资风险向贷款机构转移",
-                "两市融资余额增加569.83亿元",
-                "A股重要调整，融资保证金比例下限从100%降低至80%，今起实施",
-                "12月1日投资避雷针：10天8板全筑股份、5连板*ST瑞茂双双停牌核查",
-                "财联社C50风向指数调查：8月新增信贷、社融或同比少增，M2增速持续回落"
+                "09:21:13【2024年10月8日以来新高！A股融资净买额572.65亿 半导体板块获超百亿加仓】",
+                "2026中国城市规划年会“美丽城市建设的投融资机制创新”学术研讨会召开",
+                "中国神华H股首次再融资敲定 AH两地累融1194亿分红5241亿",
+                "财联社C50风向指数调查：8月新增信贷、社融或同比少增，M2增速持续回落",
+                "星展：AI投资逐步回归正常 明年我国GDP增长或放缓至3.5%"
               ]
             }
           ]
@@ -831,14 +831,14 @@
         {
           "source": "Trading Recommendation Agent",
           "title": "A股开盘信息",
-          "generated_at": "2026-12-01 09:04 中国标准时间；覆盖窗口：过去24小时",
-          "updated_at": "2026-12-01 09:04 local",
+          "generated_at": "2026-12-02 09:04 中国标准时间；覆盖窗口：过去24小时",
+          "updated_at": "2026-12-02 09:04 local",
           "highlights": [
-            "交易日：2026-12-01；股票池：cn4000；正式机会为空时应空仓/观望。",
-            "2026-11-30",
-            "截至 2026-11-30，本次行情覆盖 3978/4000 只；22 只缺失，已跳过其当日推荐和统计，继续展示可用内容。",
+            "交易日：2026-12-02；股票池：cn4000；正式机会为空时应空仓/观望。",
+            "2026-12-01",
+            "截至 2026-12-01，本次行情覆盖 3997/4000 只；3 只缺失，已跳过其当日推荐和统计，继续展示可用内容。",
             "本次正式模型未触发可展示机会；按策略应空仓/观望。",
-            "截至 2026-11-30 收盘，从入场开盘价计算累计收益，扣除 15 个基点费用。"
+            "截至 2026-12-01 收盘，从入场开盘价计算累计收益，扣除 15 个基点费用。"
           ],
           "tables": [
             {
@@ -1412,7 +1412,7 @@
   },
   "translation_status": {
     "mode": "local_only",
-    "total": 83,
+    "total": 82,
     "translated": 32,
     "complete": false
   }
