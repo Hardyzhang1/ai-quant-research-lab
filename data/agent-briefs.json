@@ -1,78 +1,78 @@
 {
   "ok": true,
-  "published_at": "2026-12-02 22:01 local",
+  "published_at": "2026-12-03 09:15 local",
   "scope": "accordion_report_digest_latest_only",
   "us_upcoming_earnings": {
-    "market_date": "2026-12-02",
-    "checked_at": "2026-12-02T09:01:33.773035-05:00",
-    "calendar_updated_at": "2026-12-02T09:01:17.827021-05:00",
+    "market_date": "2026-12-03",
+    "checked_at": "2026-12-02T20:15:47.080783-05:00",
+    "calendar_updated_at": "2026-12-02T20:15:45.150353-05:00",
     "status": "ready",
     "stale": false,
     "limit": 10,
     "companies": [
       {
-        "symbol": "CRM",
-        "name": "Salesforce, Inc.",
-        "market_cap_usd": "160065274520.87402",
-        "release_window_start": "2026-12-02T16:00:00-05:00"
+        "symbol": "VEEV",
+        "name": "Veeva Systems Inc.",
+        "market_cap_usd": "44071590946.42639",
+        "release_window_start": "2026-12-03T16:00:00-05:00"
       },
       {
-        "symbol": "SNOW",
-        "name": "Snowflake Inc.",
-        "market_cap_usd": "105741216430.66406",
-        "release_window_start": "2026-12-02T16:00:00-05:00"
+        "symbol": "ULTA",
+        "name": "Ulta Beauty, Inc.",
+        "market_cap_usd": "27757294710.61493",
+        "release_window_start": "2026-12-03T16:00:00-05:00"
       },
       {
-        "symbol": "FIVE",
-        "name": "Five Below, Inc.",
-        "market_cap_usd": "11739722725.820847",
-        "release_window_start": "2026-12-02T16:00:00-05:00"
+        "symbol": "IOT",
+        "name": "Samsara Inc.",
+        "market_cap_usd": "24156214871.25",
+        "release_window_start": "2026-12-03T16:00:00-05:00"
       },
       {
-        "symbol": "NTSK",
-        "name": "Netskope, Inc.",
-        "market_cap_usd": "11313794960.3294",
-        "release_window_start": "2026-12-02T16:00:00-05:00"
+        "symbol": "DOCU",
+        "name": "DocuSign, Inc.",
+        "market_cap_usd": "15157788572.009491",
+        "release_window_start": "2026-12-03T16:00:00-05:00"
       },
       {
-        "symbol": "DSGX",
-        "name": "The Descartes Systems Group Inc.",
-        "market_cap_usd": "7934628290.75",
-        "release_window_start": "2026-12-02T16:00:00-05:00"
+        "symbol": "GWRE",
+        "name": "Guidewire Software, Inc.",
+        "market_cap_usd": "12642572835.0",
+        "release_window_start": "2026-12-03T16:00:00-05:00"
       },
       {
-        "symbol": "AEO",
-        "name": "American Eagle Outfitters, Inc.",
-        "market_cap_usd": "3696667636.486185",
-        "release_window_start": "2026-12-02T16:00:00-05:00"
+        "symbol": "COO",
+        "name": "The Cooper Companies, Inc.",
+        "market_cap_usd": "11321846378.852371",
+        "release_window_start": "2026-12-03T16:00:00-05:00"
       },
       {
-        "symbol": "BLBD",
-        "name": "Blue Bird Corporation",
-        "market_cap_usd": "1982006403.856987",
-        "release_window_start": "2026-12-02T16:00:00-05:00"
+        "symbol": "S",
+        "name": "SentinelOne, Inc.",
+        "market_cap_usd": "8920498576.615557",
+        "release_window_start": "2026-12-03T16:00:00-05:00"
       },
       {
-        "symbol": "DRVN",
-        "name": "Driven Brands Holdings Inc.",
-        "market_cap_usd": "1809828625.5743637",
-        "release_window_start": "2026-12-02T16:00:00-05:00"
+        "symbol": "TTAN",
+        "name": "ServiceTitan, Inc.",
+        "market_cap_usd": "7550542443.973656",
+        "release_window_start": "2026-12-03T16:00:00-05:00"
       },
       {
-        "symbol": "AI",
-        "name": "C3.ai, Inc.",
-        "market_cap_usd": "1734814640.1067352",
-        "release_window_start": "2026-12-02T16:00:00-05:00"
+        "symbol": "PATH",
+        "name": "UiPath, Inc.",
+        "market_cap_usd": "6201749168.294989",
+        "release_window_start": "2026-12-03T16:00:00-05:00"
       },
       {
-        "symbol": "GSHD",
-        "name": "Goosehead Insurance, Inc.",
-        "market_cap_usd": "988768541.4921188",
-        "release_window_start": "2026-12-02T16:00:00-05:00"
+        "symbol": "AGX",
+        "name": "Argan, Inc.",
+        "market_cap_usd": "4491513823.395264",
+        "release_window_start": "2026-12-03T16:00:00-05:00"
       }
     ],
     "source_name": "Yahoo Finance",
-    "source_url": "https://finance.yahoo.com/calendar/earnings?day=2026-12-02",
+    "source_url": "https://finance.yahoo.com/calendar/earnings?day=2026-12-03",
     "fallback": true,
     "partial": false
   },
@@ -716,14 +716,14 @@
     {
       "id": "a-share-pre-market",
       "title": "A share pre market",
-      "updated_at": "2026-12-02 09:04 local",
+      "updated_at": "2026-12-03 09:04 local",
       "summary": "Latest web-formatted report digest. Click to expand; click again to collapse.",
       "reports": [
         {
           "source": "Market News Agent",
           "title": "A股盘前重要金融新闻",
-          "generated_at": "2026-12-02 09:04 中国标准时间；覆盖窗口：过去24小时",
-          "updated_at": "2026-12-02 09:04 local",
+          "generated_at": "2026-12-03 09:04 中国标准时间；覆盖窗口：过去24小时",
+          "updated_at": "2026-12-03 09:04 local",
           "highlights": [],
           "tables": [
             {
@@ -736,35 +736,35 @@
               ],
               "rows": [
                 [
-                  "财联社C50风向指数调查：8月新增信贷、社融或同比少增，M2增速持续回落 - 财联社",
+                  "韩国AI相关出口额3年激增约305%，韩国央行为何“泼冷水” - 第一财经",
+                  "past/upcoming 24h",
+                  "第一财经",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "medium"
+                ],
+                [
+                  "美国11月“小非农”放缓至7.6万，花旗预测美联储将连续加息",
+                  "past/upcoming 24h",
+                  "第一财经",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "medium"
+                ],
+                [
+                  "美CPI反弹幅度超预期 美股三大期指集体走低 | 今夜看点 - 财联社",
                   "past/upcoming 24h",
                   "财联社",
                   "May affect index risk appetite, rates, FX or sector valuation.",
                   "medium"
                 ],
                 [
-                  "星展：AI投资逐步回归正常 明年我国GDP增长或放缓至3.5% - 联合早报",
-                  "past/upcoming 24h",
-                  "联合早报",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
-                ],
-                [
-                  "澳大利亚第三季度GDP同比增长1.9%",
+                  "18:05:18【央行：11月中期借贷便利（MLF）净回笼2000亿元】 - 财联社",
                   "past/upcoming 24h",
                   "财联社",
                   "May affect index risk appetite, rates, FX or sector valuation.",
                   "medium"
                 ],
                 [
-                  "韩国央行：核心通胀率将维持在约3%的高位",
-                  "past/upcoming 24h",
-                  "财联社",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
-                ],
-                [
-                  "欧洲央行接班战提速：两大热门一鸽一鹰 三个关键席位待定 - 财联社",
+                  "超大头寸押注“降息交易”：交易员正豪赌美联储犯错？ - 财联社",
                   "past/upcoming 24h",
                   "财联社",
                   "May affect index risk appetite, rates, FX or sector valuation.",
@@ -772,11 +772,11 @@
                 ]
               ],
               "row_titles": [
-                "财联社C50风向指数调查：8月新增信贷、社融或同比少增，M2增速持续回落 - 财联社",
-                "星展：AI投资逐步回归正常 明年我国GDP增长或放缓至3.5% - 联合早报",
-                "澳大利亚第三季度GDP同比增长1.9%",
-                "韩国央行：核心通胀率将维持在约3%的高位",
-                "欧洲央行接班战提速：两大热门一鸽一鹰 三个关键席位待定 - 财联社"
+                "韩国AI相关出口额3年激增约305%，韩国央行为何“泼冷水” - 第一财经",
+                "美国11月“小非农”放缓至7.6万，花旗预测美联储将连续加息",
+                "美CPI反弹幅度超预期 美股三大期指集体走低 | 今夜看点 - 财联社",
+                "18:05:18【央行：11月中期借贷便利（MLF）净回笼2000亿元】 - 财联社",
+                "超大头寸押注“降息交易”：交易员正豪赌美联储犯错？ - 财联社"
               ]
             },
             {
@@ -788,42 +788,42 @@
               ],
               "rows": [
                 [
-                  "09:21:13【2024年10月8日以来新高！A股融资净买额572.65亿 半导体板块获超百亿加仓】 财联社 · 2026-12-01T01:22:21+00:00",
+                  "太空算力竞赛再添欧洲玩家！星地协同提速 这3股业绩倍增可期(名单) 东方财富研究中心 · 2026-12-02T23:02:09+00:00",
                   "-",
                   "待判断",
                   "—"
                 ],
                 [
-                  "2026中国城市规划年会“美丽城市建设的投融资机制创新”学术研讨会召开 新华网浙江 · 2026-12-01T08:16:59+00:00",
+                  "韩国AI相关出口额3年激增约305%，韩国央行为何“泼冷水” 第一财经 · 2026-12-02T10:02:57+00:00",
                   "-",
                   "待判断",
                   "—"
                 ],
                 [
-                  "中国神华H股首次再融资敲定 AH两地累融1194亿分红5241亿 新浪财经_金融信息服务商 · 2026-12-01T01:51:27+00:00",
-                  "601088",
-                  "待判断",
-                  "—"
-                ],
-                [
-                  "财联社C50风向指数调查：8月新增信贷、社融或同比少增，M2增速持续回落 财联社 · 2026-12-01T15:21:19+00:00",
+                  "【早报】美股存储、半导体股，全线爆发；首批18只主动ETF获批；10余家A股公司宣布回购 财联社 · 2026-12-02T02:03:03+00:00",
                   "-",
                   "待判断",
                   "—"
                 ],
                 [
-                  "星展：AI投资逐步回归正常 明年我国GDP增长或放缓至3.5% 联合早报 · 2026-12-01T08:44:52+00:00",
+                  "港股早报 | 富时罗素中国指数系列调整 黄仁勋谈开源AI发展 财联社 · 2026-12-03T00:41:00+00:00",
+                  "-",
+                  "待判断",
+                  "—"
+                ],
+                [
+                  "【环球财经】英国宣布将制裁俄版“星链”研发企业 新华社 · 2026-12-03T00:20:14+00:00",
                   "-",
                   "待判断",
                   "—"
                 ]
               ],
               "row_titles": [
-                "09:21:13【2024年10月8日以来新高！A股融资净买额572.65亿 半导体板块获超百亿加仓】",
-                "2026中国城市规划年会“美丽城市建设的投融资机制创新”学术研讨会召开",
-                "中国神华H股首次再融资敲定 AH两地累融1194亿分红5241亿",
-                "财联社C50风向指数调查：8月新增信贷、社融或同比少增，M2增速持续回落",
-                "星展：AI投资逐步回归正常 明年我国GDP增长或放缓至3.5%"
+                "太空算力竞赛再添欧洲玩家！星地协同提速 这3股业绩倍增可期(名单)",
+                "韩国AI相关出口额3年激增约305%，韩国央行为何“泼冷水”",
+                "【早报】美股存储、半导体股，全线爆发；首批18只主动ETF获批；10余家A股公司宣布回购",
+                "港股早报 | 富时罗素中国指数系列调整 黄仁勋谈开源AI发展",
+                "【环球财经】英国宣布将制裁俄版“星链”研发企业"
               ]
             }
           ]
@@ -831,14 +831,14 @@
         {
           "source": "Trading Recommendation Agent",
           "title": "A股开盘信息",
-          "generated_at": "2026-12-02 09:04 中国标准时间；覆盖窗口：过去24小时",
-          "updated_at": "2026-12-02 09:04 local",
+          "generated_at": "2026-12-03 09:04 中国标准时间；覆盖窗口：过去24小时",
+          "updated_at": "2026-12-03 09:04 local",
           "highlights": [
-            "交易日：2026-12-02；股票池：cn4000；正式机会为空时应空仓/观望。",
-            "2026-12-01",
-            "截至 2026-12-01，本次行情覆盖 3997/4000 只；3 只缺失，已跳过其当日推荐和统计，继续展示可用内容。",
+            "交易日：2026-12-03；股票池：cn4000；正式机会为空时应空仓/观望。",
+            "2026-12-02",
+            "截至 2026-12-02，本次行情覆盖 3988/4000 只；12 只缺失，已跳过其当日推荐和统计，继续展示可用内容。",
             "本次正式模型未触发可展示机会；按策略应空仓/观望。",
-            "截至 2026-12-01 收盘，从入场开盘价计算累计收益，扣除 15 个基点费用。"
+            "截至 2026-12-02 收盘，从入场开盘价计算累计收益，扣除 15 个基点费用。"
           ],
           "tables": [
             {
@@ -1516,7 +1516,7 @@
   },
   "translation_status": {
     "mode": "local_only",
-    "total": 101,
+    "total": 102,
     "translated": 31,
     "complete": false
   }
