@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "published_at": "2026-12-04 18:23 local",
+  "published_at": "2026-12-04 22:02 local",
   "scope": "accordion_report_digest_latest_only",
   "us_upcoming_earnings": {
     "market_date": "2026-12-04",
-    "checked_at": "2026-12-04T05:23:38.670886-05:00",
-    "calendar_updated_at": "2026-12-04T05:23:36.952894-05:00",
+    "checked_at": "2026-12-04T09:02:05.760002-05:00",
+    "calendar_updated_at": "2026-12-04T09:01:49.404130-05:00",
     "status": "ready",
     "stale": false,
     "limit": 10,
@@ -20,6 +20,12 @@
         "symbol": "DRVN",
         "name": "Driven Brands Holdings Inc.",
         "market_cap_usd": "1806528953.7325974",
+        "release_window_start": "2026-12-04T16:00:00-05:00"
+      },
+      {
+        "symbol": "VZLA",
+        "name": "Vizsla Silver Corp.",
+        "market_cap_usd": "1157485399.3339138",
         "release_window_start": "2026-12-04T16:00:00-05:00"
       },
       {
@@ -1042,14 +1048,14 @@
     {
       "id": "us-pre-market",
       "title": "US pre market",
-      "updated_at": "2026-12-03 22:01 local",
+      "updated_at": "2026-12-04 22:01 local",
       "summary": "Latest web-formatted report digest. Click to expand; click again to collapse.",
       "reports": [
         {
           "source": "Market News Agent",
           "title": "美股盘前重要金融新闻",
-          "generated_at": "2026-12-03 22:01 中国标准时间；覆盖窗口：过去24小时",
-          "updated_at": "2026-12-03 22:01 local",
+          "generated_at": "2026-12-04 22:01 中国标准时间；覆盖窗口：过去24小时",
+          "updated_at": "2026-12-04 22:01 local",
           "highlights": [],
           "tables": [
             {
@@ -1062,11 +1068,47 @@
               ],
               "rows": [
                 [
-                  "过去24小时未抓到明确的宏观数据/Fed日历事件。"
+                  "Dollar set for sixth weekly gain as AI jitters, Fed outlook drive demand - CNBC",
+                  "past/upcoming 24h",
+                  "CNBC",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "medium"
+                ],
+                [
+                  "Philippine Inflation Eases to 7.4% on Rate Hikes, Oil Retreat - Bloomberg.com",
+                  "past/upcoming 24h",
+                  "Bloomberg.com",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "medium"
+                ],
+                [
+                  "Old oil tankers left to rust under US sanctions are now in demand as the Iran war makes new ones to...",
+                  "past/upcoming 24h",
+                  "Yahoo Finance",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "medium"
+                ],
+                [
+                  "What Treasury Yields And AI Credit Markets Can Tell Us About The Rally - Yahoo Finance Singapore",
+                  "past/upcoming 24h",
+                  "Yahoo Finance Singapore",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "medium"
+                ],
+                [
+                  "U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4% - CNBC",
+                  "past/upcoming 24h",
+                  "CNBC",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "medium"
                 ]
               ],
               "row_titles": [
-                "过去24小时未抓到明确的宏观数据/Fed日历事件。"
+                "Dollar set for sixth weekly gain as AI jitters, Fed outlook drive demand - CNBC",
+                "Philippine Inflation Eases to 7.4% on Rate Hikes, Oil Retreat - Bloomberg.com",
+                "Old oil tankers left to rust under US sanctions are now in demand as the Iran war makes new ones too expensive to insure - Yahoo Finance",
+                "What Treasury Yields And AI Credit Markets Can Tell Us About The Rally - Yahoo Finance Singapore",
+                "U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4% - CNBC"
               ]
             },
             {
@@ -1078,42 +1120,42 @@
               ],
               "rows": [
                 [
-                  "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S. CNBC · 2...",
-                  "NVDA",
-                  "待判断",
-                  "—"
-                ],
-                [
-                  "Bessent says Europe is doing ‘nothing’ on AI. This French minister spells out why he’s wrong CNBC ·...",
+                  "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut MarketWatch...",
                   "-",
                   "待判断",
                   "—"
                 ],
                 [
-                  "Bitcoin vs. AI: Inside the high-stakes competition for capital CNBC · 2026-12-03T12:00:01+00:00",
+                  "Clothing chain with more than 500 stores in the US closing all locations after bankruptcy NBC 5 Chi...",
                   "-",
                   "待判断",
                   "—"
                 ],
                 [
-                  "Modi’s push to redraw India's electoral map gets parliamentary approval as rivals warn of power gra...",
+                  "The cyber industry’s 'open [redacted-secret]",
                   "-",
                   "待判断",
                   "—"
                 ],
                 [
-                  "Salesforce stock sinks 10% on weak earnings and revenue forecast CNBC · 2026-12-03T09:16:06+00:00",
-                  "CRM",
+                  "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness CNBC · 2026-12-...",
+                  "-",
+                  "待判断",
+                  "—"
+                ],
+                [
+                  "Meren Energy Announces $35 Mln Share Buyback Program Nasdaq · 2026-12-04T07:51:00+00:00",
+                  "-",
                   "待判断",
                   "—"
                 ]
               ],
               "row_titles": [
-                "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-                "Bessent says Europe is doing ‘nothing’ on AI. This French minister spells out why he’s wrong",
-                "Bitcoin vs. AI: Inside the high-stakes competition for capital",
-                "Modi’s push to redraw India's electoral map gets parliamentary approval as rivals warn of power grab",
-                "Salesforce stock sinks 10% on weak earnings and revenue forecast"
+                "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+                "Clothing chain with more than 500 stores in the US closing all locations after bankruptcy",
+                "The cyber industry’s 'open [redacted-secret]",
+                "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+                "Meren Energy Announces $35 Mln Share Buyback Program"
               ]
             }
           ]
@@ -1121,15 +1163,63 @@
         {
           "source": "Trading Recommendation Agent",
           "title": "美股开盘信息",
-          "generated_at": "2026-12-03 22:01 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
-          "updated_at": "2026-12-03 22:01 local",
+          "generated_at": "2026-12-04 22:00 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
+          "updated_at": "2026-12-04 22:01 local",
           "highlights": [
-            "宏观事件覆盖层：未识别到明显宏观事件冲击。",
+            "宏观事件覆盖层：oil_shock=11；macro_rates=10；geopolitical_risk=9；risk_deescalation=3",
             "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
-            "今日待发布财报 · 市值前五",
-            "财报日历暂不可用，未列出公司；不影响邮件其余内容。"
+            "风险缓和/修复：达到调分门槛；方向证据 5 vs 反向 3；不同标题 4，不同来源 4，一线来源 1；市场代理确认 否",
+            "油价/能源走弱：达到调分门槛；方向证据 2 vs 反向 1；不同标题 2，不同来源 2，一线来源 1；市场代理确认 否",
+            "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns - The Guardian"
           ],
-          "tables": []
+          "tables": [
+            {
+              "headers": [
+                "序号",
+                "公司",
+                "代码",
+                "市值（美元）",
+                "预计发布时段（美东）"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "Kenon Holdings Ltd.",
+                  "KEN",
+                  "3,358,386,028",
+                  "12-04 16:00 EST 后（盘后）"
+                ],
+                [
+                  "2",
+                  "Driven Brands Holdings Inc.",
+                  "DRVN",
+                  "1,806,528,954",
+                  "12-04 16:00 EST 后（盘后）"
+                ],
+                [
+                  "3",
+                  "Vizsla Silver Corp.",
+                  "VZLA",
+                  "1,157,485,399",
+                  "12-04 16:00 EST 后（盘后）"
+                ],
+                [
+                  "4",
+                  "Blaize Holdings, Inc.",
+                  "BZAI",
+                  "23,927,215",
+                  "12-04 16:00 EST 后（盘后）"
+                ],
+                [
+                  "5",
+                  "Century Casinos, Inc.",
+                  "CNTY",
+                  "10,973,699",
+                  "12-04 16:00 EST 后（盘后）"
+                ]
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1406,9 +1496,13 @@
       "zh": "美股盘前重要金融新闻",
       "en": "US pre-market financial news"
     },
-    "宏观事件覆盖层：未识别到明显宏观事件冲击。": {
-      "zh": "宏观事件覆盖层：未识别到明显宏观事件冲击。",
-      "en": "Macro-event overlay: no clear macro-event shock detected."
+    "past/upcoming 24h": {
+      "zh": "过去 / 未来 24 小时",
+      "en": "past/upcoming 24h"
+    },
+    "May affect index risk appetite, rates, FX or sector valuation.": {
+      "zh": "可能影响指数风险偏好、利率、汇率或行业估值。",
+      "en": "May affect index risk appetite, rates, FX or sector valuation."
     },
     "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。": {
       "zh": "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
@@ -1421,8 +1515,8 @@
   },
   "translation_status": {
     "mode": "local_only",
-    "total": 107,
-    "translated": 31,
+    "total": 127,
+    "translated": 32,
     "complete": false
   }
 }
