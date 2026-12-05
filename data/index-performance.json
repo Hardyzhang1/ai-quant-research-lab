@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "published_at": "2026-12-04 22:02:05 Asia/Shanghai",
-  "as_of": "2026-12-04",
+  "published_at": "2026-12-05 09:23:15 Asia/Shanghai",
+  "as_of": "2026-12-05",
   "scope": "major_global_indices_latest_vs_previous_close",
   "note": "Latest level and change versus previous close. Session timing differs by market.",
   "indices": [
@@ -11,7 +11,7 @@
       "symbol": "sh000001",
       "last": 3618.69,
       "change_pct": -1.24,
-      "status": "Latest close"
+      "status": "Intraday"
     },
     {
       "region": "China",
@@ -19,7 +19,7 @@
       "symbol": "sh000300",
       "last": 4005.79,
       "change_pct": -1.33,
-      "status": "Latest close"
+      "status": "Intraday"
     },
     {
       "region": "Hong Kong",
@@ -27,7 +27,7 @@
       "symbol": "hkHSI",
       "last": 22272.52,
       "change_pct": -1.17,
-      "status": "Latest close"
+      "status": "Intraday"
     },
     {
       "region": "Japan",
@@ -35,54 +35,54 @@
       "symbol": ".N225",
       "last": 59944.73,
       "change_pct": -2.7,
-      "status": "Latest close"
+      "status": "Intraday"
     },
     {
       "region": "United Kingdom",
       "name": "FTSE 100",
       "symbol": ".FTSE",
-      "last": 11012.59,
-      "change_pct": 0.79,
+      "last": 10976.26,
+      "change_pct": 0.46,
       "status": "Latest / overseas"
     },
     {
       "region": "Germany",
       "name": "DAX",
       "symbol": ".GDAXI",
-      "last": 25973.73,
-      "change_pct": 0.62,
+      "last": 25917.05,
+      "change_pct": 0.4,
       "status": "Latest / overseas"
     },
     {
       "region": "France",
       "name": "CAC 40",
       "symbol": ".FCHI",
-      "last": 8400.79,
-      "change_pct": 0.42,
+      "last": 8347.4,
+      "change_pct": -0.22,
       "status": "Latest / overseas"
     },
     {
       "region": "United States",
       "name": "S&P 500",
       "symbol": "us.INX",
-      "last": 7405.98,
-      "change_pct": 0.06,
+      "last": 7297.07,
+      "change_pct": -1.47,
       "status": "Latest / overnight"
     },
     {
       "region": "United States",
       "name": "Nasdaq",
       "symbol": "us.IXIC",
-      "last": 24773.02,
-      "change_pct": 0.34,
+      "last": 24186.78,
+      "change_pct": -2.37,
       "status": "Latest / overnight"
     },
     {
       "region": "United States",
       "name": "Dow Jones",
       "symbol": "us.DJI",
-      "last": 51156.87,
-      "change_pct": -0.2,
+      "last": 50760.79,
+      "change_pct": -0.77,
       "status": "Latest / overnight"
     }
   ],
