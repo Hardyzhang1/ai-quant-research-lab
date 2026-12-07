@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "published_at": "2026-12-07 18:22 local",
+  "published_at": "2026-12-07 22:02 local",
   "scope": "accordion_report_digest_latest_only",
   "us_upcoming_earnings": {
     "market_date": "2026-12-07",
-    "checked_at": "2026-12-07T05:22:45.257495-05:00",
-    "calendar_updated_at": "2026-12-07T05:22:38.988516-05:00",
+    "checked_at": "2026-12-07T09:02:17.748992-05:00",
+    "calendar_updated_at": "2026-12-07T09:02:00.300234-05:00",
     "status": "ready",
     "stale": false,
     "limit": 10,
@@ -1060,14 +1060,14 @@
     {
       "id": "us-pre-market",
       "title": "US pre market",
-      "updated_at": "2026-12-04 22:01 local",
+      "updated_at": "2026-12-07 22:02 local",
       "summary": "Latest web-formatted report digest. Click to expand; click again to collapse.",
       "reports": [
         {
           "source": "Market News Agent",
           "title": "美股盘前重要金融新闻",
-          "generated_at": "2026-12-04 22:01 中国标准时间；覆盖窗口：过去24小时",
-          "updated_at": "2026-12-04 22:01 local",
+          "generated_at": "2026-12-07 22:02 中国标准时间；覆盖窗口：过去24小时",
+          "updated_at": "2026-12-07 22:02 local",
           "highlights": [],
           "tables": [
             {
@@ -1080,47 +1080,47 @@
               ],
               "rows": [
                 [
-                  "Dollar set for sixth weekly gain as AI jitters, Fed outlook drive demand - CNBC",
-                  "past/upcoming 24h",
-                  "CNBC",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "美联储FOMC利率决议前的市场定价升温",
+                  "新闻未列明具体时点；以官方经济日历为准，通常在美国东部时间周三下午公布",
+                  "多家媒体称市场正为本周Fed决议及后续路径重新定价，利率预期偏紧",
+                  "直接影响美股估值、美元、美债收益率与银行净息差预期",
+                  "high"
+                ],
+                [
+                  "美国关键通胀数据将决定Fed后续措辞",
+                  "新闻未列明具体时点；常见为美国东部时间周内固定发布窗口，以上周/本周经济日历为准",
+                  "美元走强、美债收益率高位企稳，说明市场正等待通胀确认",
+                  "影响实际利率、成长股估值和大类资产轮动",
+                  "high"
+                ],
+                [
+                  "美国国债拍卖与收益率高位波动",
+                  "新闻未列明具体时点；本周常规拍卖安排以财政部日程为准",
+                  "CNBC称本周有约1190亿美元国债拍卖，收益率维持高位",
+                  "影响折现率、金融条件和股市风险偏好",
                   "medium"
                 ],
                 [
-                  "Philippine Inflation Eases to 7.4% on Rate Hikes, Oil Retreat - Bloomberg.com",
-                  "past/upcoming 24h",
-                  "Bloomberg.com",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "美国就业数据再度引发增长与通胀双重解读",
+                  "官员/媒体解读已发生，见新闻发布时间",
+                  "Reuters称较弱的就业数据重新激活Fed对劳动力市场健康度的讨论",
+                  "影响降息/加息路径预期与周期股表现",
                   "medium"
                 ],
                 [
-                  "Old oil tankers left to rust under US sanctions are now in demand as the Iran war makes new ones to...",
-                  "past/upcoming 24h",
-                  "Yahoo Finance",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
-                ],
-                [
-                  "What Treasury Yields And AI Credit Markets Can Tell Us About The Rally - Yahoo Finance Singapore",
-                  "past/upcoming 24h",
-                  "Yahoo Finance Singapore",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
-                ],
-                [
-                  "U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4% - CNBC",
-                  "past/upcoming 24h",
-                  "CNBC",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "美元指数走强，跨国公司汇兑环境趋紧",
+                  "官员/市场行情已发生，见新闻发布时间",
+                  "多篇报道提到美元在Fed与通胀前走强或高位运行",
+                  "影响跨国公司海外收入折算与全球风险资产估值",
                   "medium"
                 ]
               ],
               "row_titles": [
-                "Dollar set for sixth weekly gain as AI jitters, Fed outlook drive demand - CNBC",
-                "Philippine Inflation Eases to 7.4% on Rate Hikes, Oil Retreat - Bloomberg.com",
-                "Old oil tankers left to rust under US sanctions are now in demand as the Iran war makes new ones too expensive to insure - Yahoo Finance",
-                "What Treasury Yields And AI Credit Markets Can Tell Us About The Rally - Yahoo Finance Singapore",
-                "U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4% - CNBC"
+                "美联储FOMC利率决议前的市场定价升温",
+                "美国关键通胀数据将决定Fed后续措辞",
+                "美国国债拍卖与收益率高位波动",
+                "美国就业数据再度引发增长与通胀双重解读",
+                "美元指数走强，跨国公司汇兑环境趋紧"
               ]
             },
             {
@@ -1132,42 +1132,42 @@
               ],
               "rows": [
                 [
-                  "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut MarketWatch...",
-                  "-",
-                  "待判断",
-                  "—"
+                  "Tesla与SpaceX终止并购谈判，估值分歧导致潜在合并方案流产 CNBC · 2026-12-07T13:46:18+00:00 CNBC等多家媒体称，Tesla与SpaceX已结束合并谈判，核...",
+                  "TSLA",
+                  "利空",
+                  "有CNBC与Reuters相关报道，且多家后续媒体跟进；属于明确的公司交易/资本结构事件，不是单纯传闻。 位置：电动车与航天资产整合的资本市场定价层 瓶颈：not clear 证据：强；研究优先级：..."
                 ],
                 [
-                  "Clothing chain with more than 500 stores in the US closing all locations after bankruptcy NBC 5 Chi...",
+                  "Blue Origin完成首轮外部融资后估值约1400亿美元，贝索斯航天资产再定价 CNBC · 2026-12-07T12:52:19+00:00 CNBC称Blue Origin已关闭首轮外部融...",
                   "-",
-                  "待判断",
-                  "—"
+                  "中性",
+                  "来自CNBC的融资完成与估值报道，属于重大未上市公司资本事件，信息明确。 位置：商业航天发射、火箭推进和深空基础设施 瓶颈：资本与长期制造/发射能力 证据：强；研究优先级：高 反方风险：估值提升不等..."
                 ],
                 [
-                  "The cyber industry’s 'open [redacted-secret]",
-                  "-",
+                  "Nvidia临近财报与财务披露窗口，AI交易再受考验 Reuters · 2026-12-07T12:51:25+00:00 Reuters与多家财经媒体强调，市场正在为Nvidia财报/披露与美联...",
+                  "NVDA, AVGO, AMD, MSFT",
                   "待判断",
-                  "—"
+                  "多家一线媒体在同一时间窗口反复提及Nvidia财报与Fed决议的交叉影响，属于明确的市场主线事件。 位置：AI芯片设计、数据中心加速卡与生态平台 瓶颈：AI算力供给与资本开支预期 证据：强；研究优先..."
                 ],
                 [
-                  "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness CNBC · 2026-12-...",
-                  "-",
+                  "Broadcom业绩前夕成为AI交易风向标，市场押注能否稳定科技股 Yahoo Finance · 2026-12-07T12:13:14+00:00 市场报道显示，投资者正把Broadcom本周业...",
+                  "AVGO, NVDA, MSFT",
                   "待判断",
-                  "—"
+                  "Reuters、Yahoo Finance与多家财经媒体都在同一主题下将Broadcom业绩列为本周重点。 位置：AI网络芯片、定制加速器与企业软件 瓶颈：AI推理/互联带宽与客户资本开支信心 证据..."
                 ],
                 [
-                  "Meren Energy Announces $35 Mln Share Buyback Program Nasdaq · 2026-12-04T07:51:00+00:00",
-                  "-",
-                  "待判断",
-                  "—"
+                  "美国股票期货在Fed会议、通胀数据与AI事件前承压，风险偏好转谨慎 Reuters · 2026-12-07T12:51:25+00:00 Reuters、WSJ和CNBC均称，美股期货在美联储加息...",
+                  "AAPL, MSFT, NVDA, AMZN, GOOGL, META, AVGO, TSLA, JPM",
+                  "利空",
+                  "多家权威财经媒体同步指向同一风险组合：Fed、通胀、AI财报与期货走弱。 位置：美国股指与大型科技定价环境 瓶颈：实际利率、估值倍数与AI风险偏好 证据：强；研究优先级：高 反方风险：若后续数据/政..."
                 ]
               ],
               "row_titles": [
-                "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
-                "Clothing chain with more than 500 stores in the US closing all locations after bankruptcy",
-                "The cyber industry’s 'open [redacted-secret]",
-                "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-                "Meren Energy Announces $35 Mln Share Buyback Program"
+                "Tesla与SpaceX终止并购谈判，估值分歧导致潜在合并方案流产",
+                "Blue Origin完成首轮外部融资后估值约1400亿美元，贝索斯航天资产再定价",
+                "Nvidia临近财报与财务披露窗口，AI交易再受考验",
+                "Broadcom业绩前夕成为AI交易风向标，市场押注能否稳定科技股",
+                "美国股票期货在Fed会议、通胀数据与AI事件前承压，风险偏好转谨慎"
               ]
             }
           ]
@@ -1175,14 +1175,14 @@
         {
           "source": "Trading Recommendation Agent",
           "title": "美股开盘信息",
-          "generated_at": "2026-12-04 22:00 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
-          "updated_at": "2026-12-04 22:01 local",
+          "generated_at": "2026-12-07 22:01 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
+          "updated_at": "2026-12-07 22:02 local",
           "highlights": [
-            "宏观事件覆盖层：oil_shock=11；macro_rates=10；geopolitical_risk=9；risk_deescalation=3",
+            "宏观事件覆盖层：macro_rates=7；rates_hawkish=1；semis_event=1",
             "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
-            "风险缓和/修复：达到调分门槛；方向证据 5 vs 反向 3；不同标题 4，不同来源 4，一线来源 1；市场代理确认 否",
-            "油价/能源走弱：达到调分门槛；方向证据 2 vs 反向 1；不同标题 2，不同来源 2，一线来源 1；市场代理确认 否",
-            "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns - The Guardian"
+            "The Fed is set to raise rates this week. Its next move is less clear. - Yahoo Finance",
+            "Trump Administration Shines a Light on an ‘Intriguing’ Fed-Treasury Idea - Bloomberg",
+            "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike - Reuters"
           ],
           "tables": [
             {
@@ -1196,38 +1196,38 @@
               "rows": [
                 [
                   "1",
-                  "Kenon Holdings Ltd.",
-                  "KEN",
-                  "3,358,386,028",
-                  "12-04 16:00 EST 后（盘后）"
+                  "Toll Brothers, Inc.",
+                  "TOL",
+                  "13,412,917,095",
+                  "12-07 16:00 EST 后（盘后）"
                 ],
                 [
                   "2",
-                  "Driven Brands Holdings Inc.",
-                  "DRVN",
-                  "1,806,528,954",
-                  "12-04 16:00 EST 后（盘后）"
+                  "Kenon Holdings Ltd.",
+                  "KEN",
+                  "3,369,329,141",
+                  "12-07 16:00 EST 后（盘后）"
                 ],
                 [
                   "3",
-                  "Vizsla Silver Corp.",
-                  "VZLA",
-                  "1,157,485,399",
-                  "12-04 16:00 EST 后（盘后）"
+                  "Driven Brands Holdings Inc.",
+                  "DRVN",
+                  "1,816,427,812",
+                  "12-07 16:00 EST 后（盘后）"
                 ],
                 [
                   "4",
-                  "Blaize Holdings, Inc.",
-                  "BZAI",
-                  "23,927,215",
-                  "12-04 16:00 EST 后（盘后）"
+                  "Vizsla Silver Corp.",
+                  "VZLA",
+                  "1,178,788,791",
+                  "12-07 16:00 EST 后（盘后）"
                 ],
                 [
                   "5",
-                  "Century Casinos, Inc.",
-                  "CNTY",
-                  "10,973,699",
-                  "12-04 16:00 EST 后（盘后）"
+                  "Goosehead Insurance, Inc.",
+                  "GSHD",
+                  "1,072,316,347",
+                  "12-07 16:00 EST 后（盘后）"
                 ]
               ]
             }
@@ -1512,14 +1512,6 @@
       "zh": "美股盘前重要金融新闻",
       "en": "US pre-market financial news"
     },
-    "past/upcoming 24h": {
-      "zh": "过去 / 未来 24 小时",
-      "en": "past/upcoming 24h"
-    },
-    "May affect index risk appetite, rates, FX or sector valuation.": {
-      "zh": "可能影响指数风险偏好、利率、汇率或行业估值。",
-      "en": "May affect index risk appetite, rates, FX or sector valuation."
-    },
     "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。": {
       "zh": "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
       "en": "Used for small weighting adjustments across energy / defense, high-beta technology, financials, consumer cyclicals and semiconductors. Historical policy score adjustments require headline / source diversity. Does not invoke [redacted-model] and is not a conclusion about news facts."
@@ -1531,8 +1523,8 @@
   },
   "translation_status": {
     "mode": "local_only",
-    "total": 127,
-    "translated": 33,
+    "total": 146,
+    "translated": 31,
     "complete": false
   }
 }
