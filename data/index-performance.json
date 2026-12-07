@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "published_at": "2026-12-05 09:23:15 Asia/Shanghai",
-  "as_of": "2026-12-05",
+  "published_at": "2026-12-07 09:15:32 Asia/Shanghai",
+  "as_of": "2026-12-07",
   "scope": "major_global_indices_latest_vs_previous_close",
   "note": "Latest level and change versus previous close. Session timing differs by market.",
   "indices": [
@@ -9,8 +9,8 @@
       "region": "China",
       "name": "SSE Composite",
       "symbol": "sh000001",
-      "last": 3618.69,
-      "change_pct": -1.24,
+      "last": 3618.63,
+      "change_pct": -0.0,
       "status": "Intraday"
     },
     {
@@ -18,7 +18,7 @@
       "name": "CSI 300",
       "symbol": "sh000300",
       "last": 4005.79,
-      "change_pct": -1.33,
+      "change_pct": 0.0,
       "status": "Intraday"
     },
     {
@@ -26,15 +26,15 @@
       "name": "Hang Seng",
       "symbol": "hkHSI",
       "last": 22272.52,
-      "change_pct": -1.17,
+      "change_pct": 0.0,
       "status": "Intraday"
     },
     {
       "region": "Japan",
       "name": "Nikkei 225",
       "symbol": ".N225",
-      "last": 59944.73,
-      "change_pct": -2.7,
+      "last": 59825.09,
+      "change_pct": -0.2,
       "status": "Intraday"
     },
     {
