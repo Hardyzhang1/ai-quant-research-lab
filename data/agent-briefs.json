@@ -1,80 +1,15 @@
 {
   "ok": true,
-  "published_at": "2026-12-09 18:22 local",
+  "published_at": "2026-12-09 22:02 local",
   "scope": "accordion_report_digest_latest_only",
   "us_upcoming_earnings": {
     "market_date": "2026-12-09",
-    "checked_at": "2026-12-09T05:23:01.773576-05:00",
-    "calendar_updated_at": "2026-12-09T05:22:58.631929-05:00",
-    "status": "ready",
+    "checked_at": "2026-12-09T09:02:59.839355-05:00",
+    "calendar_updated_at": null,
+    "status": "unavailable",
     "stale": false,
     "limit": 10,
-    "companies": [
-      {
-        "symbol": "AVGO",
-        "name": "Broadcom Inc.",
-        "market_cap_usd": "1489563503864.8943",
-        "release_window_start": "2026-12-09T16:00:00-05:00"
-      },
-      {
-        "symbol": "ADBE",
-        "name": "Adobe Inc.",
-        "market_cap_usd": "85849736712.64648",
-        "release_window_start": "2026-12-09T16:00:00-05:00"
-      },
-      {
-        "symbol": "MTN",
-        "name": "Vail Resorts, Inc.",
-        "market_cap_usd": "4915806718.5321045",
-        "release_window_start": "2026-12-09T16:00:00-05:00"
-      },
-      {
-        "symbol": "KEN",
-        "name": "Kenon Holdings Ltd.",
-        "market_cap_usd": "3334937408.0",
-        "release_window_start": "2026-12-09T16:00:00-05:00"
-      },
-      {
-        "symbol": "VZLA",
-        "name": "Vizsla Silver Corp.",
-        "market_cap_usd": "1114878615.3269482",
-        "release_window_start": "2026-12-09T16:00:00-05:00"
-      },
-      {
-        "symbol": "DAKT",
-        "name": "Daktronics, Inc.",
-        "market_cap_usd": "822865270.8534241",
-        "release_window_start": "2026-12-09T16:00:00-05:00"
-      },
-      {
-        "symbol": "FEIM",
-        "name": "Frequency Electronics, Inc.",
-        "market_cap_usd": "649228600.0501671",
-        "release_window_start": "2026-12-09T16:00:00-05:00"
-      },
-      {
-        "symbol": "MEI",
-        "name": "Methode Electronics, Inc.",
-        "market_cap_usd": "358945672.8319931",
-        "release_window_start": "2026-12-09T16:00:00-05:00"
-      },
-      {
-        "symbol": "OXM",
-        "name": "Oxford Industries, Inc.",
-        "market_cap_usd": "332817237.99523544",
-        "release_window_start": "2026-12-09T16:00:00-05:00"
-      },
-      {
-        "symbol": "JACK",
-        "name": "Jack in the Box Inc.",
-        "market_cap_usd": "238782654.8418331",
-        "release_window_start": "2026-12-09T16:00:00-05:00"
-      }
-    ],
-    "source_name": "Yahoo Finance",
-    "source_url": "https://finance.yahoo.com/calendar/earnings?day=2026-12-09",
-    "fallback": true,
-    "partial": false
+    "companies": []
   },
   "ashare_maturity_validation": {
     "ok": true,
@@ -1060,14 +995,14 @@
     {
       "id": "us-pre-market",
       "title": "US pre market",
-      "updated_at": "2026-12-08 22:01 local",
+      "updated_at": "2026-12-09 22:02 local",
       "summary": "Latest web-formatted report digest. Click to expand; click again to collapse.",
       "reports": [
         {
           "source": "Market News Agent",
           "title": "美股盘前重要金融新闻",
-          "generated_at": "2026-12-08 22:01 中国标准时间；覆盖窗口：过去24小时",
-          "updated_at": "2026-12-08 22:01 local",
+          "generated_at": "2026-12-09 22:02 中国标准时间；覆盖窗口：过去24小时",
+          "updated_at": "2026-12-09 22:02 local",
           "highlights": [],
           "tables": [
             {
@@ -1080,47 +1015,47 @@
               ],
               "rows": [
                 [
-                  "美联储议息决议前，股指期货小幅走高但市场仍围绕政策结果定价",
-                  "盘前，具体决议时点以美联储官方日程为准",
-                  "美国股指期货上涨，市场关注Fed利率决定、Nvidia相关不确定性与油价回落",
-                  "直接影响成长股估值、金融条件与风险偏好",
-                  "high"
-                ],
-                [
-                  "市场对本次FOMC加息后仍可能在春季继续加息的担忧升温",
-                  "新闻未列明具体时点；以官方经济日历和FOMC声明为准",
-                  "CNBC 引述调查/讨论称通胀黏性可能支持后续再次加息预期",
-                  "影响利率曲线、美元和科技股估值",
-                  "high"
-                ],
-                [
-                  "华尔街聚焦美联储可能成为股市下一大风险变量",
-                  "盘前评论，见新闻发布时间",
-                  "市场情绪对联储决策敏感，担心政策路径偏紧",
-                  "影响开盘风险偏好与板块轮动",
+                  "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+                  "past/upcoming 24h",
+                  "CNBC",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
                   "medium"
                 ],
                 [
-                  "欧洲股市在油价下跌背景下走高，等待美联储决议",
-                  "盘前欧市时段",
-                  "油价回落支撑风险资产情绪",
-                  "为美股开盘提供风险偏好参照",
+                  "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
+                  "past/upcoming 24h",
+                  "MarketWatch",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
                   "medium"
                 ],
                 [
-                  "伊朗战争相关冲突继续扰动宏观风险偏好",
-                  "新闻发布时间附近",
-                  "CNBC 报道美军航母部署相关自杀事件，反映冲突持续带来的压力",
-                  "可能影响油价、军工与避险资产",
-                  "low"
+                  "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+                  "past/upcoming 24h",
+                  "CNBC",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "medium"
+                ],
+                [
+                  "Why the Dow and S&P 500 are on ‘death cross’ watch on Fed decision day",
+                  "past/upcoming 24h",
+                  "MarketWatch",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "medium"
+                ],
+                [
+                  "Weekly mortgage demand stalls ahead of Fed interest rate decision",
+                  "past/upcoming 24h",
+                  "CNBC",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "medium"
                 ]
               ],
               "row_titles": [
-                "美联储议息决议前，股指期货小幅走高但市场仍围绕政策结果定价",
-                "市场对本次FOMC加息后仍可能在春季继续加息的担忧升温",
-                "华尔街聚焦美联储可能成为股市下一大风险变量",
-                "欧洲股市在油价下跌背景下走高，等待美联储决议",
-                "伊朗战争相关冲突继续扰动宏观风险偏好"
+                "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+                "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
+                "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+                "Why the Dow and S&P 500 are on ‘death cross’ watch on Fed decision day",
+                "Weekly mortgage demand stalls ahead of Fed interest rate decision"
               ]
             },
             {
@@ -1132,42 +1067,28 @@
               ],
               "rows": [
                 [
-                  "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock - Reuters Reuters · 2026-12-08...",
-                  "TSLA",
-                  "中性",
-                  "若属实，这只是结构性交易终止而非经营基本面变化，但会削弱马斯克旗下资产整合预期。 位置：电动车整车与航天/发射生态，属于高估值科技与工业交叉层 瓶颈：资本与管理层协同预期 证据：强；研究优先级：中..."
-                ],
-                [
-                  "Nvidia had “[redacted-secret]ia 的出口管制审查持续升温，副总统万斯公开强调要强化对华出口控制。 Vance claims Trump administration i...",
-                  "NVDA",
-                  "利空",
-                  "若监管收紧落地，将直接影响 Nvidia 对华出货、合规成本和市场情绪。 位置：AI GPU 与数据中心加速芯片核心供给端 瓶颈：先进AI芯片对华销售许可与合规通道 证据：强；研究优先级：高 反方风..."
-                ],
-                [
-                  "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation CNBC · 20...",
-                  "MSFT",
-                  "中性",
-                  "这更像监管倡议与舆论表态，短线对业绩影响有限，但可能增加 AI 产品合规讨论。 位置：云计算与企业AI平台上游供给商 瓶颈：AI安全治理与模型部署合规 证据：中；研究优先级：中 反方风险：若后续无政..."
-                ],
-                [
-                  "Peterson: Why this could be the last boring Fed meeting CNBC · 2026-12-08T13:44:05+00:00 市场普遍押注美联储即...",
+                  "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks...",
                   "-",
-                  "利空",
-                  "更高利率预期通常压制成长股估值并抬升融资成本，是开盘前最重要的宏观驱动之一。 位置：美国利率定价与全球资产折现率的上游变量 瓶颈：短端利率路径与政策指引 证据：强；研究优先级：高 反方风险：若决议与..."
+                  "—",
+                  "—"
                 ],
                 [
-                  "U.S. Treasury Yields Turn Higher; Eurozone Bond Yields Fall on German Data, Fading Supply - WSJ WSJ...",
+                  "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business CNBC · 20...",
                   "-",
-                  "利空",
-                  "收益率与美元走强通常对美股特别是高久期板块构成估值压力。 位置：全球无风险利率与外汇定价基准 瓶颈：美元流动性与期限利率 证据：强；研究优先级：高 反方风险：若联储释放宽松信号，收益率可能快速回落。"
+                  "—",
+                  "—"
+                ],
+                [
+                  "The AI industry’s era of ‘tremendous self-policing’ is over CNBC · 2026-12-09T13:53:08+00:00",
+                  "-",
+                  "—",
+                  "—"
                 ]
               ],
               "row_titles": [
-                "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock - Reuters",
-                "Nvidia had “[redacted-secret]",
-                "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-                "Peterson: Why this could be the last boring Fed meeting",
-                "U.S. Treasury Yields Turn Higher; Eurozone Bond Yields Fall on German Data, Fading Supply - WSJ"
+                "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
+                "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+                "The AI industry’s era of ‘tremendous self-policing’ is over"
               ]
             }
           ]
@@ -1175,63 +1096,15 @@
         {
           "source": "Trading Recommendation Agent",
           "title": "美股开盘信息",
-          "generated_at": "2026-12-08 22:01 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
-          "updated_at": "2026-12-08 22:01 local",
+          "generated_at": "2026-12-09 22:01 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
+          "updated_at": "2026-12-09 22:02 local",
           "highlights": [
-            "宏观事件覆盖层：macro_rates=10；geopolitical_risk=1；risk_escalation=1",
+            "宏观事件覆盖层：未识别到明显宏观事件冲击。",
             "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
-            "避险/波动升温：未达到调分门槛；方向证据 1 vs 反向 0；不同标题 1，不同来源 1，一线来源 1；市场代理确认 否",
-            "The Fed Is Set to Raise Rates. The Bigger Question Is by How Much More. - WSJ",
-            "The Federal Reserve could be the stock market's next big problem - Yahoo Finance"
+            "今日待发布财报 · 市值前五",
+            "财报日历暂不可用，未列出公司；不影响邮件其余内容。"
           ],
-          "tables": [
-            {
-              "headers": [
-                "序号",
-                "公司",
-                "代码",
-                "市值（美元）",
-                "预计发布时段（美东）"
-              ],
-              "rows": [
-                [
-                  "1",
-                  "Synopsys, Inc.",
-                  "SNPS",
-                  "76,635,493,566",
-                  "12-08 16:00 EST 后（盘后）"
-                ],
-                [
-                  "2",
-                  "Casey's General Stores, Inc.",
-                  "CASY",
-                  "26,557,727,547",
-                  "12-08 16:00 EST 后（盘后）"
-                ],
-                [
-                  "3",
-                  "lululemon athletica inc.",
-                  "LULU",
-                  "11,222,379,713",
-                  "12-08 16:00 EST 后（盘后）"
-                ],
-                [
-                  "4",
-                  "Navan, Inc.",
-                  "NAVN",
-                  "7,606,590,262",
-                  "12-08 16:00 EST 后（盘后）"
-                ],
-                [
-                  "5",
-                  "Braze, Inc.",
-                  "BRZE",
-                  "5,304,860,692",
-                  "12-08 16:00 EST 后（盘后）"
-                ]
-              ]
-            }
-          ]
+          "tables": []
         }
       ]
     },
@@ -1508,9 +1381,17 @@
       "zh": "美股盘前重要金融新闻",
       "en": "US pre-market financial news"
     },
-    "中性": {
-      "zh": "中性",
-      "en": "Neutral"
+    "past/upcoming 24h": {
+      "zh": "过去 / 未来 24 小时",
+      "en": "past/upcoming 24h"
+    },
+    "May affect index risk appetite, rates, FX or sector valuation.": {
+      "zh": "可能影响指数风险偏好、利率、汇率或行业估值。",
+      "en": "May affect index risk appetite, rates, FX or sector valuation."
+    },
+    "宏观事件覆盖层：未识别到明显宏观事件冲击。": {
+      "zh": "宏观事件覆盖层：未识别到明显宏观事件冲击。",
+      "en": "Macro-event overlay: no clear macro-event shock detected."
     },
     "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。": {
       "zh": "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
@@ -1523,8 +1404,8 @@
   },
   "translation_status": {
     "mode": "local_only",
-    "total": 144,
-    "translated": 31,
+    "total": 112,
+    "translated": 33,
     "complete": false
   }
 }
