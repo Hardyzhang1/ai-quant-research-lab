@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "published_at": "2026-12-09 09:21:53 Asia/Shanghai",
+  "published_at": "2026-12-09 18:23:01 Asia/Shanghai",
   "as_of": "2026-12-09",
   "scope": "major_global_indices_latest_vs_previous_close",
   "note": "Latest level and change versus previous close. Session timing differs by market.",
@@ -9,56 +9,48 @@
       "region": "China",
       "name": "SSE Composite",
       "symbol": "sh000001",
-      "last": 3639.58,
-      "change_pct": -0.0,
-      "status": "Intraday"
+      "last": 3635.07,
+      "change_pct": -0.12,
+      "status": "Latest close"
     },
     {
       "region": "China",
       "name": "CSI 300",
       "symbol": "sh000300",
-      "last": 4013.67,
-      "change_pct": -0.0,
-      "status": "Intraday"
+      "last": 3995.85,
+      "change_pct": -0.45,
+      "status": "Latest close"
     },
     {
       "region": "Hong Kong",
       "name": "Hang Seng",
       "symbol": "hkHSI",
-      "last": 22552.78,
-      "change_pct": 0.0,
-      "status": "Intraday"
-    },
-    {
-      "region": "Japan",
-      "name": "Nikkei 225",
-      "symbol": ".N225",
-      "last": 59496.28,
-      "change_pct": -0.86,
-      "status": "Intraday"
+      "last": 22443.29,
+      "change_pct": -0.49,
+      "status": "Latest close"
     },
     {
       "region": "United Kingdom",
       "name": "FTSE 100",
       "symbol": ".FTSE",
-      "last": 10951.74,
-      "change_pct": -0.23,
+      "last": 10990.3,
+      "change_pct": 0.35,
       "status": "Latest / overseas"
     },
     {
       "region": "Germany",
       "name": "DAX",
       "symbol": ".GDAXI",
-      "last": 25758.99,
-      "change_pct": -0.16,
+      "last": 25914.86,
+      "change_pct": 0.61,
       "status": "Latest / overseas"
     },
     {
       "region": "France",
       "name": "CAC 40",
       "symbol": ".FCHI",
-      "last": 8310.46,
-      "change_pct": -0.43,
+      "last": 8349.81,
+      "change_pct": 0.47,
       "status": "Latest / overseas"
     },
     {
