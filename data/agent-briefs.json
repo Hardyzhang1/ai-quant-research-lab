@@ -1,78 +1,78 @@
 {
   "ok": true,
-  "published_at": "2026-12-08 22:01 local",
+  "published_at": "2026-12-09 09:15 local",
   "scope": "accordion_report_digest_latest_only",
   "us_upcoming_earnings": {
-    "market_date": "2026-12-08",
-    "checked_at": "2026-12-08T09:01:36.533349-05:00",
-    "calendar_updated_at": "2026-12-08T09:01:18.702461-05:00",
+    "market_date": "2026-12-09",
+    "checked_at": "2026-12-08T20:15:48.347767-05:00",
+    "calendar_updated_at": "2026-12-08T20:15:46.328719-05:00",
     "status": "ready",
     "stale": false,
     "limit": 10,
     "companies": [
       {
-        "symbol": "SNPS",
-        "name": "Synopsys, Inc.",
-        "market_cap_usd": "76635493565.74274",
-        "release_window_start": "2026-12-08T16:00:00-05:00"
+        "symbol": "AVGO",
+        "name": "Broadcom Inc.",
+        "market_cap_usd": "1489563503864.8943",
+        "release_window_start": "2026-12-09T16:00:00-05:00"
       },
       {
-        "symbol": "CASY",
-        "name": "Casey's General Stores, Inc.",
-        "market_cap_usd": "26557727546.676086",
-        "release_window_start": "2026-12-08T16:00:00-05:00"
+        "symbol": "ADBE",
+        "name": "Adobe Inc.",
+        "market_cap_usd": "85849736712.64648",
+        "release_window_start": "2026-12-09T16:00:00-05:00"
       },
       {
-        "symbol": "LULU",
-        "name": "lululemon athletica inc.",
-        "market_cap_usd": "11222379712.845428",
-        "release_window_start": "2026-12-08T16:00:00-05:00"
+        "symbol": "MTN",
+        "name": "Vail Resorts, Inc.",
+        "market_cap_usd": "4915806718.5321045",
+        "release_window_start": "2026-12-09T16:00:00-05:00"
       },
       {
-        "symbol": "NAVN",
-        "name": "Navan, Inc.",
-        "market_cap_usd": "7606590262.117073",
-        "release_window_start": "2026-12-08T16:00:00-05:00"
+        "symbol": "KEN",
+        "name": "Kenon Holdings Ltd.",
+        "market_cap_usd": "3334937408.0",
+        "release_window_start": "2026-12-09T16:00:00-05:00"
       },
       {
-        "symbol": "BRZE",
-        "name": "Braze, Inc.",
-        "market_cap_usd": "5304860691.8966675",
-        "release_window_start": "2026-12-08T16:00:00-05:00"
+        "symbol": "VZLA",
+        "name": "Vizsla Silver Corp.",
+        "market_cap_usd": "1114878615.3269482",
+        "release_window_start": "2026-12-09T16:00:00-05:00"
       },
       {
-        "symbol": "AVAV",
-        "name": "AeroVironment, Inc.",
-        "market_cap_usd": "5061233526.069031",
-        "release_window_start": "2026-12-08T16:00:00-05:00"
+        "symbol": "DAKT",
+        "name": "Daktronics, Inc.",
+        "market_cap_usd": "822865270.8534241",
+        "release_window_start": "2026-12-09T16:00:00-05:00"
       },
       {
-        "symbol": "DRVN",
-        "name": "Driven Brands Holdings Inc.",
-        "market_cap_usd": "1826326512.7721558",
-        "release_window_start": "2026-12-08T16:00:00-05:00"
+        "symbol": "FEIM",
+        "name": "Frequency Electronics, Inc.",
+        "market_cap_usd": "649228600.0501671",
+        "release_window_start": "2026-12-09T16:00:00-05:00"
       },
       {
-        "symbol": "GSHD",
-        "name": "Goosehead Insurance, Inc.",
-        "market_cap_usd": "1118731835.0",
-        "release_window_start": "2026-12-08T16:00:00-05:00"
+        "symbol": "MEI",
+        "name": "Methode Electronics, Inc.",
+        "market_cap_usd": "358945672.8319931",
+        "release_window_start": "2026-12-09T16:00:00-05:00"
       },
       {
-        "symbol": "WOOF",
-        "name": "Petco Health and Wellness Company, Inc.",
-        "market_cap_usd": "707455819.9845235",
-        "release_window_start": "2026-12-08T16:00:00-05:00"
+        "symbol": "OXM",
+        "name": "Oxford Industries, Inc.",
+        "market_cap_usd": "332817237.99523544",
+        "release_window_start": "2026-12-09T16:00:00-05:00"
       },
       {
-        "symbol": "MAMA",
-        "name": "Mama's Creations, Inc.",
-        "market_cap_usd": "542195893.5",
-        "release_window_start": "2026-12-08T16:00:00-05:00"
+        "symbol": "JACK",
+        "name": "Jack in the Box Inc.",
+        "market_cap_usd": "238782654.8418331",
+        "release_window_start": "2026-12-09T16:00:00-05:00"
       }
     ],
     "source_name": "Yahoo Finance",
-    "source_url": "https://finance.yahoo.com/calendar/earnings?day=2026-12-08",
+    "source_url": "https://finance.yahoo.com/calendar/earnings?day=2026-12-09",
     "fallback": true,
     "partial": false
   },
@@ -716,14 +716,14 @@
     {
       "id": "a-share-pre-market",
       "title": "A share pre market",
-      "updated_at": "2026-12-08 09:05 local",
+      "updated_at": "2026-12-09 09:04 local",
       "summary": "Latest web-formatted report digest. Click to expand; click again to collapse.",
       "reports": [
         {
           "source": "Market News Agent",
           "title": "A股盘前重要金融新闻",
-          "generated_at": "2026-12-08 09:05 中国标准时间；覆盖窗口：过去24小时",
-          "updated_at": "2026-12-08 09:05 local",
+          "generated_at": "2026-12-09 09:04 中国标准时间；覆盖窗口：过去24小时",
+          "updated_at": "2026-12-09 09:04 local",
           "highlights": [],
           "tables": [
             {
@@ -736,47 +736,47 @@
               ],
               "rows": [
                 [
-                  "财联社C50风向指数调查：8月新增信贷、社融或同比少增，M2增速持续回落 - 财联社",
-                  "past/upcoming 24h",
-                  "财联社",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "中国11月CPI与PPI公布在即",
+                  "新闻未列明具体时点；以官方经济日历为准",
+                  "多家媒体提示12月9日公布11月CPI与PPI",
+                  "决定通胀修复、政策宽松预期和周期板块定价",
+                  "high"
+                ],
+                [
+                  "中国信贷与社融调查预期偏弱",
+                  "新闻发布时间已披露调查结果预期",
+                  "新增信贷、社融或同比少增，M2增速持续回落",
+                  "影响银行、地产、顺周期和流动性交易",
+                  "high"
+                ],
+                [
+                  "中国央行连续增持黄金",
+                  "新闻发布时间已披露最新储备数据",
+                  "央行黄金储备连续第25个月增加",
+                  "支撑黄金、避险资产和储备多元化叙事",
                   "medium"
                 ],
                 [
-                  "一周前瞻丨联储利率决议叠加美国11月CPI！点阵图或成最大看点；美股即将迈入“23小时交易”时代；博通财报周四凌晨来袭 - 东方财富网",
-                  "past/upcoming 24h",
-                  "东方财富网",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "海外机构继续上调中国AI资本开支预期",
+                  "新闻发布时间已披露机构观点",
+                  "投行认为中国AI股资本支出料明显增加",
+                  "影响算力、半导体设备、通信网络和电力基础设施主题",
                   "medium"
                 ],
                 [
-                  "日本第三季度名义GDP环比增长0.3% 预估为0.4%日本第三季度GDP折合年率-0.8% 预估为-0.1%",
-                  "past/upcoming 24h",
-                  "财联社",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
-                ],
-                [
-                  "欧洲央行新一任掌门释放政策信号：支持渐进加息 必要时将果断出手遏制通胀 - 财联社",
-                  "past/upcoming 24h",
-                  "财联社",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
-                ],
-                [
-                  "欧洲央行行长候选人：AI与贸易重组影响通胀走势 - 旅日侨网",
-                  "past/upcoming 24h",
-                  "旅日侨网",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "工信部推进新一代通信网建设",
+                  "新闻发布时间已披露会议消息",
+                  "召开新一代通信网建设推进会",
+                  "利于通信设备、算力互联和网络基础设施投资预期",
                   "medium"
                 ]
               ],
               "row_titles": [
-                "财联社C50风向指数调查：8月新增信贷、社融或同比少增，M2增速持续回落 - 财联社",
-                "一周前瞻丨联储利率决议叠加美国11月CPI！点阵图或成最大看点；美股即将迈入“23小时交易”时代；博通财报周四凌晨来袭 - 东方财富网",
-                "日本第三季度名义GDP环比增长0.3% 预估为0.4%日本第三季度GDP折合年率-0.8% 预估为-0.1%",
-                "欧洲央行新一任掌门释放政策信号：支持渐进加息 必要时将果断出手遏制通胀 - 财联社",
-                "欧洲央行行长候选人：AI与贸易重组影响通胀走势 - 旅日侨网"
+                "中国11月CPI与PPI公布在即",
+                "中国信贷与社融调查预期偏弱",
+                "中国央行连续增持黄金",
+                "海外机构继续上调中国AI资本开支预期",
+                "工信部推进新一代通信网建设"
               ]
             },
             {
@@ -788,42 +788,42 @@
               ],
               "rows": [
                 [
-                  "A股热点前瞻丨蓝色起源首轮融资超100亿美元；固态电池安全国标启动会即将召开 东方财富研究中心 · 2026-12-08T00:48:28+00:00",
+                  "12月9日投资日历 | 中国11月CPI与PPI即将公布 东方财富研究中心 · 2026-12-09T00:07:44+00:00 中国11月CPI、PPI即将公布，通胀与工业价格走势将直接影响后续...",
                   "-",
                   "待判断",
-                  "—"
+                  "官方日历已指向即将公布的11月CPI/PPI，且市场已有温和放缓预期，实际值将决定消费、周期和利率预期的方向。 位置：宏观需求与价格信号，影响消费、制造业和资源品定价 瓶颈：价格修复斜率与需求弹性..."
                 ],
                 [
-                  "折溢价维持在合理区间 做市商定价有效！首批主动ETF上市两周来交投活跃 证券时报 · 2026-12-07T16:08:21+00:00",
+                  "财联社C50风向指数调查：8月新增信贷、社融或同比少增，M2增速持续回落 - 财联社 财联社 · 2026-12-08T17:22:35+00:00 市场调查指向新增信贷、社融或同比少增且M2增速回...",
+                  "601398, 600036, 601939, 601288, 601988, 600000, 601166",
+                  "利空",
+                  "若信贷与社融动能偏弱，银行、地产和顺周期板块的盈利与估值修复预期会受压。 位置：金融体系的资金投放与信用扩张环节 瓶颈：信贷增量和社融修复力度 证据：中；研究优先级：高 反方风险：若后续官方数据高于..."
+                ],
+                [
+                  "中国央行连续第25个月增持黄金 - 东方财富网 东方财富网 · 2026-12-08T10:10:50+00:00 中国央行连续第25个月增持黄金，11月外储仍处高位，黄金储备延续扩张。 11月末我...",
                   "-",
-                  "待判断",
-                  "—"
+                  "利好",
+                  "连续增持显示储备多元化需求仍强，通常对黄金资产和避险叙事偏正面。 位置：国家储备资产配置层面 瓶颈：黄金储备增量与国际储备多元化 证据：强；研究优先级：中 反方风险：购金规模边际放缓，可能削弱对金价..."
                 ],
                 [
-                  "中际旭创，融资客大幅加仓 东方财富网 · 2026-12-07T06:12:32+00:00",
-                  "300059",
-                  "待判断",
-                  "—"
+                  "华尔街投行唱多中国AI股：资本支出料猛增 六只半导体股获点名 - 财联社 财联社 · 2026-12-08T08:26:45+00:00 华尔街投行继续看多中国AI股，认为资本开支料明显增加并点名部...",
+                  "688981, 300750",
+                  "利好",
+                  "若AI资本开支继续上行，国产算力、先进制程和电力链条相关公司受益概率提升。 位置：AI算力与半导体上游设备/制造 瓶颈：高端芯片供给、制程产能和算力基础设施 证据：中；研究优先级：高 反方风险：出口..."
                 ],
                 [
-                  "纽约联储最新调查：美国消费者通胀预期降温 家庭财务前景改善 财联社 · 2026-12-07T17:13:00+00:00",
-                  "-",
-                  "待判断",
-                  "—"
-                ],
-                [
-                  "财联社C50风向指数调查：8月新增信贷、社融或同比少增，M2增速持续回落 财联社 · 2026-12-07T14:21:26+00:00",
-                  "-",
-                  "待判断",
-                  "—"
+                  "A股热点前瞻丨工信部召开新一代通信网建设推进会；海光信息本月或发布国产高端GPU 东方财富研究中心 · 2026-12-09T00:21:39+00:00 工信部召开新一代通信网建设推进会，通信网络...",
+                  "600941, 688981",
+                  "利好",
+                  "政策推进通常有利于通信设备、网络基础设施和国产算力互联相关链条的订单预期。 位置：通信网络基础设施与算力互联层 瓶颈：新一代通信网建设、算网协同能力 证据：中；研究优先级：中 反方风险：若后续未落地..."
                 ]
               ],
               "row_titles": [
-                "A股热点前瞻丨蓝色起源首轮融资超100亿美元；固态电池安全国标启动会即将召开",
-                "折溢价维持在合理区间 做市商定价有效！首批主动ETF上市两周来交投活跃",
-                "中际旭创，融资客大幅加仓",
-                "纽约联储最新调查：美国消费者通胀预期降温 家庭财务前景改善",
-                "财联社C50风向指数调查：8月新增信贷、社融或同比少增，M2增速持续回落"
+                "12月9日投资日历 | 中国11月CPI与PPI即将公布",
+                "财联社C50风向指数调查：8月新增信贷、社融或同比少增，M2增速持续回落 - 财联社",
+                "中国央行连续第25个月增持黄金 - 东方财富网",
+                "华尔街投行唱多中国AI股：资本支出料猛增 六只半导体股获点名 - 财联社",
+                "A股热点前瞻丨工信部召开新一代通信网建设推进会；海光信息本月或发布国产高端GPU"
               ]
             }
           ]
@@ -831,14 +831,14 @@
         {
           "source": "Trading Recommendation Agent",
           "title": "A股开盘信息",
-          "generated_at": "2026-12-08 09:05 中国标准时间；覆盖窗口：过去24小时",
-          "updated_at": "2026-12-08 09:05 local",
+          "generated_at": "2026-12-09 09:04 中国标准时间；覆盖窗口：过去24小时",
+          "updated_at": "2026-12-09 09:04 local",
           "highlights": [
-            "交易日：2026-12-08；股票池：cn4000；正式机会为空时应空仓/观望。",
-            "2026-12-07",
-            "截至 2026-12-07，本次行情覆盖 3987/4000 只；13 只缺失，已跳过其当日推荐和统计，继续展示可用内容。",
+            "交易日：2026-12-09；股票池：cn4000；正式机会为空时应空仓/观望。",
+            "2026-12-08",
+            "截至 2026-12-08，本次行情覆盖 3986/4000 只；14 只缺失，已跳过其当日推荐和统计，继续展示可用内容。",
             "本次正式模型未触发可展示机会；按策略应空仓/观望。",
-            "截至 2026-12-07 收盘，从入场开盘价计算累计收益，扣除 15 个基点费用。"
+            "截至 2026-12-08 收盘，从入场开盘价计算累计收益，扣除 15 个基点费用。"
           ],
           "tables": [
             {
@@ -1420,14 +1420,6 @@
       "zh": "关注度",
       "en": "Attention"
     },
-    "past/upcoming 24h": {
-      "zh": "过去 / 未来 24 小时",
-      "en": "past/upcoming 24h"
-    },
-    "May affect index risk appetite, rates, FX or sector valuation.": {
-      "zh": "可能影响指数风险偏好、利率、汇率或行业估值。",
-      "en": "May affect index risk appetite, rates, FX or sector valuation."
-    },
     "medium": {
       "zh": "中",
       "en": "medium"
@@ -1435,6 +1427,10 @@
     "判断": {
       "zh": "判断",
       "en": "Assessment"
+    },
+    "利好": {
+      "zh": "利好",
+      "en": "Positive"
     },
     "A股开盘信息": {
       "zh": "A股开盘信息",
@@ -1527,8 +1523,8 @@
   },
   "translation_status": {
     "mode": "local_only",
-    "total": 128,
-    "translated": 32,
+    "total": 144,
+    "translated": 31,
     "complete": false
   }
 }
