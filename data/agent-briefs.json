@@ -1,10 +1,10 @@
 {
   "ok": true,
-  "published_at": "2026-12-10 18:21 local",
+  "published_at": "2026-12-10 22:01 local",
   "scope": "accordion_report_digest_latest_only",
   "us_upcoming_earnings": {
     "market_date": "2026-12-10",
-    "checked_at": "2026-12-10T05:21:44.718700-05:00",
+    "checked_at": "2026-12-10T09:01:38.617646-05:00",
     "calendar_updated_at": null,
     "status": "unavailable",
     "stale": false,
@@ -981,14 +981,14 @@
     {
       "id": "us-pre-market",
       "title": "US pre market",
-      "updated_at": "2026-12-09 22:02 local",
+      "updated_at": "2026-12-10 22:01 local",
       "summary": "Latest web-formatted report digest. Click to expand; click again to collapse.",
       "reports": [
         {
           "source": "Market News Agent",
           "title": "美股盘前重要金融新闻",
-          "generated_at": "2026-12-09 22:02 中国标准时间；覆盖窗口：过去24小时",
-          "updated_at": "2026-12-09 22:02 local",
+          "generated_at": "2026-12-10 22:01 中国标准时间；覆盖窗口：过去24小时",
+          "updated_at": "2026-12-10 22:01 local",
           "highlights": [],
           "tables": [
             {
@@ -1001,47 +1001,39 @@
               ],
               "rows": [
                 [
-                  "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
-                  "past/upcoming 24h",
-                  "CNBC",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
+                  "美国每周初请失业金人数温和上升",
+                  "新闻未列明具体时点；通常为美国劳工部周四公布",
+                  "初请失业金人数小幅回升，但仍属温和变化",
+                  "影响降息预期、美元与长端利率，并牵动金融、消费与高估值成长股。",
+                  "high"
                 ],
                 [
-                  "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
-                  "past/upcoming 24h",
-                  "MarketWatch",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
+                  "美国11月通胀仍偏高",
+                  "新闻未列明具体时点；对应CPI/PCE常规月度发布窗口",
+                  "标题显示通胀在11月继续维持高位",
+                  "直接影响美联储路径、实际利率与成长股估值。",
+                  "high"
                 ],
                 [
-                  "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-                  "past/upcoming 24h",
-                  "CNBC",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
+                  "美联储本轮加息后，市场重新定价更高利率持续时间",
+                  "官员讲话已发生，见新闻发布时间",
+                  "Warsh相关表态强化偏鹰派利率路径讨论",
+                  "压制久期资产，支撑美元和短端收益率波动。",
+                  "high"
                 ],
                 [
-                  "Why the Dow and S&P 500 are on ‘death cross’ watch on Fed decision day",
-                  "past/upcoming 24h",
-                  "MarketWatch",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
-                ],
-                [
-                  "Weekly mortgage demand stalls ahead of Fed interest rate decision",
-                  "past/upcoming 24h",
-                  "CNBC",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
+                  "AI芯片出口管制被纳入国防法案，政策约束进一步收紧",
+                  "新闻未列明具体表决时点；以国会程序进展为准",
+                  "法案文本/修订推动对先进AI芯片外流的限制讨论升温",
+                  "直接影响NVDA、AVGO及AI供应链的海外需求假设。",
+                  "high"
                 ]
               ],
               "row_titles": [
-                "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
-                "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
-                "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-                "Why the Dow and S&P 500 are on ‘death cross’ watch on Fed decision day",
-                "Weekly mortgage demand stalls ahead of Fed interest rate decision"
+                "美国每周初请失业金人数温和上升",
+                "美国11月通胀仍偏高",
+                "美联储本轮加息后，市场重新定价更高利率持续时间",
+                "AI芯片出口管制被纳入国防法案，政策约束进一步收紧"
               ]
             },
             {
@@ -1053,28 +1045,42 @@
               ],
               "rows": [
                 [
-                  "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks...",
-                  "-",
-                  "—",
-                  "—"
+                  "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245% CNBC · 2026-12-09T...",
+                  "AVGO",
+                  "利好",
+                  "业绩、指引与AI需求三重确认，且多家主流媒体交叉报道，属于对半导体链条最直接的增量催化。 位置：AI芯片与定制加速器核心供给商 瓶颈：先进AI芯片产能与大客户定制需求 证据：强；研究优先级：高 反方..."
                 ],
                 [
-                  "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business CNBC · 20...",
-                  "-",
-                  "—",
-                  "—"
+                  "Is AI finally catching up to Photoshop? Adobe’s weak 2027 revenue outlook sends the stock lower. Ma...",
+                  "ADBE",
+                  "利空",
+                  "这是直接来自公司前景指引的负面信息，且与“AI替代/侵蚀软件定价力”的叙事相呼应。 位置：创意软件与内容生产工具平台 瓶颈：用户留存与AI功能付费转化 证据：强；研究优先级：高 反方风险：短期股价反..."
                 ],
                 [
-                  "The AI industry’s era of ‘tremendous self-policing’ is over CNBC · 2026-12-09T13:53:08+00:00",
-                  "-",
-                  "—",
-                  "—"
+                  "Nvidia Reveals Possible Violations of US Export Controls in 10-Q Filings - Bloomberg.com Bloomberg....",
+                  "NVDA",
+                  "利空",
+                  "主流媒体与监管/政策线索一致指向合规与地缘政治风险上升，可能影响销售结构和披露风险。 位置：AI芯片设计与出口敏感环节 瓶颈：先进GPU对外供给与合规审批 证据：中；研究优先级：高 反方风险：报道不..."
+                ],
+                [
+                  "Wall Street banks set to win capital relief as Fed finalizes overhaul - Reuters Reuters · 2026-12-1...",
+                  "JPM, BAC, WFC, C, GS, MS",
+                  "利好",
+                  "监管资本占用下降通常利于回购、分红和ROE改善，直接影响大型银行估值框架。 位置：银行资本与资产负债表监管环节 瓶颈：可分配资本与监管缓冲 证据：中；研究优先级：中 反方风险：具体规则细节与实施时点..."
+                ],
+                [
+                  "Harley’s Electric Bike Spinoff LiveWire Files for Bankruptcy - Bloomberg.com Bloomberg.com · 2026-1...",
+                  "HOG",
+                  "利空",
+                  "破产申请属于明确的信用事件，通常反映业务模式与融资能力承压。 位置：电动摩托车制造与分销 瓶颈：持续融资与订单可见度 证据：强；研究优先级：中 反方风险：重组可能保留部分经营价值，但对母公司/相关股..."
                 ]
               ],
               "row_titles": [
-                "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
-                "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
-                "The AI industry’s era of ‘tremendous self-policing’ is over"
+                "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+                "Is AI finally catching up to Photoshop? Adobe’s weak 2027 revenue outlook sends the stock lower.",
+                "Nvidia Reveals Possible Violations of US Export Controls in 10-Q Filings - Bloomberg.com",
+                "Wall Street banks set to win capital relief as Fed finalizes overhaul - Reuters",
+                "Harley’s Electric Bike Spinoff LiveWire Files for Bankruptcy - Bloomberg.com"
               ]
             }
           ]
@@ -1082,13 +1088,14 @@
         {
           "source": "Trading Recommendation Agent",
           "title": "美股开盘信息",
-          "generated_at": "2026-12-09 22:01 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
-          "updated_at": "2026-12-09 22:02 local",
+          "generated_at": "2026-12-10 22:01 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
+          "updated_at": "2026-12-10 22:01 local",
           "highlights": [
-            "宏观事件覆盖层：未识别到明显宏观事件冲击。",
+            "宏观事件覆盖层：macro_rates=12；oil_shock=8；geopolitical_risk=4；oil_down=1",
             "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
-            "今日待发布财报 · 市值前五",
-            "财报日历暂不可用，未列出公司；不影响邮件其余内容。"
+            "油价/能源走弱：未达到调分门槛；方向证据 1 vs 反向 0；不同标题 1，不同来源 1，一线来源 0；市场代理确认 否",
+            "Oil edges down on excess supply expectations - Reuters",
+            "Oil Little Changed Amid Gulf Shipping Risks and Rising Stocks - WSJ"
           ],
           "tables": []
         }
@@ -1371,9 +1378,9 @@
       "zh": "美股盘前重要金融新闻",
       "en": "US pre-market financial news"
     },
-    "宏观事件覆盖层：未识别到明显宏观事件冲击。": {
-      "zh": "宏观事件覆盖层：未识别到明显宏观事件冲击。",
-      "en": "Macro-event overlay: no clear macro-event shock detected."
+    "利好": {
+      "zh": "利好",
+      "en": "Positive"
     },
     "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。": {
       "zh": "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
@@ -1386,7 +1393,7 @@
   },
   "translation_status": {
     "mode": "local_only",
-    "total": 87,
+    "total": 109,
     "translated": 32,
     "complete": false
   }
