@@ -1,15 +1,80 @@
 {
   "ok": true,
-  "published_at": "2026-12-10 22:01 local",
+  "published_at": "2026-12-11 09:15 local",
   "scope": "accordion_report_digest_latest_only",
   "us_upcoming_earnings": {
-    "market_date": "2026-12-10",
-    "checked_at": "2026-12-10T09:01:38.617646-05:00",
-    "calendar_updated_at": null,
-    "status": "unavailable",
+    "market_date": "2026-12-11",
+    "checked_at": "2026-12-10T20:15:52.046299-05:00",
+    "calendar_updated_at": "2026-12-10T20:15:50.424846-05:00",
+    "status": "ready",
     "stale": false,
     "limit": 10,
-    "companies": []
+    "companies": [
+      {
+        "symbol": "DRVN",
+        "name": "Driven Brands Holdings Inc.",
+        "market_cap_usd": "1766933835.6534805",
+        "release_window_start": "2026-12-11T16:00:00-05:00"
+      },
+      {
+        "symbol": "VZLA",
+        "name": "Vizsla Silver Corp.",
+        "market_cap_usd": "1075822312.0017414",
+        "release_window_start": "2026-12-11T16:00:00-05:00"
+      },
+      {
+        "symbol": "UROY",
+        "name": "Uranium Royalty Corp.",
+        "market_cap_usd": "758330642.9041731",
+        "release_window_start": "2026-12-11T16:00:00-05:00"
+      },
+      {
+        "symbol": "DOMO",
+        "name": "Domo Inc",
+        "market_cap_usd": "166978369.30714107",
+        "release_window_start": "2026-12-11T16:00:00-05:00"
+      },
+      {
+        "symbol": "ESOA",
+        "name": "Energy Services of America Corporation",
+        "market_cap_usd": "152632106.27433014",
+        "release_window_start": "2026-12-11T16:00:00-05:00"
+      },
+      {
+        "symbol": "HUCK",
+        "name": "Huckleberry.ai, Inc.",
+        "market_cap_usd": "148163911.63571787",
+        "release_window_start": "2026-12-11T16:00:00-05:00"
+      },
+      {
+        "symbol": "BNC",
+        "name": "BNB Standard Corporation",
+        "market_cap_usd": "117787068.44945335",
+        "release_window_start": "2026-12-11T16:00:00-05:00"
+      },
+      {
+        "symbol": "DAVA",
+        "name": "Endava plc",
+        "market_cap_usd": "68520952.58666635",
+        "release_window_start": "2026-12-11T16:00:00-05:00"
+      },
+      {
+        "symbol": "AVXL",
+        "name": "Anavex Life Sciences Corp.",
+        "market_cap_usd": "58741989.995355844",
+        "release_window_start": "2026-12-11T16:00:00-05:00"
+      },
+      {
+        "symbol": "DGNX",
+        "name": "Diginex Limited",
+        "market_cap_usd": "54259353.3560729",
+        "release_window_start": "2026-12-11T16:00:00-05:00"
+      }
+    ],
+    "source_name": "Yahoo Finance",
+    "source_url": "https://finance.yahoo.com/calendar/earnings?day=2026-12-11",
+    "fallback": true,
+    "partial": false
   },
   "ashare_maturity_validation": {
     "ok": true,
@@ -651,14 +716,14 @@
     {
       "id": "a-share-pre-market",
       "title": "A share pre market",
-      "updated_at": "2026-12-10 09:05 local",
+      "updated_at": "2026-12-11 09:04 local",
       "summary": "Latest web-formatted report digest. Click to expand; click again to collapse.",
       "reports": [
         {
           "source": "Market News Agent",
           "title": "A股盘前重要金融新闻",
-          "generated_at": "2026-12-10 09:05 中国标准时间；覆盖窗口：过去24小时",
-          "updated_at": "2026-12-10 09:05 local",
+          "generated_at": "2026-12-11 09:04 中国标准时间；覆盖窗口：过去24小时",
+          "updated_at": "2026-12-11 09:04 local",
           "highlights": [],
           "tables": [
             {
@@ -671,47 +736,47 @@
               ],
               "rows": [
                 [
-                  "美联储主席沃什：通胀过高，整体金融环境尚未紧缩",
-                  "past/upcoming 24h",
-                  "澎湃新闻",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "美国11月CPI与初请失业金数据发布",
+                  "今晚21:30，新闻已给出发布时间；以官方经济日历为准",
+                  "CPI与初请失业金同日公布，市场关注通胀回落是否足以改变利率预期。",
+                  "直接影响美元、美债收益率、全球成长股与A股科技板块风险偏好。",
+                  "high"
+                ],
+                [
+                  "中央经济工作会议再提降准降息",
+                  "会议已发出政策信号，见新闻发布时间",
+                  "权威口径重申适度宽松与工具箱待命，降准降息预期升温。",
+                  "影响银行、地产、券商及高股息板块的估值与流动性预期。",
+                  "high"
+                ],
+                [
+                  "8月新增信贷与社融预期或同比少增，M2增速回落",
+                  "新闻未列明具体时点；以官方经济日历和后续统计公布为准",
+                  "调查显示信用扩张可能偏弱，但央行公开市场操作持续维稳。",
+                  "关系到金融板块景气判断和后续宽松政策力度。",
+                  "high"
+                ],
+                [
+                  "欧洲央行拟扩大银行业AI风险审查",
+                  "新闻未列明具体时点；官员/监管口径已在报道中披露",
+                  "监管层关注银行AI贷款、数据中心敞口与潜在隐患。",
+                  "可能压制欧洲金融风险偏好，并外溢至全球AI融资定价。",
                   "medium"
                 ],
                 [
-                  "德国央行行长：欧元区通胀率或在明年一季度见顶",
-                  "past/upcoming 24h",
-                  "界面新闻",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
-                ],
-                [
-                  "美联储如期加息25个基点 特朗普抨击：他们得了通胀恐惧症！",
-                  "past/upcoming 24h",
-                  "界面新闻",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
-                ],
-                [
-                  "阿斯麦警告扩大出口管制恐现“意外后果”，荷兰称侵犯主权、首相将向特朗普游说",
-                  "past/upcoming 24h",
-                  "财闻",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
-                ],
-                [
-                  "预测显示美联储预计2027年将再加息两次 降息延后至2028年",
-                  "past/upcoming 24h",
-                  "财闻",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "日本央行加息预期升温",
+                  "下周会议窗口；新闻已反复提及预期变化",
+                  "市场普遍押注日本央行可能继续收紧，日元波动加大。",
+                  "影响全球套利交易、亚太汇率和风险资产估值。",
                   "medium"
                 ]
               ],
               "row_titles": [
-                "美联储主席沃什：通胀过高，整体金融环境尚未紧缩",
-                "德国央行行长：欧元区通胀率或在明年一季度见顶",
-                "美联储如期加息25个基点 特朗普抨击：他们得了通胀恐惧症！",
-                "阿斯麦警告扩大出口管制恐现“意外后果”，荷兰称侵犯主权、首相将向特朗普游说",
-                "预测显示美联储预计2027年将再加息两次 降息延后至2028年"
+                "美国11月CPI与初请失业金数据发布",
+                "中央经济工作会议再提降准降息",
+                "8月新增信贷与社融预期或同比少增，M2增速回落",
+                "欧洲央行拟扩大银行业AI风险审查",
+                "日本央行加息预期升温"
               ]
             },
             {
@@ -723,28 +788,42 @@
               ],
               "rows": [
                 [
-                  "AI芯片卖爆了？博通“报喜”：收入同比猛增245% Q4业绩及指引均超预期！ 财联社 · 2026-12-09T23:47:45+00:00",
+                  "中央定调2027年经济工作；DeepSeek或于春节前提交IPO申请｜21早新闻 21世纪经济报道 · 2026-12-10T23:34:43+00:00 DeepSeek被曝拟于春节前提交IPO申...",
                   "-",
-                  "—",
-                  "—"
+                  "利好",
+                  "多家媒体一致指向“拟提交申请”而非已获受理/定价，事件仍处早期但对AI算力、国产模型和一级市场预期有明显催化。 位置：大模型/AI应用层，向算力与资本市场融资端外溢 瓶颈：高性能算力、融资承接与优质..."
                 ],
                 [
-                  "法国游戏公司育碧宣布获腾讯4.48亿欧元投资 界面新闻 · 2026-12-10T00:34:39+00:00",
-                  "-",
-                  "—",
-                  "—"
+                  "降准降息可期 中央经济工作会议定调2027年货币政策 - 21财经 21财经 · 2026-12-10T23:00:00+00:00 中央经济工作会议再提降准降息，市场对明年货币政策延续适度宽松的预...",
+                  "601398, 600036, 601318, 600900, 600519",
+                  "利好",
+                  "会议定调来自权威政策口径，且多篇解读集中指向流动性偏松，有利于银行、保险、公用事业等估值与风险偏好修复。 位置：宏观流动性与信用环境的上游变量 瓶颈：银行体系流动性、信贷扩张与长久期资产定价 证据：..."
                 ],
                 [
-                  "如果AI交易动荡继续，哪些其他领域可能成为避风港 第一财经 · 2026-12-10T00:20:20+00:00",
-                  "-",
-                  "—",
-                  "—"
+                  "财联社C50风向指数调查：8月新增信贷、社融或同比少增，M2增速持续回落 - 财联社 财联社 · 2026-12-10T20:02:19+00:00 财联社调查显示新增信贷和社融可能同比少增，M2增...",
+                  "601398, 600036, 601939, 601288, 600000",
+                  "中性",
+                  "数据预期偏弱但配合公开市场操作，更多体现“总量稳、结构待改善”的流动性状态，对银行净息差和信贷需求均是中性偏观察项。 位置：宏观信用创造与货币投放 瓶颈：信贷需求、社融扩张与流动性宽松程度 证据：中..."
+                ],
+                [
+                  "汽油价格大跌拉低美国11月整体CPI 核心通胀却持续升温 明年加息预期再起 财联社 · 2026-12-10T22:02:06+00:00 美国11月CPI回落但核心通胀仍偏粘，市场对美联储后续路径...",
+                  "300750, 002594, 688981, 600941",
+                  "利空",
+                  "通胀数据与美股、科技股同步走弱，说明全球风险偏好和成长板块估值承压，A股半导体与新能源相关标的可能受外溢影响。 位置：全球风险资产定价的外部驱动 瓶颈：美元流动性预期与美债收益率 证据：强；研究优先..."
+                ],
+                [
+                  "美股全线走低：道指、纳指跌超3%，存储芯片股重挫 澎湃新闻 · 2026-12-11T00:40:35+00:00 美股大跌且费城半导体指数重挫，英伟达等芯片股承压，全球科技风险偏好明显降温。 全球...",
+                  "688981, 300750, 002594",
+                  "利空",
+                  "海外半导体链条大幅回撤通常会压制A股相关板块情绪，尤其是存储、算力和高估值成长股。 位置：半导体设备、设计与AI硬件链条的外部情绪锚 瓶颈：先进制程、存储周期和AI算力资本开支 证据：强；研究优先级..."
                 ]
               ],
               "row_titles": [
-                "AI芯片卖爆了？博通“报喜”：收入同比猛增245% Q4业绩及指引均超预期！",
-                "法国游戏公司育碧宣布获腾讯4.48亿欧元投资",
-                "如果AI交易动荡继续，哪些其他领域可能成为避风港"
+                "中央定调2027年经济工作；DeepSeek或于春节前提交IPO申请｜21早新闻",
+                "降准降息可期 中央经济工作会议定调2027年货币政策 - 21财经",
+                "财联社C50风向指数调查：8月新增信贷、社融或同比少增，M2增速持续回落 - 财联社",
+                "汽油价格大跌拉低美国11月整体CPI 核心通胀却持续升温 明年加息预期再起",
+                "美股全线走低：道指、纳指跌超3%，存储芯片股重挫"
               ]
             }
           ]
@@ -752,14 +831,14 @@
         {
           "source": "Trading Recommendation Agent",
           "title": "A股开盘信息",
-          "generated_at": "2026-12-10 09:05 中国标准时间；覆盖窗口：过去24小时",
-          "updated_at": "2026-12-10 09:05 local",
+          "generated_at": "2026-12-11 09:04 中国标准时间；覆盖窗口：过去24小时",
+          "updated_at": "2026-12-11 09:04 local",
           "highlights": [
-            "交易日：2026-12-10；股票池：cn4000；正式机会为空时应空仓/观望。",
-            "2026-12-09",
-            "截至 2026-12-09，本次行情覆盖 3986/4000 只；14 只缺失，已跳过其当日推荐和统计，继续展示可用内容。",
+            "交易日：2026-12-11；股票池：cn4000；正式机会为空时应空仓/观望。",
+            "2026-12-10",
+            "截至 2026-12-10，本次行情覆盖 3986/4000 只；14 只缺失，已跳过其当日推荐和统计，继续展示可用内容。",
             "本次正式模型未触发可展示机会；按策略应空仓/观望。",
-            "截至 2026-12-09 收盘，从入场开盘价计算累计收益，扣除 15 个基点费用。"
+            "截至 2026-12-10 收盘，从入场开盘价计算累计收益，扣除 15 个基点费用。"
           ],
           "tables": [
             {
@@ -1286,14 +1365,6 @@
       "zh": "关注度",
       "en": "Attention"
     },
-    "past/upcoming 24h": {
-      "zh": "过去 / 未来 24 小时",
-      "en": "past/upcoming 24h"
-    },
-    "May affect index risk appetite, rates, FX or sector valuation.": {
-      "zh": "可能影响指数风险偏好、利率、汇率或行业估值。",
-      "en": "May affect index risk appetite, rates, FX or sector valuation."
-    },
     "medium": {
       "zh": "中",
       "en": "medium"
@@ -1301,6 +1372,14 @@
     "判断": {
       "zh": "判断",
       "en": "Assessment"
+    },
+    "利好": {
+      "zh": "利好",
+      "en": "Positive"
+    },
+    "中性": {
+      "zh": "中性",
+      "en": "Neutral"
     },
     "A股开盘信息": {
       "zh": "A股开盘信息",
@@ -1378,10 +1457,6 @@
       "zh": "美股盘前重要金融新闻",
       "en": "US pre-market financial news"
     },
-    "利好": {
-      "zh": "利好",
-      "en": "Positive"
-    },
     "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。": {
       "zh": "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
       "en": "Used for small weighting adjustments across energy / defense, high-beta technology, financials, consumer cyclicals and semiconductors. Historical policy score adjustments require headline / source diversity. Does not invoke [redacted-model] and is not a conclusion about news facts."
@@ -1393,8 +1468,8 @@
   },
   "translation_status": {
     "mode": "local_only",
-    "total": 109,
-    "translated": 32,
+    "total": 127,
+    "translated": 31,
     "complete": false
   }
 }
