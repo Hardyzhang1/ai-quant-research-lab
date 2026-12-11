@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "published_at": "2026-12-11 18:21:07 Asia/Shanghai",
+  "published_at": "2026-12-11 22:01:14 Asia/Shanghai",
   "as_of": "2026-12-11",
   "scope": "major_global_indices_latest_vs_previous_close",
   "note": "Latest level and change versus previous close. Session timing differs by market.",
@@ -41,24 +41,24 @@
       "region": "United Kingdom",
       "name": "FTSE 100",
       "symbol": ".FTSE",
-      "last": 10697.35,
-      "change_pct": -1.65,
+      "last": 10753.09,
+      "change_pct": -1.14,
       "status": "Latest / overseas"
     },
     {
       "region": "Germany",
       "name": "DAX",
       "symbol": ".GDAXI",
-      "last": 24930.26,
-      "change_pct": -2.64,
+      "last": 25152.64,
+      "change_pct": -1.77,
       "status": "Latest / overseas"
     },
     {
       "region": "France",
       "name": "CAC 40",
       "symbol": ".FCHI",
-      "last": 8099.18,
-      "change_pct": -1.96,
+      "last": 8158.39,
+      "change_pct": -1.24,
       "status": "Latest / overseas"
     },
     {
