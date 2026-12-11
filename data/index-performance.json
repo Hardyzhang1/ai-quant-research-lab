@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "published_at": "2026-12-11 09:15:52 Asia/Shanghai",
+  "published_at": "2026-12-11 09:21:56 Asia/Shanghai",
   "as_of": "2026-12-11",
   "scope": "major_global_indices_latest_vs_previous_close",
   "note": "Latest level and change versus previous close. Session timing differs by market.",
@@ -33,8 +33,8 @@
       "region": "Japan",
       "name": "Nikkei 225",
       "symbol": ".N225",
-      "last": 58252.92,
-      "change_pct": -2.61,
+      "last": 58013.81,
+      "change_pct": -3.01,
       "status": "Intraday"
     },
     {
