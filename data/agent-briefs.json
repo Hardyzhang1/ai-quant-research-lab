@@ -1,80 +1,15 @@
 {
   "ok": true,
-  "published_at": "2026-12-14 18:20 local",
+  "published_at": "2026-12-14 22:03 local",
   "scope": "accordion_report_digest_latest_only",
   "us_upcoming_earnings": {
     "market_date": "2026-12-14",
-    "checked_at": "2026-12-14T05:20:36.493626-05:00",
-    "calendar_updated_at": "2026-12-14T05:20:34.350086-05:00",
-    "status": "ready",
+    "checked_at": "2026-12-14T09:03:32.605423-05:00",
+    "calendar_updated_at": null,
+    "status": "unavailable",
     "stale": false,
     "limit": 10,
-    "companies": [
-      {
-        "symbol": "ORCL",
-        "name": "Oracle Corporation",
-        "market_cap_usd": "302978868861.729",
-        "release_window_start": "2026-12-14T16:00:00-05:00"
-      },
-      {
-        "symbol": "DRVN",
-        "name": "Driven Brands Holdings Inc.",
-        "market_cap_usd": "1765283999.7325974",
-        "release_window_start": "2026-12-14T16:00:00-05:00"
-      },
-      {
-        "symbol": "KMTS",
-        "name": "Kestra Medical Technologies, Ltd.",
-        "market_cap_usd": "1620080869.4420433",
-        "release_window_start": "2026-12-14T16:00:00-05:00"
-      },
-      {
-        "symbol": "VZLA",
-        "name": "Vizsla Silver Corp.",
-        "market_cap_usd": "1107777400.0069656",
-        "release_window_start": "2026-12-14T16:00:00-05:00"
-      },
-      {
-        "symbol": "UROY",
-        "name": "Uranium Royalty Corp.",
-        "market_cap_usd": "727844972.710394",
-        "release_window_start": "2026-12-14T16:00:00-05:00"
-      },
-      {
-        "symbol": "RICK",
-        "name": "RCI Hospitality Holdings, Inc.",
-        "market_cap_usd": "207891255.58376312",
-        "release_window_start": "2026-12-14T16:00:00-05:00"
-      },
-      {
-        "symbol": "PLAY",
-        "name": "Dave & Buster's Entertainment, Inc.",
-        "market_cap_usd": "190175317.56868362",
-        "release_window_start": "2026-12-14T16:00:00-05:00"
-      },
-      {
-        "symbol": "DOMO",
-        "name": "Domo Inc",
-        "market_cap_usd": "166978369.30714107",
-        "release_window_start": "2026-12-14T16:00:00-05:00"
-      },
-      {
-        "symbol": "ELVA",
-        "name": "Electrovaya Inc.",
-        "market_cap_usd": "163996380.72952008",
-        "release_window_start": "2026-12-14T16:00:00-05:00"
-      },
-      {
-        "symbol": "ESOA",
-        "name": "Energy Services of America Corporation",
-        "market_cap_usd": "152258914.11283493",
-        "release_window_start": "2026-12-14T16:00:00-05:00"
-      }
-    ],
-    "source_name": "Yahoo Finance",
-    "source_url": "https://finance.yahoo.com/calendar/earnings?day=2026-12-14",
-    "fallback": true,
-    "partial": false
+    "companies": []
   },
   "ashare_maturity_validation": {
     "ok": true,
@@ -1060,14 +995,14 @@
     {
       "id": "us-pre-market",
       "title": "US pre market",
-      "updated_at": "2026-12-11 22:00 local",
+      "updated_at": "2026-12-14 22:03 local",
       "summary": "Latest web-formatted report digest. Click to expand; click again to collapse.",
       "reports": [
         {
           "source": "Market News Agent",
           "title": "美股盘前重要金融新闻",
-          "generated_at": "2026-12-11 22:00 中国标准时间；覆盖窗口：过去24小时",
-          "updated_at": "2026-12-11 22:00 local",
+          "generated_at": "2026-12-14 22:03 中国标准时间；覆盖窗口：过去24小时",
+          "updated_at": "2026-12-14 22:03 local",
           "highlights": [],
           "tables": [
             {
@@ -1080,47 +1015,11 @@
               ],
               "rows": [
                 [
-                  "Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escala...",
-                  "past/upcoming 24h",
-                  "CNBC",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
-                ],
-                [
-                  "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
-                  "past/upcoming 24h",
-                  "CNBC",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
-                ],
-                [
-                  "We're trimming our position in a stock that is in the Federal Reserve's crosshairs - CNBC",
-                  "past/upcoming 24h",
-                  "CNBC",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
-                ],
-                [
-                  "U.S. House advances resolution to halt Iran war as government shutdown looms",
-                  "past/upcoming 24h",
-                  "CNBC",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
-                ],
-                [
-                  "COMMENTARY: Israel's shakeup, junk bond jitters and higher-for-longer Fed: The financial week in fi...",
-                  "past/upcoming 24h",
-                  "Reuters",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
+                  "过去24小时未抓到明确的宏观数据/Fed日历事件。"
                 ]
               ],
               "row_titles": [
-                "Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-                "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
-                "We're trimming our position in a stock that is in the Federal Reserve's crosshairs - CNBC",
-                "U.S. House advances resolution to halt Iran war as government shutdown looms",
-                "COMMENTARY: Israel's shakeup, junk bond jitters and higher-for-longer Fed: The financial week in five charts - Reuters"
+                "过去24小时未抓到明确的宏观数据/Fed日历事件。"
               ]
             },
             {
@@ -1132,28 +1031,42 @@
               ],
               "rows": [
                 [
-                  "Harley-Davidson’s LiveWire files for bankruptcy, puts electric motorcycle business up for sale CNBC...",
+                  "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings...",
+                  "NVDA",
+                  "—",
+                  "—"
+                ],
+                [
+                  "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman...",
                   "-",
                   "—",
                   "—"
                 ],
                 [
-                  "Harley-Davidson's electric motorcycle unit LiveWire files for bankruptcy Reuters · 2026-12-10T16:16...",
+                  "Meta outage disrupts Instagram, Facebook and WhatsApp CNBC · 2026-12-14T13:08:19+00:00",
+                  "META",
+                  "—",
+                  "—"
+                ],
+                [
+                  "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years CNBC · 2026-12...",
                   "-",
                   "—",
                   "—"
                 ],
                 [
-                  "Global equity funds see renewed outflows on AI concerns, Fed rate hike bets Reuters · 2026-12-11T11...",
+                  "Rio Tinto bets $4 billion on copper growth despite AI jitters CNBC · 2026-12-14T11:57:02+00:00",
                   "-",
                   "—",
                   "—"
                 ]
               ],
               "row_titles": [
-                "Harley-Davidson’s LiveWire files for bankruptcy, puts electric motorcycle business up for sale",
-                "Harley-Davidson's electric motorcycle unit LiveWire files for bankruptcy",
-                "Global equity funds see renewed outflows on AI concerns, Fed rate hike bets"
+                "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+                "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
+                "Meta outage disrupts Instagram, Facebook and WhatsApp",
+                "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
+                "Rio Tinto bets $4 billion on copper growth despite AI jitters"
               ]
             }
           ]
@@ -1161,14 +1074,13 @@
         {
           "source": "Trading Recommendation Agent",
           "title": "美股开盘信息",
-          "generated_at": "2026-12-11 22:00 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
-          "updated_at": "2026-12-11 22:00 local",
+          "generated_at": "2026-12-14 22:01 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
+          "updated_at": "2026-12-14 22:03 local",
           "highlights": [
-            "宏观事件覆盖层：oil_shock=16；macro_rates=14；oil_down=11；geopolitical_risk=10",
+            "宏观事件覆盖层：未识别到明显宏观事件冲击。",
             "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
-            "风险缓和/修复：达到调分门槛；方向证据 16 vs 反向 3；不同标题 3，不同来源 3，一线来源 2；市场代理确认 否",
-            "油价/能源走弱：达到调分门槛；方向证据 11 vs 反向 0；不同标题 3，不同来源 3，一线来源 2；市场代理确认 否",
-            "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation - CNBC"
+            "今日待发布财报 · 市值前五",
+            "财报日历暂不可用，未列出公司；不影响邮件其余内容。"
           ],
           "tables": []
         }
@@ -1447,17 +1359,9 @@
       "zh": "美股盘前重要金融新闻",
       "en": "US pre-market financial news"
     },
-    "past/upcoming 24h": {
-      "zh": "过去 / 未来 24 小时",
-      "en": "past/upcoming 24h"
-    },
-    "May affect index risk appetite, rates, FX or sector valuation.": {
-      "zh": "可能影响指数风险偏好、利率、汇率或行业估值。",
-      "en": "May affect index risk appetite, rates, FX or sector valuation."
-    },
-    "medium": {
-      "zh": "中",
-      "en": "medium"
+    "宏观事件覆盖层：未识别到明显宏观事件冲击。": {
+      "zh": "宏观事件覆盖层：未识别到明显宏观事件冲击。",
+      "en": "Macro-event overlay: no clear macro-event shock detected."
     },
     "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。": {
       "zh": "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
@@ -1470,8 +1374,8 @@
   },
   "translation_status": {
     "mode": "local_only",
-    "total": 113,
-    "translated": 33,
+    "total": 106,
+    "translated": 31,
     "complete": false
   }
 }
