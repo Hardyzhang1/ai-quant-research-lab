@@ -1,38 +1,15 @@
 {
   "ok": true,
-  "published_at": "2026-12-16 18:20 local",
+  "published_at": "2026-12-16 22:03 local",
   "scope": "accordion_report_digest_latest_only",
   "us_upcoming_earnings": {
     "market_date": "2026-12-16",
-    "checked_at": "2026-12-16T05:20:51.719143-05:00",
-    "calendar_updated_at": "2026-12-16T05:20:47.952087-05:00",
-    "status": "ready",
+    "checked_at": "2026-12-16T09:03:55.673619-05:00",
+    "calendar_updated_at": null,
+    "status": "unavailable",
     "stale": false,
     "limit": 10,
-    "companies": [
-      {
-        "symbol": "LEN",
-        "name": "Lennar Corporation",
-        "market_cap_usd": "17000350861.135826",
-        "release_window_start": "2026-12-16T16:00:00-05:00"
-      },
-      {
-        "symbol": "MLKN",
-        "name": "MillerKnoll, Inc.",
-        "market_cap_usd": "1144828546.8079376",
-        "release_window_start": "2026-12-16T16:00:00-05:00"
-      },
-      {
-        "symbol": "JOB",
-        "name": "GEE Group Inc.",
-        "market_cap_usd": "20179582.398246765",
-        "release_window_start": "2026-12-16T16:00:00-05:00"
-      }
-    ],
-    "source_name": "Yahoo Finance",
-    "source_url": "https://finance.yahoo.com/calendar/earnings?day=2026-12-16",
-    "fallback": true,
-    "partial": false
+    "companies": []
   },
   "ashare_maturity_validation": {
     "ok": true,
@@ -1018,14 +995,14 @@
     {
       "id": "us-pre-market",
       "title": "US pre market",
-      "updated_at": "2026-12-15 22:00 local",
+      "updated_at": "2026-12-16 22:03 local",
       "summary": "Latest web-formatted report digest. Click to expand; click again to collapse.",
       "reports": [
         {
           "source": "Market News Agent",
           "title": "美股盘前重要金融新闻",
-          "generated_at": "2026-12-15 22:00 中国标准时间；覆盖窗口：过去24小时",
-          "updated_at": "2026-12-15 22:00 local",
+          "generated_at": "2026-12-16 22:03 中国标准时间；覆盖窗口：过去24小时",
+          "updated_at": "2026-12-16 22:03 local",
           "highlights": [],
           "tables": [
             {
@@ -1038,47 +1015,15 @@
               ],
               "rows": [
                 [
-                  "美国11月PPI回落，核心PPI仍偏强",
-                  "新闻未列明具体时点；按美国PPI常规发布时间为北京时间晚间/美东上午发布窗口",
-                  "整体PPI下行，主要受更便宜的原油拖累；核心项环比仍上涨0.4%",
-                  "影响美联储利率路径、10年期美债收益率和成长股估值。",
-                  "high"
-                ],
-                [
-                  "10年期美债收益率上行",
-                  "PPI公布后即刻反应；见新闻发布时间",
-                  "收益率在通胀数据后走高",
-                  "直接牵动科技股、银行股和美元定价。",
-                  "high"
-                ],
-                [
-                  "美国与印度达成贸易协议",
-                  "官宣已发生，见新闻发布时间",
-                  "双方称目标到2030年将双边贸易扩大至5000亿美元",
-                  "影响关税预期、出口链与跨国供应链布局。",
-                  "medium"
-                ],
-                [
-                  "美国与越南签署贸易协议",
-                  "官宣已发生，见新闻发布时间",
-                  "协议涉及美国商品关税下调并包含波音飞机采购安排",
-                  "利好航空制造、部分工业与出口链。",
-                  "medium"
-                ],
-                [
-                  "美股期指在Oracle财报后上行、市场等待后续通胀数据",
-                  "盘前时段；以美东盘前为准",
-                  "期指因Oracle超预期财报而反弹，但投资者仍等待通胀数据验证利率预期",
-                  "决定开盘风险偏好和科技板块情绪。",
+                  "How falling oil prices can take pressure off the Fed and help stocks",
+                  "past/upcoming 24h",
+                  "CNBC",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
                   "medium"
                 ]
               ],
               "row_titles": [
-                "美国11月PPI回落，核心PPI仍偏强",
-                "10年期美债收益率上行",
-                "美国与印度达成贸易协议",
-                "美国与越南签署贸易协议",
-                "美股期指在Oracle财报后上行、市场等待后续通胀数据"
+                "How falling oil prices can take pressure off the Fed and help stocks"
               ]
             },
             {
@@ -1090,42 +1035,35 @@
               ],
               "rows": [
                 [
-                  "Oracle beats on earnings and guidance as cloud revenue jumps 80% CNBC · 2026-12-14T23:51:05+00:00 O...",
-                  "ORCL",
-                  "分化",
-                  "多家主流媒体一致报道其营收、指引和云业务增长强劲，但同样强调高额支出与AI回报不确定性。 位置：云基础设施/企业软件/AI算力需求承接层 瓶颈：AI云算力与数据中心资本开支 证据：强；研究优先级：高..."
+                  "Inside the artificial-intelligence money loop: 97% of chip-makers’ revenue is tied to circular deal...",
+                  "INTC",
+                  "—",
+                  "—"
                 ],
                 [
-                  "India-US agree to trade deal, targeting $500 bln trade by 2030 - Reuters Reuters · 2026-12-15T13:23...",
+                  "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate c...",
                   "-",
-                  "利好",
-                  "路透、AP和WSJ均报道协议已签署/达成，但细则仍不充分，短线利好风险偏好与出口预期。 位置：跨境贸易/供应链/关税政策 瓶颈：关税豁免与市场准入条款 证据：强；研究优先级：中 反方风险：若最终条款..."
+                  "—",
+                  "—"
                 ],
                 [
-                  "US, Vietnam Reach Trade Deal Cutting Tariffs on American Goods - Bloomberg Bloomberg · 2026-12-15T0...",
-                  "BA",
-                  "利好",
-                  "AP、Bloomberg和WP一致指向正式签署，且波音飞机被明确写入交易框架，直接利好订单预期。 位置：航空制造/国际订单获取 瓶颈：大型客机订单与贸易让利 证据：强；研究优先级：高 反方风险：若采..."
+                  "New York Fed President Williams points to more rate hikes, cites AI's impact CNBC · 2026-12-15T20:3...",
+                  "-",
+                  "—",
+                  "—"
                 ],
                 [
-                  "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system CNBC · 2026-12-15...",
-                  "TSLA",
-                  "利好",
-                  "CNBC报道指向明确监管批准，这是推进功能商业化和欧洲交付叙事的直接催化。 位置：整车制造/ADAS软件 瓶颈：监管许可与自动驾驶功能落地 证据：中；研究优先级：高 反方风险：若适用范围有限或后续仍..."
-                ],
-                [
-                  "Nvidia reportedly gives Amazon extra time to pay billions for AI chips — testing the AI boom Market...",
-                  "NVDA, AMZN",
-                  "分化",
-                  "目前仅见市场媒体转述，若属实对NVDA应收与AMZN现金流均有解释，但证据链尚不够硬。 位置：AI芯片供应链/云客户采购 瓶颈：高端GPU供给与大客户付款节奏 证据：弱；研究优先级：高 反方风险：若..."
+                  "Principal Financial and Allstate say its outages were no big deal. The stock market says otherwise....",
+                  "-",
+                  "—",
+                  "—"
                 ]
               ],
               "row_titles": [
-                "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-                "India-US agree to trade deal, targeting $500 bln trade by 2030 - Reuters",
-                "US, Vietnam Reach Trade Deal Cutting Tariffs on American Goods - Bloomberg",
-                "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-                "Nvidia reportedly gives Amazon extra time to pay billions for AI chips — testing the AI boom"
+                "Inside the artificial-intelligence money loop: 97% of chip-makers’ revenue is tied to circular deals, new calculations show",
+                "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+                "New York Fed President Williams points to more rate hikes, cites AI's impact",
+                "Principal Financial and Allstate say its outages were no big deal. The stock market says otherwise."
               ]
             }
           ]
@@ -1133,63 +1071,15 @@
         {
           "source": "Trading Recommendation Agent",
           "title": "美股开盘信息",
-          "generated_at": "2026-12-15 22:00 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
-          "updated_at": "2026-12-15 22:00 local",
+          "generated_at": "2026-12-16 22:01 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
+          "updated_at": "2026-12-16 22:03 local",
           "highlights": [
-            "宏观事件覆盖层：oil_shock=8；macro_rates=6；geopolitical_risk=2；risk_escalation=1",
+            "宏观事件覆盖层：未识别到明显宏观事件冲击。",
             "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
-            "避险/波动升温：未达到调分门槛；方向证据 1 vs 反向 0；不同标题 1，不同来源 1，一线来源 0；市场代理确认 否",
-            "Exxon told senators a proposed oil windfall tax would raise fuel costs - CNBC",
-            "Oil prices rebound from 4-month lows on renewed attacks in the Middle East region - Yahoo Finance"
+            "今日待发布财报 · 市值前五",
+            "财报日历暂不可用，未列出公司；不影响邮件其余内容。"
           ],
-          "tables": [
-            {
-              "headers": [
-                "序号",
-                "公司",
-                "代码",
-                "市值（美元）",
-                "预计发布时段（美东）"
-              ],
-              "rows": [
-                [
-                  "1",
-                  "HEICO Corporation",
-                  "HEI",
-                  "51,010,053,886",
-                  "12-15 16:00 EST 后（盘后）"
-                ],
-                [
-                  "2",
-                  "Nordson Corporation",
-                  "NDSN",
-                  "18,081,587,873",
-                  "12-15 16:00 EST 后（盘后）"
-                ],
-                [
-                  "3",
-                  "Worthington Enterprises, Inc.",
-                  "WOR",
-                  "2,720,121,246",
-                  "12-15 16:00 EST 后（盘后）"
-                ],
-                [
-                  "4",
-                  "Driven Brands Holdings Inc.",
-                  "DRVN",
-                  "1,735,587,740",
-                  "12-15 16:00 EST 后（盘后）"
-                ],
-                [
-                  "5",
-                  "Vizsla Silver Corp.",
-                  "VZLA",
-                  "1,072,749,994",
-                  "12-15 16:00 EST 后（盘后）"
-                ]
-              ]
-            }
-          ]
+          "tables": []
         }
       ]
     },
@@ -1470,6 +1360,18 @@
       "zh": "美股盘前重要金融新闻",
       "en": "US pre-market financial news"
     },
+    "past/upcoming 24h": {
+      "zh": "过去 / 未来 24 小时",
+      "en": "past/upcoming 24h"
+    },
+    "May affect index risk appetite, rates, FX or sector valuation.": {
+      "zh": "可能影响指数风险偏好、利率、汇率或行业估值。",
+      "en": "May affect index risk appetite, rates, FX or sector valuation."
+    },
+    "宏观事件覆盖层：未识别到明显宏观事件冲击。": {
+      "zh": "宏观事件覆盖层：未识别到明显宏观事件冲击。",
+      "en": "Macro-event overlay: no clear macro-event shock detected."
+    },
     "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。": {
       "zh": "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
       "en": "Used for small weighting adjustments across energy / defense, high-beta technology, financials, consumer cyclicals and semiconductors. Historical policy score adjustments require headline / source diversity. Does not invoke [redacted-model] and is not a conclusion about news facts."
@@ -1481,8 +1383,8 @@
   },
   "translation_status": {
     "mode": "local_only",
-    "total": 143,
-    "translated": 31,
+    "total": 108,
+    "translated": 34,
     "complete": false
   }
 }
