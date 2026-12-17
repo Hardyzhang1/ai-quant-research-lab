@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "published_at": "2026-12-17 18:21 local",
+  "published_at": "2026-12-17 22:01 local",
   "scope": "accordion_report_digest_latest_only",
   "us_upcoming_earnings": {
     "market_date": "2026-12-17",
-    "checked_at": "2026-12-17T05:21:26.931513-05:00",
-    "calendar_updated_at": "2026-12-17T05:21:23.245855-05:00",
+    "checked_at": "2026-12-17T09:01:47.083879-05:00",
+    "calendar_updated_at": "2026-12-17T09:01:12.106011-05:00",
     "status": "ready",
     "stale": false,
     "limit": 10,
@@ -29,6 +29,18 @@
         "release_window_start": "2026-12-17T16:00:00-05:00"
       },
       {
+        "symbol": "DRVN",
+        "name": "Driven Brands Holdings Inc.",
+        "market_cap_usd": "1742186926.1882858",
+        "release_window_start": "2026-12-17T16:00:00-05:00"
+      },
+      {
+        "symbol": "VZLA",
+        "name": "Vizsla Silver Corp.",
+        "market_cap_usd": "1122645380.188509",
+        "release_window_start": "2026-12-17T16:00:00-05:00"
+      },
+      {
         "symbol": "AVO",
         "name": "Mission Produce, Inc.",
         "market_cap_usd": "961832115.2926598",
@@ -41,6 +53,12 @@
         "release_window_start": "2026-12-17T16:00:00-05:00"
       },
       {
+        "symbol": "UROY",
+        "name": "Uranium Royalty Corp.",
+        "market_cap_usd": "804059080.0540955",
+        "release_window_start": "2026-12-17T16:00:00-05:00"
+      },
+      {
         "symbol": "SCHL",
         "name": "Scholastic Corporation",
         "market_cap_usd": "653903459.3071747",
@@ -50,24 +68,6 @@
         "symbol": "FWDI",
         "name": "Forward Industries, Inc.",
         "market_cap_usd": "193825764.6599989",
-        "release_window_start": "2026-12-17T16:00:00-05:00"
-      },
-      {
-        "symbol": "SIDU",
-        "name": "Sidus Space, Inc.",
-        "market_cap_usd": "95465602.47927856",
-        "release_window_start": "2026-12-17T16:00:00-05:00"
-      },
-      {
-        "symbol": "ZENA",
-        "name": "ZenaTech, Inc.",
-        "market_cap_usd": "75393973.86737117",
-        "release_window_start": "2026-12-17T16:00:00-05:00"
-      },
-      {
-        "symbol": "BZAI",
-        "name": "Blaize Holdings, Inc.",
-        "market_cap_usd": "43054484.108885735",
         "release_window_start": "2026-12-17T16:00:00-05:00"
       }
     ],
@@ -1060,14 +1060,14 @@
     {
       "id": "us-pre-market",
       "title": "US pre market",
-      "updated_at": "2026-12-16 22:03 local",
+      "updated_at": "2026-12-17 22:01 local",
       "summary": "Latest web-formatted report digest. Click to expand; click again to collapse.",
       "reports": [
         {
           "source": "Market News Agent",
           "title": "美股盘前重要金融新闻",
-          "generated_at": "2026-12-16 22:03 中国标准时间；覆盖窗口：过去24小时",
-          "updated_at": "2026-12-16 22:03 local",
+          "generated_at": "2026-12-17 22:01 中国标准时间；覆盖窗口：过去24小时",
+          "updated_at": "2026-12-17 22:01 local",
           "highlights": [],
           "tables": [
             {
@@ -1080,15 +1080,47 @@
               ],
               "rows": [
                 [
-                  "How falling oil prices can take pressure off the Fed and help stocks",
-                  "past/upcoming 24h",
-                  "CNBC",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "美国初请失业金降至18.1万，显著低于预期",
+                  "新闻未列明具体时点；属于每周四常规公布窗口",
+                  "最新报道显示初请降至18.1万，低于市场预期",
+                  "强化劳动力市场韧性预期，通常推高美债收益率并压制降息押注。",
+                  "high"
+                ],
+                [
+                  "美债收益率连续第二日上行",
+                  "新闻未列明具体时点；盘中市场波动已发生",
+                  "收益率在股市回升和油价上涨背景下继续走高",
+                  "影响成长股估值、金融股净息差预期以及美元走势。",
+                  "high"
+                ],
+                [
+                  "特朗普50%汽车关税将于1月1日生效",
+                  "定于1月1日生效，报道发布时间显示仍在谈判窗口内",
+                  "加拿大全面贸易谈判仍未达成，汽车业面临关税冲击",
+                  "直接冲击汽车、零部件、跨境物流和北美贸易链条。",
+                  "high"
+                ],
+                [
+                  "联储最新12月通胀更新强化“利率路径更复杂”的市场定价",
+                  "新闻未列明具体时点；与近期联储沟通同步",
+                  "报道将该通胀更新描述为对股市的“双刃剑”",
+                  "影响年末降息/加息预期与科技股估值。",
+                  "high"
+                ],
+                [
+                  "民调显示多数美国人不认可特朗普的关税处理方式",
+                  "新闻未列明具体时点；民调结果与政策讨论同步",
+                  "ABC/Post/Ipsos民调显示对关税处理的反对意见偏多",
+                  "反映贸易政策的政治阻力，可能影响后续关税执行节奏。",
                   "medium"
                 ]
               ],
               "row_titles": [
-                "How falling oil prices can take pressure off the Fed and help stocks"
+                "美国初请失业金降至18.1万，显著低于预期",
+                "美债收益率连续第二日上行",
+                "特朗普50%汽车关税将于1月1日生效",
+                "联储最新12月通胀更新强化“利率路径更复杂”的市场定价",
+                "民调显示多数美国人不认可特朗普的关税处理方式"
               ]
             },
             {
@@ -1100,35 +1132,42 @@
               ],
               "rows": [
                 [
-                  "Inside the artificial-intelligence money loop: 97% of chip-makers’ revenue is tied to circular deal...",
-                  "INTC",
-                  "—",
-                  "—"
+                  "Microsoft and Amazon join Trump's voluntary AI safety pact CNBC · 2026-12-17T01:22:57+00:00 Microso...",
+                  "MSFT, AMZN",
+                  "中性",
+                  "属政策/行业协同行动，利于缓和监管不确定性，但对收入或利润的直接拉动有限。 位置：云计算与AI模型部署平台 瓶颈：AI安全标准与合规流程 证据：中；研究优先级：中 反方风险：协议若缺乏约束力，市场影..."
                 ],
                 [
-                  "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate c...",
-                  "-",
-                  "—",
-                  "—"
+                  "U.S. Bureau of Industry and Security Implements Worldwide Export Controls on Four Quantum and Semic...",
+                  "NVDA, AMD, QCOM, AVGO, MSFT, GOOGL",
+                  "利空",
+                  "出口限制直接影响先进半导体/AI供应链的海外交付与合规成本，最贴近高端芯片与云端算力生态。 位置：先进芯片、EDA/量子与相关算力供应链上游 瓶颈：受管制技术与出海许可 证据：强；研究优先级：高 反..."
                 ],
                 [
-                  "New York Fed President Williams points to more rate hikes, cites AI's impact CNBC · 2026-12-15T20:3...",
-                  "-",
-                  "—",
-                  "—"
+                  "Samsung to expand Texas chip investment to $133 billion, add three more plants - Reuters Reuters ·...",
+                  "NVDA, AMD, QCOM, TSM, INTC",
+                  "利好",
+                  "更大的本土晶圆产能有助于缓解先进制造瓶颈并增强美国供应链韧性。 位置：晶圆制造与先进封装供给端 瓶颈：美国本土先进制程产能 证据：强；研究优先级：高 反方风险：项目落地时间长，短期财务贡献有限。"
                 ],
                 [
-                  "Principal Financial and Allstate say its outages were no big deal. The stock market says otherwise....",
-                  "-",
-                  "—",
-                  "—"
+                  "“THIS IS A BIG DEAL FOR ALBERTA” - Meta Announces $13 Billion AI Data Centre Investment in Alberta...",
+                  "META",
+                  "利好",
+                  "超大规模数据中心投资意味着AI算力资本开支延续，利于基础设施建设与相关供应链。 位置：AI算力基础设施需求端 瓶颈：数据中心电力、冷却与GPU供给 证据：中；研究优先级：中 反方风险：若项目仍处早期..."
+                ],
+                [
+                  "Anthropic PBC (ANT) Raises $26 Billion In Post IPO Private Placement - Yahoo Finance Yahoo Finance...",
+                  "ANT",
+                  "中性",
+                  "这是已上市后资本动作，更多反映AI资产融资热度而非即时经营变化。 位置：大模型平台与应用层 瓶颈：后续训练资本与算力资金 证据：强；研究优先级：中 反方风险：若交易条款稀释显著或估值回调，市场解读可..."
                 ]
               ],
               "row_titles": [
-                "Inside the artificial-intelligence money loop: 97% of chip-makers’ revenue is tied to circular deals, new calculations show",
-                "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
-                "New York Fed President Williams points to more rate hikes, cites AI's impact",
-                "Principal Financial and Allstate say its outages were no big deal. The stock market says otherwise."
+                "Microsoft and Amazon join Trump's voluntary AI safety pact",
+                "U.S. Bureau of Industry and Security Implements Worldwide Export Controls on Four Quantum and Semiconductor Technologies - Quantum Computing Report",
+                "Samsung to expand Texas chip investment to $133 billion, add three more plants - Reuters",
+                "“THIS IS A BIG DEAL FOR ALBERTA” - Meta Announces $13 Billion AI Data Centre Investment in Alberta - EnergyNow",
+                "Anthropic PBC (ANT) Raises $26 Billion In Post IPO Private Placement - Yahoo Finance"
               ]
             }
           ]
@@ -1136,15 +1175,63 @@
         {
           "source": "Trading Recommendation Agent",
           "title": "美股开盘信息",
-          "generated_at": "2026-12-16 22:01 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
-          "updated_at": "2026-12-16 22:03 local",
+          "generated_at": "2026-12-17 22:00 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
+          "updated_at": "2026-12-17 22:01 local",
           "highlights": [
-            "宏观事件覆盖层：未识别到明显宏观事件冲击。",
+            "宏观事件覆盖层：macro_rates=5；oil_shock=2；rates_hawkish=2；geopolitical_risk=2",
             "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
-            "今日待发布财报 · 市值前五",
-            "财报日历暂不可用，未列出公司；不影响邮件其余内容。"
+            "避险/波动升温：达到调分门槛；方向证据 2 vs 反向 0；不同标题 2，不同来源 2，一线来源 1；市场代理确认 否",
+            "Treasury yields rise for a second day as stocks recover and oil climbs - CNBC",
+            "U.S. Treasury Yields Rise Following Flurry of Economic Data; Eurozone Yields Mixed - WSJ"
           ],
-          "tables": []
+          "tables": [
+            {
+              "headers": [
+                "序号",
+                "公司",
+                "代码",
+                "市值（美元）",
+                "预计发布时段（美东）"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "Micron Technology, Inc.",
+                  "MU",
+                  "909,723,625,371",
+                  "12-17 16:00 EST 后（盘后）"
+                ],
+                [
+                  "2",
+                  "NIKE, Inc.",
+                  "NKE",
+                  "49,891,523,793",
+                  "12-17 16:00 EST 后（盘后）"
+                ],
+                [
+                  "3",
+                  "BlackBerry Limited",
+                  "BB",
+                  "6,715,649,025",
+                  "12-17 16:00 EST 后（盘后）"
+                ],
+                [
+                  "4",
+                  "Driven Brands Holdings Inc.",
+                  "DRVN",
+                  "1,742,186,926",
+                  "12-17 16:00 EST 后（盘后）"
+                ],
+                [
+                  "5",
+                  "Vizsla Silver Corp.",
+                  "VZLA",
+                  "1,122,645,380",
+                  "12-17 16:00 EST 后（盘后）"
+                ]
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1421,17 +1508,9 @@
       "zh": "美股盘前重要金融新闻",
       "en": "US pre-market financial news"
     },
-    "past/upcoming 24h": {
-      "zh": "过去 / 未来 24 小时",
-      "en": "past/upcoming 24h"
-    },
-    "May affect index risk appetite, rates, FX or sector valuation.": {
-      "zh": "可能影响指数风险偏好、利率、汇率或行业估值。",
-      "en": "May affect index risk appetite, rates, FX or sector valuation."
-    },
-    "宏观事件覆盖层：未识别到明显宏观事件冲击。": {
-      "zh": "宏观事件覆盖层：未识别到明显宏观事件冲击。",
-      "en": "Macro-event overlay: no clear macro-event shock detected."
+    "利好": {
+      "zh": "利好",
+      "en": "Positive"
     },
     "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。": {
       "zh": "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
@@ -1444,8 +1523,8 @@
   },
   "translation_status": {
     "mode": "local_only",
-    "total": 109,
-    "translated": 33,
+    "total": 147,
+    "translated": 31,
     "complete": false
   }
 }
