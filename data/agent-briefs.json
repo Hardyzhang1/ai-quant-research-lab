@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "published_at": "2026-12-18 18:24 local",
+  "published_at": "2026-12-18 22:01 local",
   "scope": "accordion_report_digest_latest_only",
   "us_upcoming_earnings": {
     "market_date": "2026-12-18",
-    "checked_at": "2026-12-18T05:24:21.652159-05:00",
-    "calendar_updated_at": "2026-12-18T05:24:19.100614-05:00",
+    "checked_at": "2026-12-18T09:01:42.197948-05:00",
+    "calendar_updated_at": "2026-12-18T09:01:08.617689-05:00",
     "status": "ready",
     "stale": false,
     "limit": 10,
@@ -1018,14 +1018,14 @@
     {
       "id": "us-pre-market",
       "title": "US pre market",
-      "updated_at": "2026-12-17 22:01 local",
+      "updated_at": "2026-12-18 22:01 local",
       "summary": "Latest web-formatted report digest. Click to expand; click again to collapse.",
       "reports": [
         {
           "source": "Market News Agent",
           "title": "美股盘前重要金融新闻",
-          "generated_at": "2026-12-17 22:01 中国标准时间；覆盖窗口：过去24小时",
-          "updated_at": "2026-12-17 22:01 local",
+          "generated_at": "2026-12-18 22:01 中国标准时间；覆盖窗口：过去24小时",
+          "updated_at": "2026-12-18 22:01 local",
           "highlights": [],
           "tables": [
             {
@@ -1038,47 +1038,47 @@
               ],
               "rows": [
                 [
-                  "美国初请失业金降至18.1万，显著低于预期",
-                  "新闻未列明具体时点；属于每周四常规公布窗口",
-                  "最新报道显示初请降至18.1万，低于市场预期",
-                  "强化劳动力市场韧性预期，通常推高美债收益率并压制降息押注。",
+                  "美国通胀数据在节日缩短交易周前后成为焦点，影响降息/加息路径预期。",
+                  "新闻未列明具体时点；以官方经济日历为准。",
+                  "Reuters称本周通胀数据是市场关注核心。",
+                  "决定美债收益率、成长股估值与美元方向。",
                   "high"
                 ],
                 [
-                  "美债收益率连续第二日上行",
-                  "新闻未列明具体时点；盘中市场波动已发生",
-                  "收益率在股市回升和油价上涨背景下继续走高",
-                  "影响成长股估值、金融股净息差预期以及美元走势。",
+                  "美国10年期国债收益率维持在接近5%下方的高位。",
+                  "新闻发布时间附近。",
+                  "CNBC称10年期收益率徘徊在5%以下且变动不大。",
+                  "直接影响科技股估值、金融股净息差和地产融资成本。",
                   "high"
                 ],
                 [
-                  "特朗普50%汽车关税将于1月1日生效",
-                  "定于1月1日生效，报道发布时间显示仍在谈判窗口内",
-                  "加拿大全面贸易谈判仍未达成，汽车业面临关税冲击",
-                  "直接冲击汽车、零部件、跨境物流和北美贸易链条。",
+                  "特朗普关于对加拿大汽车、零部件和钢铁加征50%关税的表态继续发酵。",
+                  "官员/政治表态已发生，见新闻发布时间。",
+                  "报道称该关税威胁“高概率”，但仍未定案。",
+                  "会冲击北美制造业、汽车链、钢铁和跨境贸易预期。",
                   "high"
                 ],
                 [
-                  "联储最新12月通胀更新强化“利率路径更复杂”的市场定价",
-                  "新闻未列明具体时点；与近期联储沟通同步",
-                  "报道将该通胀更新描述为对股市的“双刃剑”",
-                  "影响年末降息/加息预期与科技股估值。",
+                  "红海/霍尔木兹相关袭击推升原油风险溢价，布伦特油价接近90美元。",
+                  "新闻发布时间附近。",
+                  "CNBC称袭击扩散后布伦特油价仍在90美元附近。",
+                  "影响能源股、航空运输成本与通胀预期。",
                   "high"
                 ],
                 [
-                  "民调显示多数美国人不认可特朗普的关税处理方式",
-                  "新闻未列明具体时点；民调结果与政策讨论同步",
-                  "ABC/Post/Ipsos民调显示对关税处理的反对意见偏多",
-                  "反映贸易政策的政治阻力，可能影响后续关税执行节奏。",
+                  "日本央行加息至31年高位，全球主要央行利率分化加深。",
+                  "已发生，见新闻发布时间。",
+                  "CNBC报道核心通胀升至一年高位后，日本升息。",
+                  "可能带动全球收益率与汇率波动，影响套利交易和跨资产定价。",
                   "medium"
                 ]
               ],
               "row_titles": [
-                "美国初请失业金降至18.1万，显著低于预期",
-                "美债收益率连续第二日上行",
-                "特朗普50%汽车关税将于1月1日生效",
-                "联储最新12月通胀更新强化“利率路径更复杂”的市场定价",
-                "民调显示多数美国人不认可特朗普的关税处理方式"
+                "美国通胀数据在节日缩短交易周前后成为焦点，影响降息/加息路径预期。",
+                "美国10年期国债收益率维持在接近5%下方的高位。",
+                "特朗普关于对加拿大汽车、零部件和钢铁加征50%关税的表态继续发酵。",
+                "红海/霍尔木兹相关袭击推升原油风险溢价，布伦特油价接近90美元。",
+                "日本央行加息至31年高位，全球主要央行利率分化加深。"
               ]
             },
             {
@@ -1090,42 +1090,42 @@
               ],
               "rows": [
                 [
-                  "Microsoft and Amazon join Trump's voluntary AI safety pact CNBC · 2026-12-17T01:22:57+00:00 Microso...",
-                  "MSFT, AMZN",
-                  "中性",
-                  "属政策/行业协同行动，利于缓和监管不确定性，但对收入或利润的直接拉动有限。 位置：云计算与AI模型部署平台 瓶颈：AI安全标准与合规流程 证据：中；研究优先级：中 反方风险：协议若缺乏约束力，市场影..."
-                ],
-                [
-                  "U.S. Bureau of Industry and Security Implements Worldwide Export Controls on Four Quantum and Semic...",
-                  "NVDA, AMD, QCOM, AVGO, MSFT, GOOGL",
+                  "US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling prob...",
+                  "NVDA",
                   "利空",
-                  "出口限制直接影响先进半导体/AI供应链的海外交付与合规成本，最贴近高端芯片与云端算力生态。 位置：先进芯片、EDA/量子与相关算力供应链上游 瓶颈：受管制技术与出海许可 证据：强；研究优先级：高 反..."
+                  "多家主流媒体指向同一条监管链条：芯片追踪与出口管制趋严，可能增加合规成本并拖累对华相关业务预期。 位置：AI芯片设计与供应链核心环节 瓶颈：高端GPU及其跨境流向监管 证据：强；研究优先级：高 反方..."
                 ],
                 [
-                  "Samsung to expand Texas chip investment to $133 billion, add three more plants - Reuters Reuters ·...",
-                  "NVDA, AMD, QCOM, TSM, INTC",
+                  "Micron deepens US chipmaking push with $25 billion New York investment - Reuters Reuters · 2026-12-...",
+                  "MU, NVDA, MSFT, AAPL",
+                  "分化",
+                  "扩产与需求信号对AI供应链偏利好，但“业绩强、股价跌”说明市场对后续AI资本开支可持续性仍存疑。 位置：AI存储/内存供给端 瓶颈：HBM与先进存储产能 证据：强；研究优先级：高 反方风险：若AI服..."
+                ],
+                [
+                  "Oracle-OpenAI Data Center’s Gas Pipeline Gets US Approval - Bloomberg.com Bloomberg.com · 2026-12-1...",
+                  "ORCL",
                   "利好",
-                  "更大的本土晶圆产能有助于缓解先进制造瓶颈并增强美国供应链韧性。 位置：晶圆制造与先进封装供给端 瓶颈：美国本土先进制程产能 证据：强；研究优先级：高 反方风险：项目落地时间长，短期财务贡献有限。"
+                  "关键公用与能源配套审批落地，有助于降低AI数据中心项目的基础设施不确定性。 位置：云基础设施/数据中心配套 瓶颈：电力与燃气接入审批 证据：中；研究优先级：中 反方风险：单一审批不代表整体项目按时推..."
                 ],
                 [
-                  "“THIS IS A BIG DEAL FOR ALBERTA” - Meta Announces $13 Billion AI Data Centre Investment in Alberta...",
-                  "META",
-                  "利好",
-                  "超大规模数据中心投资意味着AI算力资本开支延续，利于基础设施建设与相关供应链。 位置：AI算力基础设施需求端 瓶颈：数据中心电力、冷却与GPU供给 证据：中；研究优先级：中 反方风险：若项目仍处早期..."
+                  "Disney wins bankruptcy court approval for Character.AI tech license - Quartz Quartz · 2026-12-18T12...",
+                  "-",
+                  "分化",
+                  "法院批准资产交易是明确的法律进展，意味着AI应用层资产估值和控制权将重估，但对公开市场相关标的影响不完全一致。 位置：生成式AI应用层/模型与产品资产 瓶颈：高质量用户数据与模型权利 证据：强；研究..."
                 ],
                 [
-                  "Anthropic PBC (ANT) Raises $26 Billion In Post IPO Private Placement - Yahoo Finance Yahoo Finance...",
-                  "ANT",
-                  "中性",
-                  "这是已上市后资本动作，更多反映AI资产融资热度而非即时经营变化。 位置：大模型平台与应用层 瓶颈：后续训练资本与算力资金 证据：强；研究优先级：中 反方风险：若交易条款稀释显著或估值回调，市场解读可..."
+                  "Spinnova Postpones Its Planned U.S. Initial Public Offering and Dual Listing on the Nasdaq Capital...",
+                  "-",
+                  "利空",
+                  "公司公告与二次报道一致确认“推迟”而非取消，短期内抑制其融资与挂牌预期。 位置：新股发行/上市通道 瓶颈：资本市场定价窗口 证据：强；研究优先级：低 反方风险：推迟可能只是时点调整，后续仍可能重新推..."
                 ]
               ],
               "row_titles": [
-                "Microsoft and Amazon join Trump's voluntary AI safety pact",
-                "U.S. Bureau of Industry and Security Implements Worldwide Export Controls on Four Quantum and Semiconductor Technologies - Quantum Computing Report",
-                "Samsung to expand Texas chip investment to $133 billion, add three more plants - Reuters",
-                "“THIS IS A BIG DEAL FOR ALBERTA” - Meta Announces $13 Billion AI Data Centre Investment in Alberta - EnergyNow",
-                "Anthropic PBC (ANT) Raises $26 Billion In Post IPO Private Placement - Yahoo Finance"
+                "US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say - Reuters",
+                "Micron deepens US chipmaking push with $25 billion New York investment - Reuters",
+                "Oracle-OpenAI Data Center’s Gas Pipeline Gets US Approval - Bloomberg.com",
+                "Disney wins bankruptcy court approval for Character.AI tech license - Quartz",
+                "Spinnova Postpones Its Planned U.S. Initial Public Offering and Dual Listing on the Nasdaq Capital Market - GlobeNewswire"
               ]
             }
           ]
@@ -1133,14 +1133,14 @@
         {
           "source": "Trading Recommendation Agent",
           "title": "美股开盘信息",
-          "generated_at": "2026-12-17 22:00 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
-          "updated_at": "2026-12-17 22:01 local",
+          "generated_at": "2026-12-18 22:00 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
+          "updated_at": "2026-12-18 22:01 local",
           "highlights": [
-            "宏观事件覆盖层：macro_rates=5；oil_shock=2；rates_hawkish=2；geopolitical_risk=2",
+            "宏观事件覆盖层：macro_rates=6；geopolitical_risk=2；risk_escalation=2；rates_hawkish=1",
             "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
             "避险/波动升温：达到调分门槛；方向证据 2 vs 反向 0；不同标题 2，不同来源 2，一线来源 1；市场代理确认 否",
-            "Treasury yields rise for a second day as stocks recover and oil climbs - CNBC",
-            "U.S. Treasury Yields Rise Following Flurry of Economic Data; Eurozone Yields Mixed - WSJ"
+            "Treasury yields are little changed as 10-year hovers under 5% - CNBC",
+            "Is The Market Warning The Fed Is Over-Hiking? - Real Investment Advice"
           ],
           "tables": [
             {
@@ -1154,38 +1154,24 @@
               "rows": [
                 [
                   "1",
-                  "Micron Technology, Inc.",
-                  "MU",
-                  "909,723,625,371",
-                  "12-17 16:00 EST 后（盘后）"
+                  "Uranium Royalty Corp.",
+                  "UROY",
+                  "906,948,245",
+                  "12-18 16:00 EST 后（盘后）"
                 ],
                 [
                   "2",
-                  "NIKE, Inc.",
-                  "NKE",
-                  "49,891,523,793",
-                  "12-17 16:00 EST 后（盘后）"
+                  "Richtech Robotics Inc.",
+                  "RR",
+                  "129,523,657",
+                  "12-18 16:00 EST 后（盘后）"
                 ],
                 [
                   "3",
-                  "BlackBerry Limited",
-                  "BB",
-                  "6,715,649,025",
-                  "12-17 16:00 EST 后（盘后）"
-                ],
-                [
-                  "4",
-                  "Driven Brands Holdings Inc.",
-                  "DRVN",
-                  "1,742,186,926",
-                  "12-17 16:00 EST 后（盘后）"
-                ],
-                [
-                  "5",
-                  "Vizsla Silver Corp.",
-                  "VZLA",
-                  "1,122,645,380",
-                  "12-17 16:00 EST 后（盘后）"
+                  "Children's Place Inc",
+                  "PLCE",
+                  "6,337,564",
+                  "12-18 16:00 EST 后（盘后）"
                 ]
               ]
             }
@@ -1481,7 +1467,7 @@
   },
   "translation_status": {
     "mode": "local_only",
-    "total": 146,
+    "total": 141,
     "translated": 31,
     "complete": false
   }
