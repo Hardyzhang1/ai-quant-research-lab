@@ -1,38 +1,15 @@
 {
   "ok": true,
-  "published_at": "2026-12-18 22:01 local",
+  "published_at": "2026-12-19 09:21 local",
   "scope": "accordion_report_digest_latest_only",
   "us_upcoming_earnings": {
-    "market_date": "2026-12-18",
-    "checked_at": "2026-12-18T09:01:42.197948-05:00",
-    "calendar_updated_at": "2026-12-18T09:01:08.617689-05:00",
-    "status": "ready",
+    "market_date": "2026-12-21",
+    "checked_at": "2026-12-18T20:21:55.689686-05:00",
+    "calendar_updated_at": null,
+    "status": "unavailable",
     "stale": false,
     "limit": 10,
-    "companies": [
-      {
-        "symbol": "UROY",
-        "name": "Uranium Royalty Corp.",
-        "market_cap_usd": "906948245.3500776",
-        "release_window_start": "2026-12-18T16:00:00-05:00"
-      },
-      {
-        "symbol": "RR",
-        "name": "Richtech Robotics Inc.",
-        "market_cap_usd": "129523656.84296072",
-        "release_window_start": "2026-12-18T16:00:00-05:00"
-      },
-      {
-        "symbol": "PLCE",
-        "name": "Children's Place Inc",
-        "market_cap_usd": "6337564.015474051",
-        "release_window_start": "2026-12-18T16:00:00-05:00"
-      }
-    ],
-    "source_name": "Yahoo Finance",
-    "source_url": "https://finance.yahoo.com/calendar/earnings?day=2026-12-18",
-    "fallback": true,
-    "partial": false
+    "companies": []
   },
   "ashare_maturity_validation": {
     "ok": true,
@@ -1182,17 +1159,17 @@
     {
       "id": "us-post-market",
       "title": "US post market",
-      "updated_at": "2026-12-18 09:34 local",
+      "updated_at": "2026-12-19 09:21 local",
       "summary": "Latest web-formatted report digest. Click to expand; click again to collapse.",
       "reports": [
         {
           "source": "Market News Agent",
           "title": "美股收盘总结",
-          "generated_at": "2026-12-18 09:34 中国标准时间",
-          "updated_at": "2026-12-18 09:34 local",
+          "generated_at": "2026-12-19 09:21 中国标准时间",
+          "updated_at": "2026-12-19 09:21 local",
           "highlights": [
-            "主要驱动 - AI芯片需求与出口政策预期显著改善，带动半导体板块情绪升温。；美国经济数据仍显示劳动力市场韧性，利率路径预期未明显转向宽松。；中东地缘风险推升油价，能源上游受益、成本敏感行业承压。",
-            "下一交易日关注 - 关注美联储官员对强就业数据与AI通胀影响的最新表态。；跟踪油价是否延续地缘溢价，以及能源股开盘后的持续性。；观察半导体股对芯片追踪/出口管制信号的二次反应。"
+            "主要驱动 - 美联储官员继续释放偏鹰信号，利率预期偏紧，压制高估值成长股估值。；美光财报后引发半导体周期见顶担忧，拖累芯片链情绪。；特朗普关于中国芯片出口争议的表态缓和了部分政策不确定性，但细节仍不足。",
+            "下一交易日关注 - 关注美国利率与通胀数据前的风险偏好变化，尤其是对AI/长久期资产的影响。；跟踪芯片政策是否出现正式文件或进一步限制/豁免。；观察半导体板块对美光指引的后续消化，判断是否扩散到其他AI链公司。"
           ],
           "tables": [
             {
@@ -1207,36 +1184,36 @@
                 [
                   "中国",
                   "上证指数",
-                  "3628.17",
-                  "+0.34%",
-                  "盘中"
+                  "3619.74",
+                  "+0.10%",
+                  "最近收盘"
                 ],
                 [
                   "中国",
                   "沪深300",
-                  "4008.37",
-                  "+0.40%",
-                  "盘中"
+                  "3990.7",
+                  "-0.05%",
+                  "最近收盘"
                 ],
                 [
                   "香港",
                   "恒生指数",
-                  "21872.67",
-                  "+0.00%",
-                  "盘中"
+                  "22006.64",
+                  "+0.61%",
+                  "最近收盘"
                 ],
                 [
                   "日本",
                   "日经225",
-                  "60707.65",
-                  "+1.58%",
-                  "盘中"
+                  "60482.35",
+                  "+1.20%",
+                  "最近收盘"
                 ],
                 [
                   "英国",
                   "富时100",
-                  "10596.25",
-                  "+0.95%",
+                  "10684.84",
+                  "+0.84%",
                   "最近收盘"
                 ]
               ]
@@ -1252,20 +1229,20 @@
                 [
                   "标普500",
                   "^GSPC",
-                  "7196.6",
-                  "+3.19%"
+                  "7301.33",
+                  "+1.46%"
                 ],
                 [
                   "纳斯达克",
                   "^IXIC",
-                  "24420.18",
-                  "+4.14%"
+                  "24888.18",
+                  "+1.92%"
                 ],
                 [
                   "道琼斯",
                   "^DJI",
-                  "48973.79",
-                  "+2.21%"
+                  "49574.63",
+                  "+1.23%"
                 ],
                 [
                   "VIX",
@@ -1276,8 +1253,8 @@
                 [
                   "Apple",
                   "AAPL",
-                  "328.73",
-                  "+0.66%"
+                  "337.76",
+                  "+2.75%"
                 ]
               ]
             }
