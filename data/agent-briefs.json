@@ -1,80 +1,15 @@
 {
   "ok": true,
-  "published_at": "2026-12-21 18:20 local",
+  "published_at": "2026-12-21 22:03 local",
   "scope": "accordion_report_digest_latest_only",
   "us_upcoming_earnings": {
     "market_date": "2026-12-21",
-    "checked_at": "2026-12-21T05:20:32.940399-05:00",
-    "calendar_updated_at": "2026-12-21T05:20:30.184403-05:00",
-    "status": "ready",
+    "checked_at": "2026-12-21T09:03:42.570992-05:00",
+    "calendar_updated_at": null,
+    "status": "unavailable",
     "stale": false,
     "limit": 10,
-    "companies": [
-      {
-        "symbol": "DRVN",
-        "name": "Driven Brands Holdings Inc.",
-        "market_cap_usd": "1793330581.0395584",
-        "release_window_start": "2026-12-21T16:00:00-05:00"
-      },
-      {
-        "symbol": "VZLA",
-        "name": "Vizsla Silver Corp.",
-        "market_cap_usd": "1147593030.7565527",
-        "release_window_start": "2026-12-21T16:00:00-05:00"
-      },
-      {
-        "symbol": "GSHD",
-        "name": "Goosehead Insurance, Inc.",
-        "market_cap_usd": "965441803.4881783",
-        "release_window_start": "2026-12-21T16:00:00-05:00"
-      },
-      {
-        "symbol": "SIDU",
-        "name": "Sidus Space, Inc.",
-        "market_cap_usd": "113372365.60267997",
-        "release_window_start": "2026-12-21T16:00:00-05:00"
-      },
-      {
-        "symbol": "RFIL",
-        "name": "RF Industries, Ltd.",
-        "market_cap_usd": "95351818.77619076",
-        "release_window_start": "2026-12-21T16:00:00-05:00"
-      },
-      {
-        "symbol": "ZENA",
-        "name": "ZenaTech, Inc.",
-        "market_cap_usd": "78451571.4924134",
-        "release_window_start": "2026-12-21T16:00:00-05:00"
-      },
-      {
-        "symbol": "DAVA",
-        "name": "Endava plc",
-        "market_cap_usd": "60614689.79333317",
-        "release_window_start": "2026-12-21T16:00:00-05:00"
-      },
-      {
-        "symbol": "AVXL",
-        "name": "Anavex Life Sciences Corp.",
-        "market_cap_usd": "57518393.068876624",
-        "release_window_start": "2026-12-21T16:00:00-05:00"
-      },
-      {
-        "symbol": "BZAI",
-        "name": "Blaize Holdings, Inc.",
-        "market_cap_usd": "35890821.05323893",
-        "release_window_start": "2026-12-21T16:00:00-05:00"
-      },
-      {
-        "symbol": "DGNX",
-        "name": "Diginex Limited",
-        "market_cap_usd": "28636878.841745377",
-        "release_window_start": "2026-12-21T16:00:00-05:00"
-      }
-    ],
-    "source_name": "Yahoo Finance",
-    "source_url": "https://finance.yahoo.com/calendar/earnings?day=2026-12-21",
-    "fallback": true,
-    "partial": false
+    "companies": []
   },
   "ashare_maturity_validation": {
     "ok": true,
@@ -1060,14 +995,14 @@
     {
       "id": "us-pre-market",
       "title": "US pre market",
-      "updated_at": "2026-12-18 22:01 local",
+      "updated_at": "2026-12-21 22:03 local",
       "summary": "Latest web-formatted report digest. Click to expand; click again to collapse.",
       "reports": [
         {
           "source": "Market News Agent",
           "title": "美股盘前重要金融新闻",
-          "generated_at": "2026-12-18 22:01 中国标准时间；覆盖窗口：过去24小时",
-          "updated_at": "2026-12-18 22:01 local",
+          "generated_at": "2026-12-21 22:03 中国标准时间；覆盖窗口：过去24小时",
+          "updated_at": "2026-12-21 22:03 local",
           "highlights": [],
           "tables": [
             {
@@ -1080,47 +1015,23 @@
               ],
               "rows": [
                 [
-                  "美国通胀数据在节日缩短交易周前后成为焦点，影响降息/加息路径预期。",
-                  "新闻未列明具体时点；以官方经济日历为准。",
-                  "Reuters称本周通胀数据是市场关注核心。",
-                  "决定美债收益率、成长股估值与美元方向。",
-                  "high"
+                  "Treasury yields hold steady as holiday-shortened week begins",
+                  "past/upcoming 24h",
+                  "CNBC",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "medium"
                 ],
                 [
-                  "美国10年期国债收益率维持在接近5%下方的高位。",
-                  "新闻发布时间附近。",
-                  "CNBC称10年期收益率徘徊在5%以下且变动不大。",
-                  "直接影响科技股估值、金融股净息差和地产融资成本。",
-                  "high"
-                ],
-                [
-                  "特朗普关于对加拿大汽车、零部件和钢铁加征50%关税的表态继续发酵。",
-                  "官员/政治表态已发生，见新闻发布时间。",
-                  "报道称该关税威胁“高概率”，但仍未定案。",
-                  "会冲击北美制造业、汽车链、钢铁和跨境贸易预期。",
-                  "high"
-                ],
-                [
-                  "红海/霍尔木兹相关袭击推升原油风险溢价，布伦特油价接近90美元。",
-                  "新闻发布时间附近。",
-                  "CNBC称袭击扩散后布伦特油价仍在90美元附近。",
-                  "影响能源股、航空运输成本与通胀预期。",
-                  "high"
-                ],
-                [
-                  "日本央行加息至31年高位，全球主要央行利率分化加深。",
-                  "已发生，见新闻发布时间。",
-                  "CNBC报道核心通胀升至一年高位后，日本升息。",
-                  "可能带动全球收益率与汇率波动，影响套利交易和跨资产定价。",
+                  "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+                  "past/upcoming 24h",
+                  "CNBC",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
                   "medium"
                 ]
               ],
               "row_titles": [
-                "美国通胀数据在节日缩短交易周前后成为焦点，影响降息/加息路径预期。",
-                "美国10年期国债收益率维持在接近5%下方的高位。",
-                "特朗普关于对加拿大汽车、零部件和钢铁加征50%关税的表态继续发酵。",
-                "红海/霍尔木兹相关袭击推升原油风险溢价，布伦特油价接近90美元。",
-                "日本央行加息至31年高位，全球主要央行利率分化加深。"
+                "Treasury yields hold steady as holiday-shortened week begins",
+                "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue"
               ]
             },
             {
@@ -1132,42 +1043,35 @@
               ],
               "rows": [
                 [
-                  "US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling prob...",
-                  "NVDA",
-                  "利空",
-                  "多家主流媒体指向同一条监管链条：芯片追踪与出口管制趋严，可能增加合规成本并拖累对华相关业务预期。 位置：AI芯片设计与供应链核心环节 瓶颈：高端GPU及其跨境流向监管 证据：强；研究优先级：高 反方..."
-                ],
-                [
-                  "Micron deepens US chipmaking push with $25 billion New York investment - Reuters Reuters · 2026-12-...",
-                  "MU, NVDA, MSFT, AAPL",
-                  "分化",
-                  "扩产与需求信号对AI供应链偏利好，但“业绩强、股价跌”说明市场对后续AI资本开支可持续性仍存疑。 位置：AI存储/内存供给端 瓶颈：HBM与先进存储产能 证据：强；研究优先级：高 反方风险：若AI服..."
-                ],
-                [
-                  "Oracle-OpenAI Data Center’s Gas Pipeline Gets US Approval - Bloomberg.com Bloomberg.com · 2026-12-1...",
-                  "ORCL",
-                  "利好",
-                  "关键公用与能源配套审批落地，有助于降低AI数据中心项目的基础设施不确定性。 位置：云基础设施/数据中心配套 瓶颈：电力与燃气接入审批 证据：中；研究优先级：中 反方风险：单一审批不代表整体项目按时推..."
-                ],
-                [
-                  "Disney wins bankruptcy court approval for Character.AI tech license - Quartz Quartz · 2026-12-18T12...",
+                  "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding CNBC...",
                   "-",
-                  "分化",
-                  "法院批准资产交易是明确的法律进展，意味着AI应用层资产估值和控制权将重估，但对公开市场相关标的影响不完全一致。 位置：生成式AI应用层/模型与产品资产 瓶颈：高质量用户数据与模型权利 证据：强；研究..."
+                  "—",
+                  "—"
                 ],
                 [
-                  "Spinnova Postpones Its Planned U.S. Initial Public Offering and Dual Listing on the Nasdaq Capital...",
+                  "Citadel Securities dodged the AI-stock slump. Now a sudden shift in how companies use the service h...",
                   "-",
-                  "利空",
-                  "公司公告与二次报道一致确认“推迟”而非取消，短期内抑制其融资与挂牌预期。 位置：新股发行/上市通道 瓶颈：资本市场定价窗口 证据：强；研究优先级：低 反方风险：推迟可能只是时点调整，后续仍可能重新推..."
+                  "—",
+                  "—"
+                ],
+                [
+                  "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings? Marke...",
+                  "-",
+                  "—",
+                  "—"
+                ],
+                [
+                  "War, upsets and upheaval: Defining geopolitical moments of 2026 CNBC · 2026-12-21T07:22:50+00:00",
+                  "UPS",
+                  "—",
+                  "—"
                 ]
               ],
               "row_titles": [
-                "US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say - Reuters",
-                "Micron deepens US chipmaking push with $25 billion New York investment - Reuters",
-                "Oracle-OpenAI Data Center’s Gas Pipeline Gets US Approval - Bloomberg.com",
-                "Disney wins bankruptcy court approval for Character.AI tech license - Quartz",
-                "Spinnova Postpones Its Planned U.S. Initial Public Offering and Dual Listing on the Nasdaq Capital Market - GlobeNewswire"
+                "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+                "Citadel Securities dodged the AI-stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
+                "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+                "War, upsets and upheaval: Defining geopolitical moments of 2026"
               ]
             }
           ]
@@ -1175,49 +1079,15 @@
         {
           "source": "Trading Recommendation Agent",
           "title": "美股开盘信息",
-          "generated_at": "2026-12-18 22:00 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
-          "updated_at": "2026-12-18 22:01 local",
+          "generated_at": "2026-12-21 22:01 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
+          "updated_at": "2026-12-21 22:03 local",
           "highlights": [
-            "宏观事件覆盖层：macro_rates=6；geopolitical_risk=2；risk_escalation=2；rates_hawkish=1",
+            "宏观事件覆盖层：未识别到明显宏观事件冲击。",
             "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
-            "避险/波动升温：达到调分门槛；方向证据 2 vs 反向 0；不同标题 2，不同来源 2，一线来源 1；市场代理确认 否",
-            "Treasury yields are little changed as 10-year hovers under 5% - CNBC",
-            "Is The Market Warning The Fed Is Over-Hiking? - Real Investment Advice"
+            "今日待发布财报 · 市值前五",
+            "财报日历暂不可用，未列出公司；不影响邮件其余内容。"
           ],
-          "tables": [
-            {
-              "headers": [
-                "序号",
-                "公司",
-                "代码",
-                "市值（美元）",
-                "预计发布时段（美东）"
-              ],
-              "rows": [
-                [
-                  "1",
-                  "Uranium Royalty Corp.",
-                  "UROY",
-                  "906,948,245",
-                  "12-18 16:00 EST 后（盘后）"
-                ],
-                [
-                  "2",
-                  "Richtech Robotics Inc.",
-                  "RR",
-                  "129,523,657",
-                  "12-18 16:00 EST 后（盘后）"
-                ],
-                [
-                  "3",
-                  "Children's Place Inc",
-                  "PLCE",
-                  "6,337,564",
-                  "12-18 16:00 EST 后（盘后）"
-                ]
-              ]
-            }
-          ]
+          "tables": []
         }
       ]
     },
@@ -1494,6 +1364,18 @@
       "zh": "美股盘前重要金融新闻",
       "en": "US pre-market financial news"
     },
+    "past/upcoming 24h": {
+      "zh": "过去 / 未来 24 小时",
+      "en": "past/upcoming 24h"
+    },
+    "May affect index risk appetite, rates, FX or sector valuation.": {
+      "zh": "可能影响指数风险偏好、利率、汇率或行业估值。",
+      "en": "May affect index risk appetite, rates, FX or sector valuation."
+    },
+    "宏观事件覆盖层：未识别到明显宏观事件冲击。": {
+      "zh": "宏观事件覆盖层：未识别到明显宏观事件冲击。",
+      "en": "Macro-event overlay: no clear macro-event shock detected."
+    },
     "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。": {
       "zh": "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
       "en": "Used for small weighting adjustments across energy / defense, high-beta technology, financials, consumer cyclicals and semiconductors. Historical policy score adjustments require headline / source diversity. Does not invoke [redacted-model] and is not a conclusion about news facts."
@@ -1505,8 +1387,8 @@
   },
   "translation_status": {
     "mode": "local_only",
-    "total": 140,
-    "translated": 30,
+    "total": 109,
+    "translated": 33,
     "complete": false
   }
 }
