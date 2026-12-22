@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "published_at": "2026-12-22 09:31:17 Asia/Shanghai",
+  "published_at": "2026-12-22 18:38:25 Asia/Shanghai",
   "as_of": "2026-12-22",
   "scope": "major_global_indices_latest_vs_previous_close",
   "note": "Latest level and change versus previous close. Session timing differs by market.",
@@ -9,56 +9,56 @@
       "region": "China",
       "name": "SSE Composite",
       "symbol": "sh000001",
-      "last": 3620.42,
-      "change_pct": -0.11,
-      "status": "Intraday"
+      "last": 3603.06,
+      "change_pct": -0.58,
+      "status": "Latest close"
     },
     {
       "region": "China",
       "name": "CSI 300",
       "symbol": "sh000300",
-      "last": 3982.96,
-      "change_pct": -0.11,
-      "status": "Intraday"
+      "last": 3956.55,
+      "change_pct": -0.78,
+      "status": "Latest close"
     },
     {
       "region": "Hong Kong",
       "name": "Hang Seng",
       "symbol": "hkHSI",
-      "last": 22214.8,
-      "change_pct": 0.0,
-      "status": "Intraday"
+      "last": 22230.68,
+      "change_pct": 0.07,
+      "status": "Latest close"
     },
     {
       "region": "Japan",
       "name": "Nikkei 225",
       "symbol": ".N225",
-      "last": 61297.28,
-      "change_pct": -0.23,
-      "status": "Intraday"
+      "last": 61013.6,
+      "change_pct": -0.69,
+      "status": "Latest close"
     },
     {
       "region": "United Kingdom",
       "name": "FTSE 100",
       "symbol": ".FTSE",
-      "last": 10753.45,
-      "change_pct": 0.64,
+      "last": 10778.09,
+      "change_pct": 0.23,
       "status": "Latest / overseas"
     },
     {
       "region": "Germany",
       "name": "DAX",
       "symbol": ".GDAXI",
-      "last": 25786.97,
-      "change_pct": 1.26,
+      "last": 25965.56,
+      "change_pct": 0.69,
       "status": "Latest / overseas"
     },
     {
       "region": "France",
       "name": "CAC 40",
       "symbol": ".FCHI",
-      "last": 8221.56,
-      "change_pct": 0.82,
+      "last": 8280.4,
+      "change_pct": 0.72,
       "status": "Latest / overseas"
     },
     {
