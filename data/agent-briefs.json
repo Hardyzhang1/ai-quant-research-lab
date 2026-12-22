@@ -1,10 +1,10 @@
 {
   "ok": true,
-  "published_at": "2026-12-22 18:38 local",
+  "published_at": "2026-12-22 22:01 local",
   "scope": "accordion_report_digest_latest_only",
   "us_upcoming_earnings": {
     "market_date": "2026-12-22",
-    "checked_at": "2026-12-22T05:38:23.953220-05:00",
+    "checked_at": "2026-12-22T09:01:53.156340-05:00",
     "calendar_updated_at": null,
     "status": "unavailable",
     "stale": false,
@@ -980,14 +980,14 @@
     {
       "id": "us-pre-market",
       "title": "US pre market",
-      "updated_at": "2026-12-21 22:03 local",
+      "updated_at": "2026-12-22 22:01 local",
       "summary": "Latest web-formatted report digest. Click to expand; click again to collapse.",
       "reports": [
         {
           "source": "Market News Agent",
           "title": "美股盘前重要金融新闻",
-          "generated_at": "2026-12-21 22:03 中国标准时间；覆盖窗口：过去24小时",
-          "updated_at": "2026-12-21 22:03 local",
+          "generated_at": "2026-12-22 22:01 中国标准时间；覆盖窗口：过去24小时",
+          "updated_at": "2026-12-22 22:01 local",
           "highlights": [],
           "tables": [
             {
@@ -1000,23 +1000,39 @@
               ],
               "rows": [
                 [
-                  "Treasury yields hold steady as holiday-shortened week begins",
-                  "past/upcoming 24h",
-                  "CNBC",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "美国10年期国债收益率维持在5%上方，市场重新定价利率路径",
+                  "新闻未列明具体时点；以开盘前最新美债盘口为准",
+                  "10年期收益率仍在5%上方",
+                  "高收益率通常压制高估值成长股，并影响银行、保险和跨资产风险偏好。",
+                  "high"
+                ],
+                [
+                  "美国关键通胀指标临近，市场聚焦Fed偏好的通胀读数",
+                  "新闻未列明具体时点；以官方经济日历为准",
+                  "报道称Fed最关注的通胀指标将左右紧缩预期",
+                  "若通胀高于预期，利率与美元可能再上行；若低于预期，成长股估值压力缓和。",
+                  "high"
+                ],
+                [
+                  "美国国债收益率在多项经济数据后走高",
+                  "官员/数据已公布，见新闻发布时间",
+                  "WSJ称美债收益率在一轮经济数据后上行",
+                  "强化市场对“更久更高”利率环境的定价。",
                   "medium"
                 ],
                 [
-                  "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-                  "past/upcoming 24h",
-                  "CNBC",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
+                  "市场等待美国通胀数据以确认Fed收紧路径",
+                  "新闻未列明具体时点；以官方经济日历为准",
+                  "Bloomberg报道通胀读数可能巩固紧缩预期",
+                  "直接影响降息押注、期限利差和风险资产估值。",
+                  "high"
                 ]
               ],
               "row_titles": [
-                "Treasury yields hold steady as holiday-shortened week begins",
-                "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue"
+                "美国10年期国债收益率维持在5%上方，市场重新定价利率路径",
+                "美国关键通胀指标临近，市场聚焦Fed偏好的通胀读数",
+                "美国国债收益率在多项经济数据后走高",
+                "市场等待美国通胀数据以确认Fed收紧路径"
               ]
             },
             {
@@ -1028,35 +1044,42 @@
               ],
               "rows": [
                 [
-                  "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding CNBC...",
-                  "-",
-                  "—",
-                  "—"
+                  "House unanimously passes export control legislation after Nvidia hearings, bill heads to Trump's de...",
+                  "NVDA, AMD, AVGO, AAPL, MSFT, GOOGL, META",
+                  "利空",
+                  "多家主流媒体一致报道法案已获众议院通过且进入总统签署流程，属于可直接影响AI芯片与算力链估值的政策事件。 位置：AI加速器、先进制程与算力基础设施上游 瓶颈：高端AI芯片及其对华/对受限地区出货资格..."
                 ],
                 [
-                  "Citadel Securities dodged the AI-stock slump. Now a sudden shift in how companies use the service h...",
-                  "-",
-                  "—",
-                  "—"
+                  "China summons chipmakers over threat from new US export controls, FT reports - Reuters Reuters · 20...",
+                  "NVDA, AMD, AVGO, ASML, TSM",
+                  "利空",
+                  "报道显示中国官方与行业层面对新管制作出快速回应，意味着政策摩擦可能进一步升级并放大供应链不确定性。 位置：全球半导体设备、设计与代工跨境链条 瓶颈：对华销售通道与跨境许可/关税预期 证据：中；研究优..."
                 ],
                 [
-                  "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings? Marke...",
-                  "-",
-                  "—",
-                  "—"
+                  "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents CNBC · 2026-12-22T00:32...",
+                  "AMZN",
+                  "利好",
+                  "CNBC称该合作结束了此前对外部代理的禁令，若执行顺利有望改善Amazon在AI购物入口上的开放度与生态吸引力。 位置：AI导购、零售电商交易入口 瓶颈：购物代理流量与用户交易转化 证据：中；研究优..."
                 ],
                 [
-                  "War, upsets and upheaval: Defining geopolitical moments of 2026 CNBC · 2026-12-21T07:22:50+00:00",
-                  "UPS",
-                  "—",
-                  "—"
+                  "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project - Reuters Reuters · 20...",
+                  "AMZN",
+                  "分化",
+                  "协议强化AI数据中心供电叙事，对Amazon生态与X-energy相关核能主题偏利好，但也增加项目审批与资本开支不确定性。 位置：数据中心电力与核能新建项目 瓶颈：长期稳定电源、核电许可与工程能力..."
+                ],
+                [
+                  "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks...",
+                  "MSFT",
+                  "利好",
+                  "该表述直接强化AI时代安全预算刚性，利于微软安全、云防护与企业软件叙事，但更多是管理层观点而非财务指引。 位置：云计算与企业安全软件平台 瓶颈：AI防御、身份与终端安全能力 证据：中；研究优先级：中..."
                 ]
               ],
               "row_titles": [
-                "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-                "Citadel Securities dodged the AI-stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
-                "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-                "War, upsets and upheaval: Defining geopolitical moments of 2026"
+                "House unanimously passes export control legislation after Nvidia hearings, bill heads to Trump's desk - Yahoo Finance",
+                "China summons chipmakers over threat from new US export controls, FT reports - Reuters",
+                "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+                "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project - Reuters",
+                "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks"
               ]
             }
           ]
@@ -1064,13 +1087,14 @@
         {
           "source": "Trading Recommendation Agent",
           "title": "美股开盘信息",
-          "generated_at": "2026-12-21 22:01 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
-          "updated_at": "2026-12-21 22:03 local",
+          "generated_at": "2026-12-22 22:00 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
+          "updated_at": "2026-12-22 22:01 local",
           "highlights": [
-            "宏观事件覆盖层：未识别到明显宏观事件冲击。",
+            "宏观事件覆盖层：macro_rates=9；rates_hawkish=2；semis_event=1",
             "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
-            "今日待发布财报 · 市值前五",
-            "财报日历暂不可用，未列出公司；不影响邮件其余内容。"
+            "10-year yield remains above 5% as investors look ahead to a key inflation gauge - CNBC",
+            "A Damning New Inflation Report Spells Disaster for President Donald Trump's Economy and Wall Street's AI-Fueled Stock Market - Yahoo Finance",
+            "U.S. Stock Futures Climb on Tech Boost; PCE Inflation Data Awaited - Barchart.com"
           ],
           "tables": []
         }
@@ -1353,9 +1377,9 @@
       "zh": "美股盘前重要金融新闻",
       "en": "US pre-market financial news"
     },
-    "宏观事件覆盖层：未识别到明显宏观事件冲击。": {
-      "zh": "宏观事件覆盖层：未识别到明显宏观事件冲击。",
-      "en": "Macro-event overlay: no clear macro-event shock detected."
+    "利好": {
+      "zh": "利好",
+      "en": "Positive"
     },
     "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。": {
       "zh": "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
@@ -1368,7 +1392,7 @@
   },
   "translation_status": {
     "mode": "local_only",
-    "total": 84,
+    "total": 110,
     "translated": 32,
     "complete": false
   }
