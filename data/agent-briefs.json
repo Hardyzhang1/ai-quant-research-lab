@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "published_at": "2026-12-23 09:33 local",
+  "published_at": "2026-12-23 18:24 local",
   "scope": "accordion_report_digest_latest_only",
   "us_upcoming_earnings": {
     "market_date": "2026-12-23",
-    "checked_at": "2026-12-22T20:33:15.855823-05:00",
-    "calendar_updated_at": "2026-12-22T20:15:06.305426-05:00",
+    "checked_at": "2026-12-23T05:24:23.641982-05:00",
+    "calendar_updated_at": "2026-12-23T05:24:21.952083-05:00",
     "status": "ready",
     "stale": false,
     "limit": 10,
@@ -33,6 +33,12 @@
         "name": "Bridgeline Digital, Inc.",
         "market_cap_usd": "6924893.563287377",
         "release_window_start": "2026-12-23T16:00:00-05:00"
+      },
+      {
+        "symbol": "DRCT",
+        "name": "Direct Digital Holdings, Inc.",
+        "market_cap_usd": "33617.06096026674",
+        "release_window_start": "2026-12-23T16:00:00-05:00"
       }
     ],
     "source_name": "Yahoo Finance",
@@ -44,31 +50,31 @@
     "ok": true,
     "market": "A-share technical validation",
     "title": "Maturity validation digest",
-    "updated_at": "2026-12-22 close",
-    "as_of": "2026-12-22",
-    "matured_count": 28,
-    "win_count": 17,
-    "win_rate": "60.71%",
-    "average_return": "8.68%",
-    "median_return": "2.12%",
-    "tracking_count": 0,
-    "unpriced_matured_count": 0,
+    "updated_at": "2026-12-23 close",
+    "as_of": "2026-12-23",
+    "matured_count": 50,
+    "win_count": 27,
+    "win_rate": "54.00%",
+    "average_return": "6.26%",
+    "median_return": "0.95%",
+    "tracking_count": 10,
+    "unpriced_matured_count": 1,
     "stats": [
       {
         "label": "Win rate",
-        "value": "60.71%"
+        "value": "54.00%"
       },
       {
         "label": "Average return",
-        "value": "8.68%"
+        "value": "6.26%"
       },
       {
         "label": "Median return",
-        "value": "2.12%"
+        "value": "0.95%"
       },
       {
         "label": "Still tracking",
-        "value": "0"
+        "value": "10"
       }
     ],
     "rows": [
@@ -350,6 +356,226 @@
         "holding_period": "10 trading days",
         "final_return": "+78.75%",
         "return_value": 0.7874851485148516,
+        "result": "Win"
+      },
+      {
+        "signal_date": "2026-11-05",
+        "stock": "300394.XSHE",
+        "entry": "2026-11-06 @ 116.280",
+        "exit": "2026-11-20 @ 102.180",
+        "holding_period": "10 trading days",
+        "final_return": "-12.28%",
+        "return_value": -0.1227590299277605,
+        "result": "Loss"
+      },
+      {
+        "signal_date": "2026-11-06",
+        "stock": "603083.XSHG",
+        "entry": "2026-11-09 @ 103.370",
+        "exit": "2026-11-23 @ 100.000",
+        "holding_period": "10 trading days",
+        "final_return": "-3.41%",
+        "return_value": -0.03410133501015772,
+        "result": "Loss"
+      },
+      {
+        "signal_date": "2026-11-09",
+        "stock": "002384.XSHE",
+        "entry": "2026-11-10 @ 86.000",
+        "exit": "2026-11-24 @ 72.700",
+        "holding_period": "10 trading days",
+        "final_return": "-15.62%",
+        "return_value": -0.15615116279069768,
+        "result": "Loss"
+      },
+      {
+        "signal_date": "2026-11-10",
+        "stock": "688613.XSHG",
+        "entry": "2026-11-11 @ 7.940",
+        "exit": "2026-11-25 @ 5.730",
+        "holding_period": "10 trading days",
+        "final_return": "-27.98%",
+        "return_value": -0.27983753148614604,
+        "result": "Loss"
+      },
+      {
+        "signal_date": "2026-11-11",
+        "stock": "603578.XSHG",
+        "entry": "2026-11-12 @ 9.580",
+        "exit": "2026-11-26 @ 7.630",
+        "holding_period": "10 trading days",
+        "final_return": "-20.50%",
+        "return_value": -0.20504906054279753,
+        "result": "Loss"
+      },
+      {
+        "signal_date": "2026-11-13",
+        "stock": "300394.XSHE",
+        "entry": "2026-11-16 @ 122.000",
+        "exit": "2026-11-30 @ 163.270",
+        "holding_period": "10 trading days",
+        "final_return": "+33.68%",
+        "return_value": 0.3367786885245903,
+        "result": "Win"
+      },
+      {
+        "signal_date": "2026-11-16",
+        "stock": "300476.XSHE",
+        "entry": "2026-11-17 @ 107.140",
+        "exit": "2026-12-01 @ 137.800",
+        "holding_period": "10 trading days",
+        "final_return": "+28.47%",
+        "return_value": 0.2846676311368304,
+        "result": "Win"
+      },
+      {
+        "signal_date": "2026-11-17",
+        "stock": "300857.XSHE",
+        "entry": "2026-11-18 @ 121.000",
+        "exit": "2026-12-02 @ 149.860",
+        "holding_period": "10 trading days",
+        "final_return": "+23.70%",
+        "return_value": 0.2370123966942151,
+        "result": "Win"
+      },
+      {
+        "signal_date": "2026-11-18",
+        "stock": "300308.XSHE",
+        "entry": "2026-11-19 @ 384.000",
+        "exit": "2026-12-03 @ 484.130",
+        "holding_period": "10 trading days",
+        "final_return": "+25.93%",
+        "return_value": 0.2592552083333333,
+        "result": "Win"
+      },
+      {
+        "signal_date": "2026-11-19",
+        "stock": "002384.XSHE",
+        "entry": "2026-11-20 @ 69.500",
+        "exit": "2026-12-04 @ 80.580",
+        "holding_period": "10 trading days",
+        "final_return": "+15.79%",
+        "return_value": 0.1579244604316546,
+        "result": "Win"
+      },
+      {
+        "signal_date": "2026-11-20",
+        "stock": "300394.XSHE",
+        "entry": "2026-11-23 @ 99.900",
+        "exit": "2026-12-07 @ 132.060",
+        "holding_period": "10 trading days",
+        "final_return": "+32.04%",
+        "return_value": 0.3204219219219218,
+        "result": "Win"
+      },
+      {
+        "signal_date": "2026-11-23",
+        "stock": "300911.XSHE",
+        "entry": "2026-11-24 @ 18.850",
+        "exit": "2026-12-08 @ 18.690",
+        "holding_period": "10 trading days",
+        "final_return": "-1.00%",
+        "return_value": -0.009988063660477496,
+        "result": "Loss"
+      },
+      {
+        "signal_date": "2026-11-24",
+        "stock": "600183.XSHG",
+        "entry": "2026-11-25 @ 59.010",
+        "exit": "2026-12-09 @ 64.680",
+        "holding_period": "10 trading days",
+        "final_return": "+9.46%",
+        "return_value": 0.09458540925266928,
+        "result": "Win"
+      },
+      {
+        "signal_date": "2026-11-25",
+        "stock": "600183.XSHG",
+        "entry": "2026-11-26 @ 59.500",
+        "exit": "2026-12-10 @ 65.450",
+        "holding_period": "10 trading days",
+        "final_return": "+9.85%",
+        "return_value": 0.09850000000000009,
+        "result": "Win"
+      },
+      {
+        "signal_date": "2026-11-26",
+        "stock": "000892.XSHE",
+        "entry": "2026-11-27 @ 2.740",
+        "exit": "2026-12-11 @ 2.640",
+        "holding_period": "10 trading days",
+        "final_return": "-3.80%",
+        "return_value": -0.03799635036496357,
+        "result": "Loss"
+      },
+      {
+        "signal_date": "2026-11-27",
+        "stock": "000892.XSHE",
+        "entry": "2026-11-30 @ 2.880",
+        "exit": "2026-12-14 @ 2.660",
+        "holding_period": "10 trading days",
+        "final_return": "-7.79%",
+        "return_value": -0.07788888888888884,
+        "result": "Loss"
+      },
+      {
+        "signal_date": "2026-11-30",
+        "stock": "603976.XSHG",
+        "entry": "2026-12-01 @ 20.500",
+        "exit": "2026-12-15 @ 19.730",
+        "holding_period": "10 trading days",
+        "final_return": "-3.91%",
+        "return_value": -0.03906097560975613,
+        "result": "Loss"
+      },
+      {
+        "signal_date": "2026-12-01",
+        "stock": "603976.XSHG",
+        "entry": "2026-12-02 @ 19.840",
+        "exit": "2026-12-16 @ 19.350",
+        "holding_period": "10 trading days",
+        "final_return": "-2.62%",
+        "return_value": -0.026197580645161256,
+        "result": "Loss"
+      },
+      {
+        "signal_date": "2026-12-02",
+        "stock": "300469.XSHE",
+        "entry": "2026-12-03 @ 30.560",
+        "exit": "2026-12-17 @ 26.620",
+        "holding_period": "10 trading days",
+        "final_return": "-13.04%",
+        "return_value": -0.13042670157068054,
+        "result": "Loss"
+      },
+      {
+        "signal_date": "2026-12-03",
+        "stock": "002696.XSHE",
+        "entry": "2026-12-04 @ 6.900",
+        "exit": "2026-12-18 @ 7.270",
+        "holding_period": "10 trading days",
+        "final_return": "+5.21%",
+        "return_value": 0.05212318840579694,
+        "result": "Win"
+      },
+      {
+        "signal_date": "2026-12-04",
+        "stock": "300469.XSHE",
+        "entry": "2026-12-07 @ 27.930",
+        "exit": "2026-12-21 @ 26.980",
+        "holding_period": "10 trading days",
+        "final_return": "-3.55%",
+        "return_value": -0.0355136054421768,
+        "result": "Loss"
+      },
+      {
+        "signal_date": "2026-12-07",
+        "stock": "300413.XSHE",
+        "entry": "2026-12-08 @ 23.860",
+        "exit": "2026-12-22 @ 24.180",
+        "holding_period": "10 trading days",
+        "final_return": "+1.19%",
+        "return_value": 0.011911567476948827,
         "result": "Win"
       }
     ],
@@ -362,31 +588,31 @@
     "ok": true,
     "market": "A-share technical validation",
     "title": "Maturity validation digest",
-    "updated_at": "2026-12-22 close",
-    "as_of": "2026-12-22",
-    "matured_count": 28,
-    "win_count": 17,
-    "win_rate": "60.71%",
-    "average_return": "8.68%",
-    "median_return": "2.12%",
-    "tracking_count": 0,
-    "unpriced_matured_count": 0,
+    "updated_at": "2026-12-23 close",
+    "as_of": "2026-12-23",
+    "matured_count": 50,
+    "win_count": 27,
+    "win_rate": "54.00%",
+    "average_return": "6.26%",
+    "median_return": "0.95%",
+    "tracking_count": 10,
+    "unpriced_matured_count": 1,
     "stats": [
       {
         "label": "Win rate",
-        "value": "60.71%"
+        "value": "54.00%"
       },
       {
         "label": "Average return",
-        "value": "8.68%"
+        "value": "6.26%"
       },
       {
         "label": "Median return",
-        "value": "2.12%"
+        "value": "0.95%"
       },
       {
         "label": "Still tracking",
-        "value": "0"
+        "value": "10"
       }
     ],
     "rows": [
@@ -668,6 +894,226 @@
         "holding_period": "10 trading days",
         "final_return": "+78.75%",
         "return_value": 0.7874851485148516,
+        "result": "Win"
+      },
+      {
+        "signal_date": "2026-11-05",
+        "stock": "300394.XSHE",
+        "entry": "2026-11-06 @ 116.280",
+        "exit": "2026-11-20 @ 102.180",
+        "holding_period": "10 trading days",
+        "final_return": "-12.28%",
+        "return_value": -0.1227590299277605,
+        "result": "Loss"
+      },
+      {
+        "signal_date": "2026-11-06",
+        "stock": "603083.XSHG",
+        "entry": "2026-11-09 @ 103.370",
+        "exit": "2026-11-23 @ 100.000",
+        "holding_period": "10 trading days",
+        "final_return": "-3.41%",
+        "return_value": -0.03410133501015772,
+        "result": "Loss"
+      },
+      {
+        "signal_date": "2026-11-09",
+        "stock": "002384.XSHE",
+        "entry": "2026-11-10 @ 86.000",
+        "exit": "2026-11-24 @ 72.700",
+        "holding_period": "10 trading days",
+        "final_return": "-15.62%",
+        "return_value": -0.15615116279069768,
+        "result": "Loss"
+      },
+      {
+        "signal_date": "2026-11-10",
+        "stock": "688613.XSHG",
+        "entry": "2026-11-11 @ 7.940",
+        "exit": "2026-11-25 @ 5.730",
+        "holding_period": "10 trading days",
+        "final_return": "-27.98%",
+        "return_value": -0.27983753148614604,
+        "result": "Loss"
+      },
+      {
+        "signal_date": "2026-11-11",
+        "stock": "603578.XSHG",
+        "entry": "2026-11-12 @ 9.580",
+        "exit": "2026-11-26 @ 7.630",
+        "holding_period": "10 trading days",
+        "final_return": "-20.50%",
+        "return_value": -0.20504906054279753,
+        "result": "Loss"
+      },
+      {
+        "signal_date": "2026-11-13",
+        "stock": "300394.XSHE",
+        "entry": "2026-11-16 @ 122.000",
+        "exit": "2026-11-30 @ 163.270",
+        "holding_period": "10 trading days",
+        "final_return": "+33.68%",
+        "return_value": 0.3367786885245903,
+        "result": "Win"
+      },
+      {
+        "signal_date": "2026-11-16",
+        "stock": "300476.XSHE",
+        "entry": "2026-11-17 @ 107.140",
+        "exit": "2026-12-01 @ 137.800",
+        "holding_period": "10 trading days",
+        "final_return": "+28.47%",
+        "return_value": 0.2846676311368304,
+        "result": "Win"
+      },
+      {
+        "signal_date": "2026-11-17",
+        "stock": "300857.XSHE",
+        "entry": "2026-11-18 @ 121.000",
+        "exit": "2026-12-02 @ 149.860",
+        "holding_period": "10 trading days",
+        "final_return": "+23.70%",
+        "return_value": 0.2370123966942151,
+        "result": "Win"
+      },
+      {
+        "signal_date": "2026-11-18",
+        "stock": "300308.XSHE",
+        "entry": "2026-11-19 @ 384.000",
+        "exit": "2026-12-03 @ 484.130",
+        "holding_period": "10 trading days",
+        "final_return": "+25.93%",
+        "return_value": 0.2592552083333333,
+        "result": "Win"
+      },
+      {
+        "signal_date": "2026-11-19",
+        "stock": "002384.XSHE",
+        "entry": "2026-11-20 @ 69.500",
+        "exit": "2026-12-04 @ 80.580",
+        "holding_period": "10 trading days",
+        "final_return": "+15.79%",
+        "return_value": 0.1579244604316546,
+        "result": "Win"
+      },
+      {
+        "signal_date": "2026-11-20",
+        "stock": "300394.XSHE",
+        "entry": "2026-11-23 @ 99.900",
+        "exit": "2026-12-07 @ 132.060",
+        "holding_period": "10 trading days",
+        "final_return": "+32.04%",
+        "return_value": 0.3204219219219218,
+        "result": "Win"
+      },
+      {
+        "signal_date": "2026-11-23",
+        "stock": "300911.XSHE",
+        "entry": "2026-11-24 @ 18.850",
+        "exit": "2026-12-08 @ 18.690",
+        "holding_period": "10 trading days",
+        "final_return": "-1.00%",
+        "return_value": -0.009988063660477496,
+        "result": "Loss"
+      },
+      {
+        "signal_date": "2026-11-24",
+        "stock": "600183.XSHG",
+        "entry": "2026-11-25 @ 59.010",
+        "exit": "2026-12-09 @ 64.680",
+        "holding_period": "10 trading days",
+        "final_return": "+9.46%",
+        "return_value": 0.09458540925266928,
+        "result": "Win"
+      },
+      {
+        "signal_date": "2026-11-25",
+        "stock": "600183.XSHG",
+        "entry": "2026-11-26 @ 59.500",
+        "exit": "2026-12-10 @ 65.450",
+        "holding_period": "10 trading days",
+        "final_return": "+9.85%",
+        "return_value": 0.09850000000000009,
+        "result": "Win"
+      },
+      {
+        "signal_date": "2026-11-26",
+        "stock": "000892.XSHE",
+        "entry": "2026-11-27 @ 2.740",
+        "exit": "2026-12-11 @ 2.640",
+        "holding_period": "10 trading days",
+        "final_return": "-3.80%",
+        "return_value": -0.03799635036496357,
+        "result": "Loss"
+      },
+      {
+        "signal_date": "2026-11-27",
+        "stock": "000892.XSHE",
+        "entry": "2026-11-30 @ 2.880",
+        "exit": "2026-12-14 @ 2.660",
+        "holding_period": "10 trading days",
+        "final_return": "-7.79%",
+        "return_value": -0.07788888888888884,
+        "result": "Loss"
+      },
+      {
+        "signal_date": "2026-11-30",
+        "stock": "603976.XSHG",
+        "entry": "2026-12-01 @ 20.500",
+        "exit": "2026-12-15 @ 19.730",
+        "holding_period": "10 trading days",
+        "final_return": "-3.91%",
+        "return_value": -0.03906097560975613,
+        "result": "Loss"
+      },
+      {
+        "signal_date": "2026-12-01",
+        "stock": "603976.XSHG",
+        "entry": "2026-12-02 @ 19.840",
+        "exit": "2026-12-16 @ 19.350",
+        "holding_period": "10 trading days",
+        "final_return": "-2.62%",
+        "return_value": -0.026197580645161256,
+        "result": "Loss"
+      },
+      {
+        "signal_date": "2026-12-02",
+        "stock": "300469.XSHE",
+        "entry": "2026-12-03 @ 30.560",
+        "exit": "2026-12-17 @ 26.620",
+        "holding_period": "10 trading days",
+        "final_return": "-13.04%",
+        "return_value": -0.13042670157068054,
+        "result": "Loss"
+      },
+      {
+        "signal_date": "2026-12-03",
+        "stock": "002696.XSHE",
+        "entry": "2026-12-04 @ 6.900",
+        "exit": "2026-12-18 @ 7.270",
+        "holding_period": "10 trading days",
+        "final_return": "+5.21%",
+        "return_value": 0.05212318840579694,
+        "result": "Win"
+      },
+      {
+        "signal_date": "2026-12-04",
+        "stock": "300469.XSHE",
+        "entry": "2026-12-07 @ 27.930",
+        "exit": "2026-12-21 @ 26.980",
+        "holding_period": "10 trading days",
+        "final_return": "-3.55%",
+        "return_value": -0.0355136054421768,
+        "result": "Loss"
+      },
+      {
+        "signal_date": "2026-12-07",
+        "stock": "300413.XSHE",
+        "entry": "2026-12-08 @ 23.860",
+        "exit": "2026-12-22 @ 24.180",
+        "holding_period": "10 trading days",
+        "final_return": "+1.19%",
+        "return_value": 0.011911567476948827,
         "result": "Win"
       }
     ],
@@ -815,17 +1261,17 @@
     {
       "id": "a-share-post-market",
       "title": "A share post market",
-      "updated_at": "2026-12-22 18:34 local",
+      "updated_at": "2026-12-23 18:20 local",
       "summary": "Latest web-formatted report digest. Click to expand; click again to collapse.",
       "reports": [
         {
           "source": "Market News Agent",
           "title": "A股收盘总结",
-          "generated_at": "2026-12-22 18:34 中国标准时间",
-          "updated_at": "2026-12-22 18:34 local",
+          "generated_at": "2026-12-23 18:20 中国标准时间",
+          "updated_at": "2026-12-23 18:20 local",
           "highlights": [
-            "主要驱动 - 自动分析暂不可用，暂不推断市场驱动。",
-            "下一交易日关注 - 自动分析暂不可用；请关注宏观数据、政策消息及公司重要公告。"
+            "主要驱动 - 央行逆回购与总量宽松预期继续支撑流动性环境；美国芯片出口管制升级成为半导体与AI链最大外部冲击；稀土、镓等战略资源管制预期升温，资源属性受关注",
+            "下一交易日关注 - 继续跟踪美方芯片管制法案的最终签署、豁免与中方反制；关注央行后续公开市场操作及是否出现降准降息信号；观察稀土、镓相关政策是否从表态走向更明确执行"
           ],
           "tables": [
             {
@@ -840,36 +1286,36 @@
                 [
                   "中国",
                   "上证指数",
-                  "3603.06",
-                  "-0.58%",
+                  "3578.63",
+                  "-0.68%",
                   "最近收盘"
                 ],
                 [
                   "中国",
                   "沪深300",
-                  "3956.55",
-                  "-0.78%",
+                  "3929.45",
+                  "-0.68%",
                   "最近收盘"
                 ],
                 [
                   "香港",
                   "恒生指数",
-                  "22230.68",
-                  "+0.07%",
+                  "22593.49",
+                  "+1.63%",
                   "最近收盘"
                 ],
                 [
                   "日本",
                   "日经225",
-                  "61013.6",
-                  "-0.69%",
+                  "60196.63",
+                  "-1.34%",
                   "最近收盘"
                 ],
                 [
                   "英国",
                   "富时100",
-                  "10779.09",
-                  "+0.24%",
+                  "10870.3",
+                  "+0.63%",
                   "盘中"
                 ]
               ]
@@ -885,32 +1331,32 @@
                 [
                   "上证指数",
                   "000001.SS",
-                  "3603.06",
-                  "-0.58%"
+                  "3578.63",
+                  "-0.68%"
                 ],
                 [
                   "沪深300",
                   "000300.SS",
-                  "3956.55",
-                  "-0.78%"
+                  "3929.45",
+                  "-0.68%"
                 ],
                 [
                   "深证成指",
                   "399001.SZ",
-                  "10621.37",
-                  "-1.95%"
+                  "10437.29",
+                  "-1.73%"
                 ],
                 [
                   "创业板指",
                   "399006.SZ",
-                  "2284.84",
-                  "-3.40%"
+                  "2227.33",
+                  "-2.52%"
                 ],
                 [
                   "贵州茅台",
                   "600519.SS",
-                  "1530.0",
-                  "+1.94%"
+                  "1535.84",
+                  "+0.38%"
                 ]
               ]
             }
@@ -918,9 +1364,9 @@
         },
         {
           "source": "Trading Recommendation Agent",
-          "title": "2026-12-22 已确认 1,041 只股票有当日有效收盘行情（市场更新池 4,000 只，发信门槛 1,000 只）。",
-          "generated_at": "2026-12-22 18:34 CST；交易日：2026-12-22；数据日期：2026-12-22。",
-          "updated_at": "2026-12-22 18:34 local",
+          "title": "2026-12-23 已确认 1,047 只股票有当日有效收盘行情（市场更新池 4,000 只，发信门槛 1,000 只）。",
+          "generated_at": "2026-12-23 18:20 CST；交易日：2026-12-23；数据日期：2026-12-23。",
+          "updated_at": "2026-12-23 18:20 local",
           "highlights": [],
           "tables": [
             {
@@ -935,36 +1381,36 @@
                 [
                   "中国",
                   "上证指数",
-                  "3603.06",
-                  "-0.58%",
+                  "3578.63",
+                  "-0.68%",
                   "最近收盘"
                 ],
                 [
                   "中国",
                   "沪深300",
-                  "3956.55",
-                  "-0.78%",
+                  "3929.45",
+                  "-0.68%",
                   "最近收盘"
                 ],
                 [
                   "香港",
                   "恒生指数",
-                  "22230.68",
-                  "+0.07%",
+                  "22593.49",
+                  "+1.63%",
                   "最近收盘"
                 ],
                 [
                   "日本",
                   "日经225",
-                  "61013.6",
-                  "-0.69%",
+                  "60196.63",
+                  "-1.34%",
                   "最近收盘"
                 ],
                 [
                   "英国",
                   "富时100",
-                  "10779.09",
-                  "+0.24%",
+                  "10870.3",
+                  "+0.63%",
                   "盘中"
                 ]
               ]
@@ -980,32 +1426,32 @@
                 [
                   "上证指数",
                   "000001.SS",
-                  "3603.06",
-                  "-0.58%"
+                  "3578.63",
+                  "-0.68%"
                 ],
                 [
                   "沪深300",
                   "000300.SS",
-                  "3956.55",
-                  "-0.78%"
+                  "3929.45",
+                  "-0.68%"
                 ],
                 [
                   "深证成指",
                   "399001.SZ",
-                  "10621.37",
-                  "-1.95%"
+                  "10437.29",
+                  "-1.73%"
                 ],
                 [
                   "创业板指",
                   "399006.SZ",
-                  "2284.84",
-                  "-3.40%"
+                  "2227.33",
+                  "-2.52%"
                 ],
                 [
                   "贵州茅台",
                   "600519.SS",
-                  "1530.0",
-                  "+1.94%"
+                  "1535.84",
+                  "+0.38%"
                 ]
               ]
             }
