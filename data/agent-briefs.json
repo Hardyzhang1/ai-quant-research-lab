@@ -1,50 +1,15 @@
 {
   "ok": true,
-  "published_at": "2026-12-23 18:24 local",
+  "published_at": "2026-12-23 22:03 local",
   "scope": "accordion_report_digest_latest_only",
   "us_upcoming_earnings": {
     "market_date": "2026-12-23",
-    "checked_at": "2026-12-23T05:24:23.641982-05:00",
-    "calendar_updated_at": "2026-12-23T05:24:21.952083-05:00",
-    "status": "ready",
+    "checked_at": "2026-12-23T09:03:15.351839-05:00",
+    "calendar_updated_at": null,
+    "status": "unavailable",
     "stale": false,
     "limit": 10,
-    "companies": [
-      {
-        "symbol": "LMNR",
-        "name": "Limoneira Company",
-        "market_cap_usd": "168627668.55840588",
-        "release_window_start": "2026-12-23T16:00:00-05:00"
-      },
-      {
-        "symbol": "JOB",
-        "name": "GEE Group Inc.",
-        "market_cap_usd": "26112598.699123383",
-        "release_window_start": "2026-12-23T16:00:00-05:00"
-      },
-      {
-        "symbol": "CNTY",
-        "name": "Century Casinos, Inc.",
-        "market_cap_usd": "11820644.507144809",
-        "release_window_start": "2026-12-23T16:00:00-05:00"
-      },
-      {
-        "symbol": "BLIN",
-        "name": "Bridgeline Digital, Inc.",
-        "market_cap_usd": "6924893.563287377",
-        "release_window_start": "2026-12-23T16:00:00-05:00"
-      },
-      {
-        "symbol": "DRCT",
-        "name": "Direct Digital Holdings, Inc.",
-        "market_cap_usd": "33617.06096026674",
-        "release_window_start": "2026-12-23T16:00:00-05:00"
-      }
-    ],
-    "source_name": "Yahoo Finance",
-    "source_url": "https://finance.yahoo.com/calendar/earnings?day=2026-12-23",
-    "fallback": true,
-    "partial": false
+    "companies": []
   },
   "ashare_maturity_validation": {
     "ok": true,
@@ -1462,14 +1427,14 @@
     {
       "id": "us-pre-market",
       "title": "US pre market",
-      "updated_at": "2026-12-22 22:01 local",
+      "updated_at": "2026-12-23 22:02 local",
       "summary": "Latest web-formatted report digest. Click to expand; click again to collapse.",
       "reports": [
         {
           "source": "Market News Agent",
           "title": "美股盘前重要金融新闻",
-          "generated_at": "2026-12-22 22:01 中国标准时间；覆盖窗口：过去24小时",
-          "updated_at": "2026-12-22 22:01 local",
+          "generated_at": "2026-12-23 22:02 中国标准时间；覆盖窗口：过去24小时",
+          "updated_at": "2026-12-23 22:02 local",
           "highlights": [],
           "tables": [
             {
@@ -1482,39 +1447,47 @@
               ],
               "rows": [
                 [
-                  "美国10年期国债收益率维持在5%上方，市场重新定价利率路径",
-                  "新闻未列明具体时点；以开盘前最新美债盘口为准",
-                  "10年期收益率仍在5%上方",
-                  "高收益率通常压制高估值成长股，并影响银行、保险和跨资产风险偏好。",
-                  "high"
-                ],
-                [
-                  "美国关键通胀指标临近，市场聚焦Fed偏好的通胀读数",
-                  "新闻未列明具体时点；以官方经济日历为准",
-                  "报道称Fed最关注的通胀指标将左右紧缩预期",
-                  "若通胀高于预期，利率与美元可能再上行；若低于预期，成长股估值压力缓和。",
-                  "high"
-                ],
-                [
-                  "美国国债收益率在多项经济数据后走高",
-                  "官员/数据已公布，见新闻发布时间",
-                  "WSJ称美债收益率在一轮经济数据后上行",
-                  "强化市场对“更久更高”利率环境的定价。",
+                  "10-year Treasury yield rises above 5.02% as inflation remains elevated",
+                  "past/upcoming 24h",
+                  "CNBC",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
                   "medium"
                 ],
                 [
-                  "市场等待美国通胀数据以确认Fed收紧路径",
-                  "新闻未列明具体时点；以官方经济日历为准",
-                  "Bloomberg报道通胀读数可能巩固紧缩预期",
-                  "直接影响降息押注、期限利差和风险资产估值。",
-                  "high"
+                  "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+                  "past/upcoming 24h",
+                  "CNBC",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "medium"
+                ],
+                [
+                  "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+                  "past/upcoming 24h",
+                  "MarketWatch",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "medium"
+                ],
+                [
+                  "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+                  "past/upcoming 24h",
+                  "CNBC",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "medium"
+                ],
+                [
+                  "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+                  "past/upcoming 24h",
+                  "CNBC",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "medium"
                 ]
               ],
               "row_titles": [
-                "美国10年期国债收益率维持在5%上方，市场重新定价利率路径",
-                "美国关键通胀指标临近，市场聚焦Fed偏好的通胀读数",
-                "美国国债收益率在多项经济数据后走高",
-                "市场等待美国通胀数据以确认Fed收紧路径"
+                "10-year Treasury yield rises above 5.02% as inflation remains elevated",
+                "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+                "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+                "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+                "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected"
               ]
             },
             {
@@ -1526,42 +1499,21 @@
               ],
               "rows": [
                 [
-                  "House unanimously passes export control legislation after Nvidia hearings, bill heads to Trump's de...",
-                  "NVDA, AMD, AVGO, AAPL, MSFT, GOOGL, META",
-                  "利空",
-                  "多家主流媒体一致报道法案已获众议院通过且进入总统签署流程，属于可直接影响AI芯片与算力链估值的政策事件。 位置：AI加速器、先进制程与算力基础设施上游 瓶颈：高端AI芯片及其对华/对受限地区出货资格..."
+                  "Trump leaves open whether he’ll sign AI chip export control bill CNBC · 2026-12-22T22:38:03+00:00",
+                  "-",
+                  "—",
+                  "—"
                 ],
                 [
-                  "China summons chipmakers over threat from new US export controls, FT reports - Reuters Reuters · 20...",
-                  "NVDA, AMD, AVGO, ASML, TSM",
-                  "利空",
-                  "报道显示中国官方与行业层面对新管制作出快速回应，意味着政策摩擦可能进一步升级并放大供应链不确定性。 位置：全球半导体设备、设计与代工跨境链条 瓶颈：对华销售通道与跨境许可/关税预期 证据：中；研究优..."
-                ],
-                [
-                  "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents CNBC · 2026-12-22T00:32...",
-                  "AMZN",
-                  "利好",
-                  "CNBC称该合作结束了此前对外部代理的禁令，若执行顺利有望改善Amazon在AI购物入口上的开放度与生态吸引力。 位置：AI导购、零售电商交易入口 瓶颈：购物代理流量与用户交易转化 证据：中；研究优..."
-                ],
-                [
-                  "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project - Reuters Reuters · 20...",
-                  "AMZN",
-                  "分化",
-                  "协议强化AI数据中心供电叙事，对Amazon生态与X-energy相关核能主题偏利好，但也增加项目审批与资本开支不确定性。 位置：数据中心电力与核能新建项目 瓶颈：长期稳定电源、核电许可与工程能力..."
-                ],
-                [
-                  "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks...",
-                  "MSFT",
-                  "利好",
-                  "该表述直接强化AI时代安全预算刚性，利于微软安全、云防护与企业软件叙事，但更多是管理层观点而非财务指引。 位置：云计算与企业安全软件平台 瓶颈：AI防御、身份与终端安全能力 证据：中；研究优先级：中..."
+                  "States launch home energy rebates after hiatus — some consumers can get $14,000 or more CNBC · 2026...",
+                  "-",
+                  "—",
+                  "—"
                 ]
               ],
               "row_titles": [
-                "House unanimously passes export control legislation after Nvidia hearings, bill heads to Trump's desk - Yahoo Finance",
-                "China summons chipmakers over threat from new US export controls, FT reports - Reuters",
-                "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-                "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project - Reuters",
-                "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks"
+                "Trump leaves open whether he’ll sign AI chip export control bill",
+                "States launch home energy rebates after hiatus — some consumers can get $14,000 or more"
               ]
             }
           ]
@@ -1569,14 +1521,13 @@
         {
           "source": "Trading Recommendation Agent",
           "title": "美股开盘信息",
-          "generated_at": "2026-12-22 22:00 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
-          "updated_at": "2026-12-22 22:01 local",
+          "generated_at": "2026-12-23 22:01 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
+          "updated_at": "2026-12-23 22:02 local",
           "highlights": [
-            "宏观事件覆盖层：macro_rates=9；rates_hawkish=2；semis_event=1",
+            "宏观事件覆盖层：未识别到明显宏观事件冲击。",
             "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
-            "10-year yield remains above 5% as investors look ahead to a key inflation gauge - CNBC",
-            "A Damning New Inflation Report Spells Disaster for President Donald Trump's Economy and Wall Street's AI-Fueled Stock Market - Yahoo Finance",
-            "U.S. Stock Futures Climb on Tech Boost; PCE Inflation Data Awaited - Barchart.com"
+            "今日待发布财报 · 市值前五",
+            "财报日历暂不可用，未列出公司；不影响邮件其余内容。"
           ],
           "tables": []
         }
@@ -1859,6 +1810,18 @@
       "zh": "美股盘前重要金融新闻",
       "en": "US pre-market financial news"
     },
+    "past/upcoming 24h": {
+      "zh": "过去 / 未来 24 小时",
+      "en": "past/upcoming 24h"
+    },
+    "May affect index risk appetite, rates, FX or sector valuation.": {
+      "zh": "可能影响指数风险偏好、利率、汇率或行业估值。",
+      "en": "May affect index risk appetite, rates, FX or sector valuation."
+    },
+    "宏观事件覆盖层：未识别到明显宏观事件冲击。": {
+      "zh": "宏观事件覆盖层：未识别到明显宏观事件冲击。",
+      "en": "Macro-event overlay: no clear macro-event shock detected."
+    },
     "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。": {
       "zh": "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
       "en": "Used for small weighting adjustments across energy / defense, high-beta technology, financials, consumer cyclicals and semiconductors. Historical policy score adjustments require headline / source diversity. Does not invoke [redacted-model] and is not a conclusion about news facts."
@@ -1870,8 +1833,8 @@
   },
   "translation_status": {
     "mode": "local_only",
-    "total": 127,
-    "translated": 31,
+    "total": 109,
+    "translated": 34,
     "complete": false
   }
 }
