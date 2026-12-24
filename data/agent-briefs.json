@@ -1,15 +1,21 @@
 {
   "ok": true,
-  "published_at": "2026-12-24 18:22 local",
+  "published_at": "2026-12-24 22:01 local",
   "scope": "accordion_report_digest_latest_only",
   "us_upcoming_earnings": {
     "market_date": "2026-12-24",
-    "checked_at": "2026-12-24T05:22:20.129694-05:00",
-    "calendar_updated_at": "2026-12-24T05:22:17.799010-05:00",
+    "checked_at": "2026-12-24T09:01:44.293471-05:00",
+    "calendar_updated_at": "2026-12-24T09:01:05.663552-05:00",
     "status": "ready",
     "stale": false,
     "limit": 10,
     "companies": [
+      {
+        "symbol": "DRVN",
+        "name": "Driven Brands Holdings Inc.",
+        "market_cap_usd": "2014403559.6534805",
+        "release_window_start": "2026-12-24T13:00:00-05:00"
+      },
       {
         "symbol": "DRUG",
         "name": "Bright Minds Biosciences Inc.",
@@ -17,15 +23,51 @@
         "release_window_start": "2026-12-24T13:00:00-05:00"
       },
       {
-        "symbol": "OPTT",
-        "name": "Ocean Power Technologies, Inc.",
-        "market_cap_usd": "629999.9803304672",
+        "symbol": "LMNR",
+        "name": "Limoneira Company",
+        "market_cap_usd": "173885949.8967247",
         "release_window_start": "2026-12-24T13:00:00-05:00"
       },
       {
-        "symbol": "PRPH",
-        "name": "ProPhase Labs, Inc.",
-        "market_cap_usd": "155925.55651479214",
+        "symbol": "SIDU",
+        "name": "Sidus Space, Inc.",
+        "market_cap_usd": "102237578.29464006",
+        "release_window_start": "2026-12-24T13:00:00-05:00"
+      },
+      {
+        "symbol": "ZENA",
+        "name": "ZenaTech, Inc.",
+        "market_cap_usd": "70405257.85100558",
+        "release_window_start": "2026-12-24T13:00:00-05:00"
+      },
+      {
+        "symbol": "BZAI",
+        "name": "Blaize Holdings, Inc.",
+        "market_cap_usd": "31105377.237735197",
+        "release_window_start": "2026-12-24T13:00:00-05:00"
+      },
+      {
+        "symbol": "RMETF",
+        "name": "Rackla Metals Inc.",
+        "market_cap_usd": "23718492.240010858",
+        "release_window_start": "2026-12-24T13:00:00-05:00"
+      },
+      {
+        "symbol": "GWH",
+        "name": "ESS Tech Inc",
+        "market_cap_usd": "6310959.311721474",
+        "release_window_start": "2026-12-24T13:00:00-05:00"
+      },
+      {
+        "symbol": "KVLQF",
+        "name": "ValOre Metals Corp.",
+        "market_cap_usd": "6103600.514191277",
+        "release_window_start": "2026-12-24T13:00:00-05:00"
+      },
+      {
+        "symbol": "SLMLF",
+        "name": "Apex Resources Inc.",
+        "market_cap_usd": "1986982.3818681575",
         "release_window_start": "2026-12-24T13:00:00-05:00"
       }
     ],
@@ -1478,14 +1520,14 @@
     {
       "id": "us-pre-market",
       "title": "US pre market",
-      "updated_at": "2026-12-23 22:02 local",
+      "updated_at": "2026-12-24 22:01 local",
       "summary": "Latest web-formatted report digest. Click to expand; click again to collapse.",
       "reports": [
         {
           "source": "Market News Agent",
           "title": "美股盘前重要金融新闻",
-          "generated_at": "2026-12-23 22:02 中国标准时间；覆盖窗口：过去24小时",
-          "updated_at": "2026-12-23 22:02 local",
+          "generated_at": "2026-12-24 22:01 中国标准时间；覆盖窗口：过去24小时",
+          "updated_at": "2026-12-24 22:01 local",
           "highlights": [],
           "tables": [
             {
@@ -1498,47 +1540,47 @@
               ],
               "rows": [
                 [
-                  "10-year Treasury yield rises above 5.02% as inflation remains elevated",
-                  "past/upcoming 24h",
-                  "CNBC",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "美国与中国延长贸易休战六个月，芯片限制仍待观察",
+                  "新闻未列明具体时点；按报道发布时间已发生",
+                  "Reuters称双方同意延长贸易休战六个月，同时芯片紧张仍未消除。",
+                  "影响半导体、硬件、云计算与供应链风险偏好，尤其关系对华出口与关税预期。",
+                  "high"
+                ],
+                [
+                  "美国推进更严格的AI/半导体出口管制立法",
+                  "新闻未列明具体时点；以国会与BIS后续公告为准",
+                  "报道显示出口管制现代化法案已通过或进入最终推进阶段。",
+                  "直接影响先进芯片、EDA、设备与对华收入敞口。",
+                  "high"
+                ],
+                [
+                  "黄金在通胀线索与利率预期之间波动",
+                  "新闻发布时间已发生",
+                  "Bloomberg称黄金受通胀数据与Fed路径线索影响。",
+                  "反映市场对实际利率、美元与风险偏好的重新定价。",
                   "medium"
                 ],
                 [
-                  "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-                  "past/upcoming 24h",
-                  "CNBC",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
+                  "美国国债收益率在混合批发价格数据后下行",
+                  "新闻发布时间已发生",
+                  "WSJ称收益率在混合PPI/批发价格数据后走低。",
+                  "影响成长股估值、银行净息差预期和跨资产定价。",
+                  "high"
                 ],
                 [
-                  "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
-                  "past/upcoming 24h",
-                  "MarketWatch",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
-                ],
-                [
-                  "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-                  "past/upcoming 24h",
-                  "CNBC",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
-                ],
-                [
-                  "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
-                  "past/upcoming 24h",
-                  "CNBC",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
+                  "美国PCE通胀仍然偏高",
+                  "新闻发布时间已发生；后续以官方经济日历核对",
+                  "Reuters称燃油因素部分缓解PCE，但整体价格压力仍高。",
+                  "决定降息预期、长端收益率与美股风格切换。",
+                  "high"
                 ]
               ],
               "row_titles": [
-                "10-year Treasury yield rises above 5.02% as inflation remains elevated",
-                "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-                "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
-                "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-                "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected"
+                "美国与中国延长贸易休战六个月，芯片限制仍待观察",
+                "美国推进更严格的AI/半导体出口管制立法",
+                "黄金在通胀线索与利率预期之间波动",
+                "美国国债收益率在混合批发价格数据后下行",
+                "美国PCE通胀仍然偏高"
               ]
             },
             {
@@ -1550,21 +1592,42 @@
               ],
               "rows": [
                 [
-                  "Trump leaves open whether he’ll sign AI chip export control bill CNBC · 2026-12-22T22:38:03+00:00",
-                  "-",
-                  "—",
-                  "—"
+                  "US, China agree to extend trade truce for six months despite chip tensions - Reuters Reuters · 2026...",
+                  "NVDA, AVGO, AAPL, TSM",
+                  "分化",
+                  "休战延长降低部分关税与供应链扰动风险，但报道同时指向更严格的AI/半导体出口管控，利好与利空并存。 位置：AI芯片与消费电子供应链上游设计/算力核心 瓶颈：先进GPU与对华出口许可 证据：强；研究优..."
                 ],
                 [
-                  "States launch home energy rebates after hiatus — some consumers can get $14,000 or more CNBC · 2026...",
-                  "-",
-                  "—",
-                  "—"
+                  "Congress Passes Tighter Chip Export Controls in Final Hours of 119th Congress - Inside Global Tech...",
+                  "NVDA, AVGO, AMD, QCOM",
+                  "利空",
+                  "多家报道指向更紧的出口限制与合规要求，可能压制对华高端芯片销售与相关设备链条。 位置：半导体设计与先进制程生态 瓶颈：对华高端算力芯片及关键技术出口资格 证据：强；研究优先级：高 反方风险：法案执行..."
+                ],
+                [
+                  "Nvidia Chips Found in Iranian Drones Expose a Gap in Export Controls - Startup Fortune Startup Fort...",
+                  "NVDA",
+                  "利空",
+                  "若报道属实，可能引发监管审查、舆论压力与更严的合规约束，但当前仍主要基于调查性报道。 位置：AI芯片上游设计商 瓶颈：出口合规与终端用途追踪 证据：中；研究优先级：高 反方风险：若来源链条不完整或型..."
+                ],
+                [
+                  "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters Reuters ·...",
+                  "NVDA, TSLA",
+                  "利好",
+                  "与AI算力相关的订单/交易传闻提升需求预期，但同日盘面仍受通胀与利率担忧约束。 位置：AI算力与航天/车载高性能计算需求端 瓶颈：高端GPU供给与大额定制订单 证据：中；研究优先级：中 反方风险：若..."
+                ],
+                [
+                  "Roblox agrees to pay $75 million in Texas child safety lawsuit - Reuters Reuters · 2026-12-23T21:18...",
+                  "RBLX",
+                  "利空",
+                  "明确现金支出与潜在合规压力上升，可能影响市场对平台治理和法律风险的定价。 位置：线上娱乐平台与内容生态 瓶颈：内容审核与未成年人安全合规 证据：强；研究优先级：中 反方风险：一次性和解若已充分计提，..."
                 ]
               ],
               "row_titles": [
-                "Trump leaves open whether he’ll sign AI chip export control bill",
-                "States launch home energy rebates after hiatus — some consumers can get $14,000 or more"
+                "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
+                "Congress Passes Tighter Chip Export Controls in Final Hours of 119th Congress - Inside Global Tech",
+                "Nvidia Chips Found in Iranian Drones Expose a Gap in Export Controls - Startup Fortune",
+                "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
+                "Roblox agrees to pay $75 million in Texas child safety lawsuit - Reuters"
               ]
             }
           ]
@@ -1572,15 +1635,63 @@
         {
           "source": "Trading Recommendation Agent",
           "title": "美股开盘信息",
-          "generated_at": "2026-12-23 22:01 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
-          "updated_at": "2026-12-23 22:02 local",
+          "generated_at": "2026-12-24 22:00 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
+          "updated_at": "2026-12-24 22:01 local",
           "highlights": [
-            "宏观事件覆盖层：未识别到明显宏观事件冲击。",
+            "宏观事件覆盖层：geopolitical_risk=13；oil_shock=10；macro_rates=8；risk_escalation=6",
             "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
-            "今日待发布财报 · 市值前五",
-            "财报日历暂不可用，未列出公司；不影响邮件其余内容。"
+            "避险/波动升温：达到调分门槛；方向证据 6 vs 反向 5；不同标题 5，不同来源 5，一线来源 1；市场代理确认 否",
+            "油价/能源走弱：达到调分门槛；方向证据 2 vs 反向 0；不同标题 2，不同来源 2，一线来源 1；市场代理确认 否",
+            "Oil steadies as Trump eases Iran fears amid tanker attacks - Reuters"
           ],
-          "tables": []
+          "tables": [
+            {
+              "headers": [
+                "序号",
+                "公司",
+                "代码",
+                "市值（美元）",
+                "预计发布时段（美东）"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "Driven Brands Holdings Inc.",
+                  "DRVN",
+                  "2,014,403,560",
+                  "12-24 13:00 EST 后（盘后）"
+                ],
+                [
+                  "2",
+                  "Bright Minds Biosciences Inc.",
+                  "DRUG",
+                  "323,639,855",
+                  "12-24 13:00 EST 后（盘后）"
+                ],
+                [
+                  "3",
+                  "Limoneira Company",
+                  "LMNR",
+                  "173,885,950",
+                  "12-24 13:00 EST 后（盘后）"
+                ],
+                [
+                  "4",
+                  "Sidus Space, Inc.",
+                  "SIDU",
+                  "102,237,578",
+                  "12-24 13:00 EST 后（盘后）"
+                ],
+                [
+                  "5",
+                  "ZenaTech, Inc.",
+                  "ZENA",
+                  "70,405,258",
+                  "12-24 13:00 EST 后（盘后）"
+                ]
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1853,21 +1964,9 @@
       "zh": "美股盘前重要金融新闻",
       "en": "US pre-market financial news"
     },
-    "past/upcoming 24h": {
-      "zh": "过去 / 未来 24 小时",
-      "en": "past/upcoming 24h"
-    },
-    "May affect index risk appetite, rates, FX or sector valuation.": {
-      "zh": "可能影响指数风险偏好、利率、汇率或行业估值。",
-      "en": "May affect index risk appetite, rates, FX or sector valuation."
-    },
     "medium": {
       "zh": "中",
       "en": "medium"
-    },
-    "宏观事件覆盖层：未识别到明显宏观事件冲击。": {
-      "zh": "宏观事件覆盖层：未识别到明显宏观事件冲击。",
-      "en": "Macro-event overlay: no clear macro-event shock detected."
     },
     "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。": {
       "zh": "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
@@ -1880,8 +1979,8 @@
   },
   "translation_status": {
     "mode": "local_only",
-    "total": 111,
-    "translated": 33,
+    "total": 144,
+    "translated": 30,
     "complete": false
   }
 }
