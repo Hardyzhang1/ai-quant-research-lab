@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "published_at": "2026-12-24 22:01:44 Asia/Shanghai",
-  "as_of": "2026-12-24",
+  "published_at": "2026-12-25 09:15:59 Asia/Shanghai",
+  "as_of": "2026-12-25",
   "scope": "major_global_indices_latest_vs_previous_close",
   "note": "Latest level and change versus previous close. Session timing differs by market.",
   "indices": [
@@ -9,17 +9,17 @@
       "region": "China",
       "name": "SSE Composite",
       "symbol": "sh000001",
-      "last": 3583.72,
-      "change_pct": 0.14,
-      "status": "Latest close"
+      "last": 3583.57,
+      "change_pct": -0.0,
+      "status": "Intraday"
     },
     {
       "region": "China",
       "name": "CSI 300",
       "symbol": "sh000300",
-      "last": 3929.5,
-      "change_pct": 0.0,
-      "status": "Latest close"
+      "last": 3929.41,
+      "change_pct": -0.0,
+      "status": "Intraday"
     },
     {
       "region": "Hong Kong",
@@ -27,22 +27,22 @@
       "symbol": "hkHSI",
       "last": 22697.41,
       "change_pct": 0.46,
-      "status": "Latest close"
+      "status": "Intraday"
     },
     {
       "region": "Japan",
       "name": "Nikkei 225",
       "symbol": ".N225",
-      "last": 60615.39,
-      "change_pct": 0.7,
-      "status": "Latest close"
+      "last": 60598.76,
+      "change_pct": -0.03,
+      "status": "Intraday"
     },
     {
       "region": "United Kingdom",
       "name": "FTSE 100",
       "symbol": ".FTSE",
-      "last": 10946.32,
-      "change_pct": 0.36,
+      "last": 10938.0,
+      "change_pct": 0.28,
       "status": "Latest / overseas"
     },
     {
@@ -65,24 +65,24 @@
       "region": "United States",
       "name": "S&P 500",
       "symbol": "us.INX",
-      "last": 7378.44,
-      "change_pct": 0.82,
+      "last": 7430.93,
+      "change_pct": 0.71,
       "status": "Latest / overnight"
     },
     {
       "region": "United States",
       "name": "Nasdaq",
       "symbol": "us.IXIC",
-      "last": 25028.96,
-      "change_pct": 1.14,
+      "last": 25187.15,
+      "change_pct": 0.63,
       "status": "Latest / overnight"
     },
     {
       "region": "United States",
       "name": "Dow Jones",
       "symbol": "us.DJI",
-      "last": 50106.46,
-      "change_pct": 0.65,
+      "last": 50539.15,
+      "change_pct": 0.86,
       "status": "Latest / overnight"
     }
   ],
