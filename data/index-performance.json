@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "published_at": "2026-12-28 18:20:53 Asia/Shanghai",
+  "published_at": "2026-12-28 22:01:25 Asia/Shanghai",
   "as_of": "2026-12-28",
   "scope": "major_global_indices_latest_vs_previous_close",
   "note": "Latest level and change versus previous close. Session timing differs by market.",
@@ -49,16 +49,16 @@
       "region": "Germany",
       "name": "DAX",
       "symbol": ".GDAXI",
-      "last": 26368.18,
-      "change_pct": 0.24,
+      "last": 26376.26,
+      "change_pct": 0.27,
       "status": "Latest / overseas"
     },
     {
       "region": "France",
       "name": "CAC 40",
       "symbol": ".FCHI",
-      "last": 8395.1,
-      "change_pct": 0.15,
+      "last": 8392.21,
+      "change_pct": 0.12,
       "status": "Latest / overseas"
     },
     {
