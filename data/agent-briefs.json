@@ -1,56 +1,15 @@
 {
   "ok": true,
-  "published_at": "2026-12-29 18:20 local",
+  "published_at": "2026-12-29 22:03 local",
   "scope": "accordion_report_digest_latest_only",
   "us_upcoming_earnings": {
     "market_date": "2026-12-29",
-    "checked_at": "2026-12-29T05:20:55.545069-05:00",
-    "calendar_updated_at": "2026-12-29T05:20:51.638013-05:00",
-    "status": "ready",
+    "checked_at": "2026-12-29T09:03:12.729001-05:00",
+    "calendar_updated_at": null,
+    "status": "unavailable",
     "stale": false,
     "limit": 10,
-    "companies": [
-      {
-        "symbol": "AVXL",
-        "name": "Anavex Life Sciences Corp.",
-        "market_cap_usd": "68688359.61259091",
-        "release_window_start": "2026-12-29T16:00:00-05:00"
-      },
-      {
-        "symbol": "RMETF",
-        "name": "Rackla Metals Inc.",
-        "market_cap_usd": "22112934.074468784",
-        "release_window_start": "2026-12-29T16:00:00-05:00"
-      },
-      {
-        "symbol": "KVLQF",
-        "name": "ValOre Metals Corp.",
-        "market_cap_usd": "6348356.3816876635",
-        "release_window_start": "2026-12-29T16:00:00-05:00"
-      },
-      {
-        "symbol": "SLMLF",
-        "name": "Apex Resources Inc.",
-        "market_cap_usd": "4139546.607473921",
-        "release_window_start": "2026-12-29T16:00:00-05:00"
-      },
-      {
-        "symbol": "SNNAF",
-        "name": "Sienna Resources Inc.",
-        "market_cap_usd": "1835815.5589663237",
-        "release_window_start": "2026-12-29T16:00:00-05:00"
-      },
-      {
-        "symbol": "ISGIF",
-        "name": "InsuraGuest Technologies Inc.",
-        "market_cap_usd": "1006149.5876631644",
-        "release_window_start": "2026-12-29T16:00:00-05:00"
-      }
-    ],
-    "source_name": "Yahoo Finance",
-    "source_url": "https://finance.yahoo.com/calendar/earnings?day=2026-12-29",
-    "fallback": true,
-    "partial": false
+    "companies": []
   },
   "ashare_maturity_validation": {
     "ok": true,
@@ -1516,14 +1475,14 @@
     {
       "id": "us-pre-market",
       "title": "US pre market",
-      "updated_at": "2026-12-28 22:00 local",
+      "updated_at": "2026-12-29 22:02 local",
       "summary": "Latest web-formatted report digest. Click to expand; click again to collapse.",
       "reports": [
         {
           "source": "Market News Agent",
           "title": "美股盘前重要金融新闻",
-          "generated_at": "2026-12-28 22:00 中国标准时间；覆盖窗口：过去24小时",
-          "updated_at": "2026-12-28 22:00 local",
+          "generated_at": "2026-12-29 22:02 中国标准时间；覆盖窗口：过去24小时",
+          "updated_at": "2026-12-29 22:02 local",
           "highlights": [],
           "tables": [
             {
@@ -1536,47 +1495,39 @@
               ],
               "rows": [
                 [
-                  "特朗普再次施压美联储降息并称其为“美国最危险的敌人”",
-                  "官员表态已发生，见新闻发布时间",
-                  "政策压力升温，市场继续交易更鸽派的利率预期与更高波动",
-                  "影响美债收益率、美元和成长股估值",
-                  "high"
-                ],
-                [
-                  "特朗普称最快1月1日或把加拿大汽车及零部件关税提高到50%",
-                  "新闻未列明具体时点；以白宫与贸易政策后续公告为准",
-                  "北美汽车供应链面临更高关税冲击风险",
-                  "冲击汽车、零部件、工业和通胀预期",
-                  "high"
-                ],
-                [
-                  "FOMC会议纪要成为年末市场焦点",
-                  "本周公布；具体时点以美联储官方日历为准",
-                  "投资者等待纪要对通胀和后续利率路径的线索",
-                  "可能引发美债收益率和股指波动",
-                  "high"
-                ],
-                [
-                  "美国国债收益率在假期后小幅回落但仍处高位",
-                  "盘中/当日市场交易时段",
-                  "长端收益率仍偏高，权益估值面临压制",
-                  "直接影响久期资产、银行净息差和美元",
+                  "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
+                  "past/upcoming 24h",
+                  "CNBC",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
                   "medium"
                 ],
                 [
-                  "美元走强、金价回落，市场押注更高利率更久",
-                  "盘中/当日市场交易时段",
-                  "黄金连续承压，反映紧缩预期仍在发酵",
-                  "反映风险偏好与实际利率变化",
+                  "How weak U.S. Treasury auctions are leading global bond markets lower",
+                  "past/upcoming 24h",
+                  "MarketWatch",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "medium"
+                ],
+                [
+                  "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+                  "past/upcoming 24h",
+                  "CNBC",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
+                  "medium"
+                ],
+                [
+                  "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+                  "past/upcoming 24h",
+                  "CNBC",
+                  "May affect index risk appetite, rates, FX or sector valuation.",
                   "medium"
                 ]
               ],
               "row_titles": [
-                "特朗普再次施压美联储降息并称其为“美国最危险的敌人”",
-                "特朗普称最快1月1日或把加拿大汽车及零部件关税提高到50%",
-                "FOMC会议纪要成为年末市场焦点",
-                "美国国债收益率在假期后小幅回落但仍处高位",
-                "美元走强、金价回落，市场押注更高利率更久"
+                "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
+                "How weak U.S. Treasury auctions are leading global bond markets lower",
+                "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+                "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates"
               ]
             },
             {
@@ -1588,42 +1539,28 @@
               ],
               "rows": [
                 [
-                  "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1 CNBC · 2026-12-28T13:...",
+                  "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island CNBC · 2026-12-29T...",
                   "-",
-                  "利空",
-                  "若落地将直接抬升整车与零部件进口成本，并可能冲击美国汽车、工业和消费品价格传导。 位置：北美汽车整车与零部件跨境贸易环节 瓶颈：关税政策与跨境产能配置 证据：强；研究优先级：高 反方风险：最终表态可..."
+                  "—",
+                  "—"
                 ],
                 [
-                  "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates...",
+                  "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets CNBC · 2026...",
                   "-",
-                  "分化",
-                  "更鸽派的政治压力通常利多久期资产，但若被视为政策冲突升级，也会抬升利率波动。 位置：货币政策预期与美债定价 瓶颈：美联储政策沟通与市场对降息路径的锚定 证据：强；研究优先级：高 反方风险：讲话本身不..."
+                  "—",
+                  "—"
                 ],
                 [
-                  "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - Reuters Reuters...",
+                  "The race to build self-improving AI has an unconventional contender MarketWatch · 2026-12-29T12:00:...",
                   "-",
-                  "中性",
-                  "纪要本身不会改变既定政策，但可能显著影响1Q利率预期和美债收益率波动。 位置：宏观数据到利率定价的中间层 瓶颈：FOMC措辞与前瞻指引 证据：强；研究优先级：高 反方风险：若纪要措辞与市场共识接近，..."
-                ],
-                [
-                  "Treasury yields are slightly lower as traders return from holidays - CNBC CNBC · 2026-12-28T09:26:1...",
-                  "-",
-                  "分化",
-                  "收益率回落对成长股和高估值板块略有支撑，但10年期仍偏高意味着压力未解除。 位置：无风险利率与权益估值锚 瓶颈：长端国债收益率 证据：强；研究优先级：中 反方风险：收益率日内方向可能反复，且与Fed..."
-                ],
-                [
-                  "Gold slips as firm dollar, Fed rate-hike bets weigh - CNBC CNBC · 2026-12-28T05:55:35+00:00 美元走强与加息...",
-                  "GLD, GDX",
-                  "利空",
-                  "美元和实际利率上行通常压制无息资产价格，并反映风险偏好下降。 位置：贵金属定价与美元/实际利率联动 瓶颈：实际利率与美元流动性 证据：强；研究优先级：中 反方风险：若Fed纪要偏鸽或地缘风险升温，黄..."
+                  "—",
+                  "—"
                 ]
               ],
               "row_titles": [
-                "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
-                "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-                "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - Reuters",
-                "Treasury yields are slightly lower as traders return from holidays - CNBC",
-                "Gold slips as firm dollar, Fed rate-hike bets weigh - CNBC"
+                "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
+                "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+                "The race to build self-improving AI has an unconventional contender"
               ]
             }
           ]
@@ -1631,63 +1568,15 @@
         {
           "source": "Trading Recommendation Agent",
           "title": "美股开盘信息",
-          "generated_at": "2026-12-28 22:00 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
-          "updated_at": "2026-12-28 22:00 local",
+          "generated_at": "2026-12-29 22:01 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
+          "updated_at": "2026-12-29 22:02 local",
           "highlights": [
-            "宏观事件覆盖层：risk_escalation=7；oil_shock=5；macro_rates=4；geopolitical_risk=3",
+            "宏观事件覆盖层：未识别到明显宏观事件冲击。",
             "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
-            "避险/波动升温：达到调分门槛；方向证据 7 vs 反向 0；不同标题 7，不同来源 8，一线来源 4；市场代理确认 否",
-            "The Fed Is Hiking Into A Weakening Labor Market - Real Investment Advice",
-            "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - AP News"
+            "今日待发布财报 · 市值前五",
+            "财报日历暂不可用，未列出公司；不影响邮件其余内容。"
           ],
-          "tables": [
-            {
-              "headers": [
-                "序号",
-                "公司",
-                "代码",
-                "市值（美元）",
-                "预计发布时段（美东）"
-              ],
-              "rows": [
-                [
-                  "1",
-                  "Driven Brands Holdings Inc.",
-                  "DRVN",
-                  "2,009,454,209",
-                  "12-28 16:00 EST 后（盘后）"
-                ],
-                [
-                  "2",
-                  "Bright Minds Biosciences Inc.",
-                  "DRUG",
-                  "342,184,263",
-                  "12-28 16:00 EST 后（盘后）"
-                ],
-                [
-                  "3",
-                  "Limoneira Company",
-                  "LMNR",
-                  "173,704,626",
-                  "12-28 16:00 EST 后（盘后）"
-                ],
-                [
-                  "4",
-                  "Richtech Robotics Inc.",
-                  "RR",
-                  "171,077,475",
-                  "12-28 16:00 EST 后（盘后）"
-                ],
-                [
-                  "5",
-                  "Endava plc",
-                  "DAVA",
-                  "86,968,903",
-                  "12-28 16:00 EST 后（盘后）"
-                ]
-              ]
-            }
-          ]
+          "tables": []
         }
       ]
     },
@@ -1944,9 +1833,17 @@
       "zh": "美股盘前重要金融新闻",
       "en": "US pre-market financial news"
     },
-    "中性": {
-      "zh": "中性",
-      "en": "Neutral"
+    "past/upcoming 24h": {
+      "zh": "过去 / 未来 24 小时",
+      "en": "past/upcoming 24h"
+    },
+    "May affect index risk appetite, rates, FX or sector valuation.": {
+      "zh": "可能影响指数风险偏好、利率、汇率或行业估值。",
+      "en": "May affect index risk appetite, rates, FX or sector valuation."
+    },
+    "宏观事件覆盖层：未识别到明显宏观事件冲击。": {
+      "zh": "宏观事件覆盖层：未识别到明显宏观事件冲击。",
+      "en": "Macro-event overlay: no clear macro-event shock detected."
     },
     "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。": {
       "zh": "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
@@ -1979,8 +1876,8 @@
   },
   "translation_status": {
     "mode": "local_only",
-    "total": 144,
-    "translated": 31,
+    "total": 112,
+    "translated": 33,
     "complete": false
   }
 }
