@@ -1,26 +1,15 @@
 {
   "ok": true,
-  "published_at": "2026-12-30 18:19 local",
+  "published_at": "2026-12-30 22:03 local",
   "scope": "accordion_report_digest_latest_only",
   "us_upcoming_earnings": {
     "market_date": "2026-12-30",
-    "checked_at": "2026-12-30T05:19:40.630123-05:00",
-    "calendar_updated_at": "2026-12-30T05:19:37.727161-05:00",
-    "status": "ready",
+    "checked_at": "2026-12-30T09:03:55.878833-05:00",
+    "calendar_updated_at": null,
+    "status": "unavailable",
     "stale": false,
     "limit": 10,
-    "companies": [
-      {
-        "symbol": "CAMZF",
-        "name": "Camino Minerals Corporation",
-        "market_cap_usd": "14326224.86556238",
-        "release_window_start": "2026-12-30T16:00:00-05:00"
-      }
-    ],
-    "source_name": "Yahoo Finance",
-    "source_url": "https://finance.yahoo.com/calendar/earnings?day=2026-12-30",
-    "fallback": true,
-    "partial": false
+    "companies": []
   },
   "ashare_maturity_validation": {
     "ok": true,
@@ -1486,14 +1475,14 @@
     {
       "id": "us-pre-market",
       "title": "US pre market",
-      "updated_at": "2026-12-29 22:02 local",
+      "updated_at": "2026-12-30 22:03 local",
       "summary": "Latest web-formatted report digest. Click to expand; click again to collapse.",
       "reports": [
         {
           "source": "Market News Agent",
           "title": "美股盘前重要金融新闻",
-          "generated_at": "2026-12-29 22:02 中国标准时间；覆盖窗口：过去24小时",
-          "updated_at": "2026-12-29 22:02 local",
+          "generated_at": "2026-12-30 22:03 中国标准时间；覆盖窗口：过去24小时",
+          "updated_at": "2026-12-30 22:03 local",
           "highlights": [],
           "tables": [
             {
@@ -1506,39 +1495,23 @@
               ],
               "rows": [
                 [
-                  "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
+                  "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
                   "past/upcoming 24h",
                   "CNBC",
                   "May affect index risk appetite, rates, FX or sector valuation.",
                   "medium"
                 ],
                 [
-                  "How weak U.S. Treasury auctions are leading global bond markets lower",
+                  "The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish p...",
                   "past/upcoming 24h",
                   "MarketWatch",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
-                ],
-                [
-                  "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
-                  "past/upcoming 24h",
-                  "CNBC",
-                  "May affect index risk appetite, rates, FX or sector valuation.",
-                  "medium"
-                ],
-                [
-                  "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-                  "past/upcoming 24h",
-                  "CNBC",
                   "May affect index risk appetite, rates, FX or sector valuation.",
                   "medium"
                 ]
               ],
               "row_titles": [
-                "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
-                "How weak U.S. Treasury auctions are leading global bond markets lower",
-                "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
-                "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates"
+                "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+                "The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming."
               ]
             },
             {
@@ -1550,28 +1523,28 @@
               ],
               "rows": [
                 [
-                  "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island CNBC · 2026-12-29T...",
+                  "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says CNBC · 2026-12-30T13:3...",
+                  "AVGO, ORCL",
+                  "—",
+                  "—"
+                ],
+                [
+                  "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big...",
                   "-",
                   "—",
                   "—"
                 ],
                 [
-                  "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets CNBC · 2026...",
-                  "-",
-                  "—",
-                  "—"
-                ],
-                [
-                  "The race to build self-improving AI has an unconventional contender MarketWatch · 2026-12-29T12:00:...",
+                  "Google says attacker stole code of Gemini AI models in cyber breach CNBC · 2026-12-29T21:08:46+00:00",
                   "-",
                   "—",
                   "—"
                 ]
               ],
               "row_titles": [
-                "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
-                "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
-                "The race to build self-improving AI has an unconventional contender"
+                "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+                "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+                "Google says attacker stole code of Gemini AI models in cyber breach"
               ]
             }
           ]
@@ -1579,8 +1552,8 @@
         {
           "source": "Trading Recommendation Agent",
           "title": "美股开盘信息",
-          "generated_at": "2026-12-29 22:01 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
-          "updated_at": "2026-12-29 22:02 local",
+          "generated_at": "2026-12-30 22:01 中国标准时间；数据周期：日线；股票池：美股大盘股约 100 只；只展示达到阈值的股票。",
+          "updated_at": "2026-12-30 22:03 local",
           "highlights": [
             "宏观事件覆盖层：未识别到明显宏观事件冲击。",
             "用于对能源/军工、高 beta 科技、金融、消费周期、半导体等分组做小幅加权或降权；历史 policy 调分需通过标题/来源多样性门槛；不调用 [redacted-model]，不等于新闻事实结论。",
@@ -1887,7 +1860,7 @@
   },
   "translation_status": {
     "mode": "local_only",
-    "total": 109,
+    "total": 108,
     "translated": 33,
     "complete": false
   }
