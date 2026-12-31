@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "published_at": "2026-12-31 09:15:09 Asia/Shanghai",
+  "published_at": "2026-12-31 09:27:15 Asia/Shanghai",
   "as_of": "2026-12-31",
   "scope": "major_global_indices_latest_vs_previous_close",
   "note": "Latest level and change versus previous close. Session timing differs by market.",
@@ -9,16 +9,16 @@
       "region": "China",
       "name": "SSE Composite",
       "symbol": "sh000001",
-      "last": 3583.55,
-      "change_pct": -0.0,
+      "last": 3578.37,
+      "change_pct": -0.15,
       "status": "Intraday"
     },
     {
       "region": "China",
       "name": "CSI 300",
       "symbol": "sh000300",
-      "last": 3950.52,
-      "change_pct": 0.0,
+      "last": 3944.17,
+      "change_pct": -0.16,
       "status": "Intraday"
     },
     {
